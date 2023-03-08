@@ -28,7 +28,7 @@ public interface CourseService {
 
 
     void deleteCourseById(Long courseId);
-    void updateCourse(Long id, String name, String description, LocalDate registrationDate);
+    void updateCourse(Long id, String name, String description);
 
 
 }

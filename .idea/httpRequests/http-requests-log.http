@@ -1,3 +1,70 @@
+GET http://localhost:8080/api/courses/1
+Accept: application/json
+Authorization: Bearer <access_token>
+Content-Length: 17
+Content-Type: */*; charset=UTF-8
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.6)
+Cookie: JSESSIONID=8A20E707029827FF0FA6CDB8615ACB2D
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+... trigger a 404
+
+###
+
+GET http://localhost:8080/courses?format=xml
+Accept: application/xml
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.6)
+Cookie: JSESSIONID=1C4E26924A06447A9F3B78B16EB01705
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+###
+
+GET http://localhost:8080/courses?format=json
+Accept: application/json
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.6)
+Cookie: JSESSIONID=1C4E26924A06447A9F3B78B16EB01705
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+###
+
+GET http://localhost:8080/courses/
+Accept: application/json
+Content-Length: 17
+Content-Type: */*; charset=UTF-8
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.6)
+Cookie: JSESSIONID=1C4E26924A06447A9F3B78B16EB01705
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+... trigger a 200
+
+###
+
+GET http://localhost:8080/api/courses/0
+Accept: application/json
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.6)
+Cookie: JSESSIONID=1C4E26924A06447A9F3B78B16EB01705
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+###
+
+GET http://localhost:8080/api/courses/1
+Accept: application/json
+Content-Length: 17
+Content-Type: */*; charset=UTF-8
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.6)
+Cookie: JSESSIONID=1C4E26924A06447A9F3B78B16EB01705
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+... trigger a 404
+
+###
+
 GET http://localhost:8080/api/courses?searchValue={Robotics}
 Accept: application/json
 Connection: Keep-Alive
@@ -500,54 +567,6 @@ User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.5)
 Accept-Encoding: br,deflate,gzip,x-gzip
 
 <> 2023-02-25T145749.400.json
-
-###
-
-GET http://localhost:8080/api/courses?searchValue={Network}
-Accept: application/json
-Connection: Keep-Alive
-User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.5)
-Accept-Encoding: br,deflate,gzip,x-gzip
-
-###
-
-GET http://localhost:8080/api/courses?searchValue={Network}
-Accept: application/json
-Connection: Keep-Alive
-User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.5)
-Accept-Encoding: br,deflate,gzip,x-gzip
-
-###
-
-GET http://localhost:8080/api/courses?searchValue={Network Engineering}
-Accept: application/json
-Connection: Keep-Alive
-User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.5)
-Accept-Encoding: br,deflate,gzip,x-gzip
-
-###
-
-GET http://localhost:8080/api/courses?searchValue={Network Engineering}
-Accept: application/json
-Connection: Keep-Alive
-User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.5)
-Accept-Encoding: br,deflate,gzip,x-gzip
-
-###
-
-GET http://localhost:8080/api/courses?searchValue={Network Engineering}
-Accept: application/json
-Connection: Keep-Alive
-User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.5)
-Accept-Encoding: br,deflate,gzip,x-gzip
-
-###
-
-GET http://localhost:8080/api/courses?searchValue={C Programming}
-Accept: application/json
-Connection: Keep-Alive
-User-Agent: Apache-HttpClient/4.5.13 (Java/17.0.5)
-Accept-Encoding: br,deflate,gzip,x-gzip
 
 ###
 

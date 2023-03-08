@@ -89,12 +89,49 @@ Accept: application/json
 
 
 ## WEEK 2
-PUT for updating the record course
+GET request that accepts only JSON<br>
+GET http://localhost:8080/courses?format=json <br>
+Accept: application/json
 
+GET request that accepts only XML <br>
+GET http://localhost:8080/courses?format=xml <br>
+Accept: application/xml
+
+
+
+## WEEK 3
 ##### Response: 403
 This is a forbidden error. <br>
 In this application students are not allow to make POST request 
 if students or non-admins try making a POST i simply show a warning message 
+
+<p>
+User for testing <br>
+Note that the passwords of our users are encrypted  in our database
+
+    Username      Password        Role  
+
+    admin          admin          ADMIN
+    admin1         admin12        ADMIN
+    john_doe       john123        STUDENT
+    bob_smith      bob123         STUDENT
+
+Student role <br>
+At the moments only users with STUDENT role are allow to access the student api  /student/** <br>
+They can also access the course api but at can only read. and cant add or delete a course <br>
+In the future they will only have the option to read only courses they are enrolled in <br>
+
+
+Admin role <br>
+
+Admins can add a POST,PUT DELETE on course api 
+Admins can not accept the student api at the moment <br> 
+In the future they will be able to POST ,DELETE on the student api
+
+<br>
+The REST principles are mostly applied on Courses
+
+Thank you.
 
 
 

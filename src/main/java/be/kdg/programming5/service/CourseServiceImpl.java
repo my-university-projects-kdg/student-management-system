@@ -67,9 +67,11 @@ public class CourseServiceImpl implements CourseService {
         courseRepository.deleteCourseById(courseId);
     }
 
+
+
     @Override
-    public void updateCourse(Long id, String name, String description, LocalDate registrationDate) {
-        courseRepository.updateCourse(id, name, description, registrationDate);
+    public void updateCourse(Long id, String name, String description) {
+        courseRepository.updateCourse(id, name, description);
 
     }
 

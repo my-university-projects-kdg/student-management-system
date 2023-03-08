@@ -31,12 +31,6 @@ public class CourseViewModel {
         this.registrationDate = LocalDate.now();
     }
 
-    public CourseViewModel(Long id, String name, String description, LocalDate registrationDate, Set<StudentViewModel> students) {
-        this.registrationDate = registrationDate;
-        this.students = students;
-        this.id = id;
-        this.name = name;
-        this.description = description;
-    }
+
 
 }

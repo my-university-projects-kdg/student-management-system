@@ -9,7 +9,6 @@ import org.springframework.data.repository.query.Param;
 import org.springframework.stereotype.Repository;
 
 import javax.transaction.Transactional;
-import java.time.LocalDate;
 import java.util.List;
 
 @Repository
@@ -23,8 +22,8 @@ public interface CourseRepository extends JpaRepository<Course, Long> {
     List<Course> findCourseByNameOrDescription(@Param("searchValue") String searchValue);
 
     @Modifying
-    @Query("update Course c set c.name =:name ,c.description=:description ,c.registrationDate=:registrationDate where c.id=:id ")
-    void updateCourse(Long id, String name, String description, LocalDate registrationDate);
+    @Query("update Course c set c.name =:name ,c.description=:description where c.id=:id ")
+    void updateCourse(Long id, String name, String description);
 
     @Query("SELECT c FROM Course c LEFT JOIN FETCH c.students WHERE c.id = ?1")
     Course findCourseByIdAndStudents(Long courseId);
