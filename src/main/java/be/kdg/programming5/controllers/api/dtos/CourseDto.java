@@ -18,6 +18,7 @@ public class CourseDto {
     private LocalDate registrationDate;
     private Set<CourseStudentDto> students;
 
+
     public CourseDto(Long id, String name, String description, LocalDate registrationDate, Set<CourseStudentDto> students) {
         this.id = id;
         this.name = name;

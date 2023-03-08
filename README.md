@@ -121,16 +121,14 @@ At the moments only users with STUDENT role are allow to access the student api 
 They can also access the course api but at can only read. and cant add or delete a course <br>
 In the future they will only have the option to read only courses they are enrolled in <br>
 
-
+ 
 Admin role <br>
-
 Admins can add a POST,PUT DELETE on course api 
 Admins can not accept the student api at the moment <br> 
 In the future they will be able to POST ,DELETE on the student api
 
-<br>
+<br>` master
 The REST principles are mostly applied on Courses
-
 Thank you.
 
 
