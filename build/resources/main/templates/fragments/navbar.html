@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <link rel="stylesheet" th:href="@{/webjars/bootstrap/css/bootstrap.min.css}"/>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script defer th:src="@{/webjars/bootstrap/js/bootstrap.bundle.min.js}"></script>
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;700;800&display=swap" rel="stylesheet">
+</head>
+
+
+
+<body>
+
+<footer th:fragment="footer" class="text-center  ">
+    <!-- Section: Social media -->
+    <section class="d-flex justify-content-center justify-content-lg-between p-4 border-bottom">
+        <!-- Left -->
+        <div class="me-5 d-none d-lg-block">
+            <span>Get connected with us on social networks:</span>
+        </div>
+        <!-- Left -->
+
+        <!-- Right -->
+        <div>
+            <a href="" class="me-4 text-reset">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="" class="me-4 text-reset">
+                <i class="fab fa-twitter"></i>
+            </a>
+            <a href="" class="me-4 text-reset">
+                <i class="fab fa-google"></i>
+            </a>
+            <a href="" class="me-4 text-reset">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="" class="me-4 text-reset">
+                <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="" class="me-4 text-reset">
+                <i class="fab fa-github"></i>
+            </a>
+        </div>
+        <!-- Right -->
+    </section>
+    <!-- Section: Social media -->
+
+    <!-- Copyright -->
+    <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
+        © 2023 Copyright:
+    </div>
+    <!-- Copyright -->
+</footer>
+
+
+<nav class=" dropdown-menu navbar navbar-expand-lg navbar-light bg-light" th:fragment="my-nav">
+    <div class="container-fluid align-items-lg-center text-left">
+        <a class="navbar-brand  card-title" href="/">Students Managements System</a>
+
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <ul class="  navbar-nav mb-1 me-auto mb-lg-0 collapse navbar-collapse" id="navbarSupportedContent"
+            th:fragment="my-ul">
+            <li class="nav-item">
+                <a th:href="@{/students}" class="nav-link active " th:utext="#{students}">Students</a>
+            </li>
+            <li class="nav-item">
+                <a th:href="@{/courses}" class="nav-link " th:utext="#{courses}">Courses</a>
+                <ul class="submenu">
+                    <li>
+                        <a th:href="@{/add_course}" class="nav-link ">Add Course</a>
+                    </li>
+                </ul>
+            </li>
+            <li class="nav-item">
+                <a th:href="@{/group}" class="nav-link " th:utext="#{groups}">Groups </a>
+            </li>
+            <li class="nav-item">
+                <a th:href="@{/history}" class="nav-link " th:utext="#{history}">History</a>
+            </li>
+            <li class="nav-item">
+                <a th:href="@{/students/search} " class="nav-link " th:utext="#{search}">Search</a>
+            </li>
+        </ul>
+    </div>
+</nav>
+</body>
+</html>

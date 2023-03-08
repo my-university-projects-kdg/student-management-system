@@ -1,0 +1,186 @@
+2022-10-17 00:04:33,817 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.4.1 on DESKTOP-NO73FNN with PID 13296 (C:\Users\Ransf\Desktop\be\kdg\ACS201\Programming 3\semester1\student_project\build\classes\java\main started by Ransf in C:\Users\Ransf\Desktop\be\kdg\ACS201\Programming 3\semester1\student_project)
+2022-10-17 00:04:33,823 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2022-10-17 00:04:34,618 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8080 (http)
+2022-10-17 00:04:34,628 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8080"]
+2022-10-17 00:04:34,629 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
+2022-10-17 00:04:34,630 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
+2022-10-17 00:04:34,719 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2022-10-17 00:04:34,719 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 836 ms
+2022-10-17 00:04:34,959 INFO org.springframework.boot.autoconfigure.web.servlet.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2022-10-17 00:04:35,101 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8080"]
+2022-10-17 00:04:35,119 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 8080 (http) with context path ''
+2022-10-17 00:04:35,129 INFO org.springframework.boot.StartupInfoLogger [main] Started StudentProjectApplication in 1.79 seconds (JVM running for 2.361)
+2022-10-17 00:04:41,191 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.4.1 on DESKTOP-NO73FNN with PID 18268 (C:\Users\Ransf\Desktop\be\kdg\ACS201\Programming 3\semester1\student_project\build\classes\java\main started by Ransf in C:\Users\Ransf\Desktop\be\kdg\ACS201\Programming 3\semester1\student_project)
+2022-10-17 00:04:41,194 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2022-10-17 00:04:41,893 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8080 (http)
+2022-10-17 00:04:41,900 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8080"]
+2022-10-17 00:04:41,901 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
+2022-10-17 00:04:41,901 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
+2022-10-17 00:04:41,984 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2022-10-17 00:04:41,985 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 740 ms
+2022-10-17 00:04:42,187 INFO org.springframework.boot.autoconfigure.web.servlet.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2022-10-17 00:04:42,300 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8080"]
+2022-10-17 00:04:42,316 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 8080 (http) with context path ''
+2022-10-17 00:04:42,324 INFO org.springframework.boot.StartupInfoLogger [main] Started StudentProjectApplication in 1.493 seconds (JVM running for 2.057)
+2022-10-17 00:06:44,800 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.4.1 on DESKTOP-NO73FNN with PID 4464 (C:\Users\Ransf\Desktop\be\kdg\ACS201\Programming 3\semester1\student_project\build\classes\java\main started by Ransf in C:\Users\Ransf\Desktop\be\kdg\ACS201\Programming 3\semester1\student_project)
+2022-10-17 00:06:44,803 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2022-10-17 00:06:45,514 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8080 (http)
+2022-10-17 00:06:45,523 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8080"]
+2022-10-17 00:06:45,524 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
+2022-10-17 00:06:45,525 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
+2022-10-17 00:06:45,622 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2022-10-17 00:06:45,622 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 769 ms
+2022-10-17 00:06:45,855 INFO org.springframework.boot.autoconfigure.web.servlet.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2022-10-17 00:06:46,012 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8080"]
+2022-10-17 00:06:46,027 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 8080 (http) with context path ''
+2022-10-17 00:06:46,036 INFO org.springframework.boot.StartupInfoLogger [main] Started StudentProjectApplication in 1.603 seconds (JVM running for 2.098)
+2022-10-17 00:07:06,812 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.4.1 on DESKTOP-NO73FNN with PID 8652 (C:\Users\Ransf\Desktop\be\kdg\ACS201\Programming 3\semester1\student_project\build\classes\java\main started by Ransf in C:\Users\Ransf\Desktop\be\kdg\ACS201\Programming 3\semester1\student_project)
+2022-10-17 00:07:06,815 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2022-10-17 00:07:07,534 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8080 (http)
+2022-10-17 00:07:07,544 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8080"]
+2022-10-17 00:07:07,545 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
+2022-10-17 00:07:07,545 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
+2022-10-17 00:07:07,644 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2022-10-17 00:07:07,645 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 779 ms
+2022-10-17 00:07:07,838 INFO org.springframework.boot.autoconfigure.web.servlet.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2022-10-17 00:07:07,957 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8080"]
+2022-10-17 00:07:07,972 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 8080 (http) with context path ''
+2022-10-17 00:07:07,980 INFO org.springframework.boot.StartupInfoLogger [main] Started StudentProjectApplication in 1.515 seconds (JVM running for 1.993)
+2022-10-17 00:08:26,085 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.4.1 on DESKTOP-NO73FNN with PID 11656 (C:\Users\Ransf\Desktop\be\kdg\ACS201\Programming 3\semester1\student_project\build\classes\java\main started by Ransf in C:\Users\Ransf\Desktop\be\kdg\ACS201\Programming 3\semester1\student_project)
+2022-10-17 00:08:26,089 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2022-10-17 00:08:26,847 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8080 (http)
+2022-10-17 00:08:26,859 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8080"]
+2022-10-17 00:08:26,860 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
+2022-10-17 00:08:26,860 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
+2022-10-17 00:08:26,952 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2022-10-17 00:08:26,952 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 814 ms
+2022-10-17 00:08:27,160 INFO org.springframework.boot.autoconfigure.web.servlet.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2022-10-17 00:08:27,301 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8080"]
+2022-10-17 00:08:27,320 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 8080 (http) with context path ''
+2022-10-17 00:08:27,329 INFO org.springframework.boot.StartupInfoLogger [main] Started StudentProjectApplication in 1.606 seconds (JVM running for 2.101)
+2022-10-17 00:10:09,929 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.4.1 on DESKTOP-NO73FNN with PID 20440 (C:\Users\Ransf\Desktop\be\kdg\ACS201\Programming 3\semester1\student_project\build\classes\java\main started by Ransf in C:\Users\Ransf\Desktop\be\kdg\ACS201\Programming 3\semester1\student_project)
+2022-10-17 00:10:09,931 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2022-10-17 00:10:10,683 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8080 (http)
+2022-10-17 00:10:10,693 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8080"]
+2022-10-17 00:10:10,694 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
+2022-10-17 00:10:10,695 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
+2022-10-17 00:10:10,774 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2022-10-17 00:10:10,775 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 796 ms
+2022-10-17 00:10:10,975 INFO org.springframework.boot.autoconfigure.web.servlet.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2022-10-17 00:10:11,107 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8080"]
+2022-10-17 00:10:11,127 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 8080 (http) with context path ''
+2022-10-17 00:10:11,145 INFO org.springframework.boot.StartupInfoLogger [main] Started StudentProjectApplication in 1.617 seconds (JVM running for 2.154)
+2022-10-17 00:12:56,044 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.4.1 on DESKTOP-NO73FNN with PID 24540 (C:\Users\Ransf\Desktop\be\kdg\ACS201\Programming 3\semester1\student_project\build\classes\java\main started by Ransf in C:\Users\Ransf\Desktop\be\kdg\ACS201\Programming 3\semester1\student_project)
+2022-10-17 00:12:56,047 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2022-10-17 00:12:56,812 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8080 (http)
+2022-10-17 00:12:56,824 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8080"]
+2022-10-17 00:12:56,825 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
+2022-10-17 00:12:56,825 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
+2022-10-17 00:12:56,908 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2022-10-17 00:12:56,908 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 810 ms
+2022-10-17 00:12:57,120 INFO org.springframework.boot.autoconfigure.web.servlet.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2022-10-17 00:12:57,246 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8080"]
+2022-10-17 00:12:57,263 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 8080 (http) with context path ''
+2022-10-17 00:12:57,272 INFO org.springframework.boot.StartupInfoLogger [main] Started StudentProjectApplication in 1.61 seconds (JVM running for 2.116)
+2022-10-17 00:13:13,221 INFO org.apache.juli.logging.DirectJDKLog [http-nio-8080-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2022-10-17 00:13:13,222 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8080-exec-1] Initializing Servlet 'dispatcherServlet'
+2022-10-17 00:13:13,223 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8080-exec-1] Completed initialization in 1 ms
+2022-10-17 00:13:56,366 ERROR org.apache.juli.logging.DirectJDKLog [http-nio-8080-exec-5] Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed; nested exception is java.lang.NullPointerException: Cannot invoke "java.util.List.forEach(java.util.function.Consumer)" because the return value of "be.kdg.programming5.domain.Student.getCourseList()" is null] with root cause
+java.lang.NullPointerException: Cannot invoke "java.util.List.forEach(java.util.function.Consumer)" because the return value of "be.kdg.programming5.domain.Student.getCourseList()" is null
+	at be.kdg.programming5.repository.StudentRepositoryImpl.lambda$createCourse$1(StudentRepositoryImpl.java:64)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at be.kdg.programming5.repository.StudentRepositoryImpl.lambda$createCourse$2(StudentRepositoryImpl.java:63)
+	at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:992)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at be.kdg.programming5.repository.StudentRepositoryImpl.lambda$createCourse$3(StudentRepositoryImpl.java:61)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at be.kdg.programming5.repository.StudentRepositoryImpl.createCourse(StudentRepositoryImpl.java:61)
+	at be.kdg.programming5.repository.StudentRepositoryImpl.createStudent(StudentRepositoryImpl.java:51)
+	at be.kdg.programming5.service.StudentServiceImpl.addStudent(StudentServiceImpl.java:38)
+	at be.kdg.programming5.controller.StudentController.saveStudent(StudentController.java:61)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:205)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:150)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:895)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:808)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1071)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:964)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:909)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:681)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:764)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:227)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:197)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:97)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:541)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:135)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:92)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:78)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:360)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:65)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:890)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1789)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:49)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+2022-10-17 00:14:54,400 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.4.1 on DESKTOP-NO73FNN with PID 6460 (C:\Users\Ransf\Desktop\be\kdg\ACS201\Programming 3\semester1\student_project\build\classes\java\main started by Ransf in C:\Users\Ransf\Desktop\be\kdg\ACS201\Programming 3\semester1\student_project)
+2022-10-17 00:14:54,404 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2022-10-17 00:14:55,143 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8080 (http)
+2022-10-17 00:14:55,154 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8080"]
+2022-10-17 00:14:55,155 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
+2022-10-17 00:14:55,155 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
+2022-10-17 00:14:55,238 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2022-10-17 00:14:55,239 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 780 ms
+2022-10-17 00:14:55,460 INFO org.springframework.boot.autoconfigure.web.servlet.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2022-10-17 00:14:55,588 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8080"]
+2022-10-17 00:14:55,607 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 8080 (http) with context path ''
+2022-10-17 00:14:55,617 INFO org.springframework.boot.StartupInfoLogger [main] Started StudentProjectApplication in 1.581 seconds (JVM running for 2.113)
+2022-10-17 00:17:59,956 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.4.1 on DESKTOP-NO73FNN with PID 20168 (C:\Users\Ransf\Desktop\be\kdg\ACS201\Programming 3\semester1\student_project\build\classes\java\main started by Ransf in C:\Users\Ransf\Desktop\be\kdg\ACS201\Programming 3\semester1\student_project)
+2022-10-17 00:17:59,959 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2022-10-17 00:18:00,735 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8080 (http)
+2022-10-17 00:18:00,745 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8080"]
+2022-10-17 00:18:00,745 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
+2022-10-17 00:18:00,745 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
+2022-10-17 00:18:00,827 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2022-10-17 00:18:00,828 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 815 ms
+2022-10-17 00:18:01,015 INFO org.springframework.boot.autoconfigure.web.servlet.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2022-10-17 00:18:01,129 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8080"]
+2022-10-17 00:18:01,143 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 8080 (http) with context path ''
+2022-10-17 00:18:01,152 INFO org.springframework.boot.StartupInfoLogger [main] Started StudentProjectApplication in 1.564 seconds (JVM running for 2.049)
+2022-10-17 00:18:12,386 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.4.1 on DESKTOP-NO73FNN with PID 18480 (C:\Users\Ransf\Desktop\be\kdg\ACS201\Programming 3\semester1\student_project\build\classes\java\main started by Ransf in C:\Users\Ransf\Desktop\be\kdg\ACS201\Programming 3\semester1\student_project)
+2022-10-17 00:18:12,389 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2022-10-17 00:18:13,134 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8080 (http)
+2022-10-17 00:18:13,146 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8080"]
+2022-10-17 00:18:13,146 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
+2022-10-17 00:18:13,147 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
+2022-10-17 00:18:13,239 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2022-10-17 00:18:13,239 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 806 ms
+2022-10-17 00:18:13,452 INFO org.springframework.boot.autoconfigure.web.servlet.WelcomePageHandlerMapping [main] Adding welcome page template: index
+2022-10-17 00:18:13,570 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8080"]
+2022-10-17 00:18:13,587 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 8080 (http) with context path ''
+2022-10-17 00:18:13,597 INFO org.springframework.boot.StartupInfoLogger [main] Started StudentProjectApplication in 1.619 seconds (JVM running for 2.269)

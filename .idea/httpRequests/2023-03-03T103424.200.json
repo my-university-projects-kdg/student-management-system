@@ -1,0 +1,27 @@
+{
+  "id": 3,
+  "firstName": "Bob",
+  "lastName": "Smith",
+  "gender": "MALE",
+  "birthdate": "2002-03-03",
+  "email": "bob.smith@example.com",
+  "group": {
+    "id": 1,
+    "name": "Team 1",
+    "seats": 3
+  },
+  "courses": [
+    {
+      "id": 1,
+      "name": "Web Development",
+      "description": "Introduction to HTML/CSS/JavaScript/PHP",
+      "registrationDate": "2023-03-03"
+    },
+    {
+      "id": 2,
+      "name": "Python for Data Science",
+      "description": "Introduction to Pandas/Numpy/Scikit-learn",
+      "registrationDate": "2023-03-03"
+    }
+  ]
+}

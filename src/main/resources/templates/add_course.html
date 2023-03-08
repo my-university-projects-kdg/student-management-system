@@ -1,0 +1,44 @@
+<!DOCTYPE HTML>
+<html xmlns:th="http://www.thymeleaf.org" lang="">
+<head>
+    <title>Add Course</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <link rel="stylesheet" th:href="@{/webjars/bootstrap/css/bootstrap.min.css}"/>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+    <script type="module" src="/js/add_course.js" defer></script>
+    <script defer th:src="@{/webjars/bootstrap/js/bootstrap.bundle.min.js}"></script>
+</head>
+<body>
+
+<header>
+    <div th:replace="~{fragments/navbar::my-nav}"></div>
+</header>
+
+<div class="container mt-5">
+
+    <form id="addCourseForm" class="p-md-5 form-inline card  row ">
+        <h4 class=" card-header text-uppercase text-center font-weight-bold">Add New Course</h4>
+        <div class="form-group mb-2">
+            <label for="courseName" class="form-label">Course Name</label>
+            <input type="text" class="form-control" id="courseName" placeholder="Programming 5" required
+                   minlength="5">
+            <div class="invalid-feedback">
+                Please enter a name of min length 5 .
+            </div>
+        </div>
+        <div class="form-group mb-2">
+            <label for="courseDescription" class="form-label">Course Description</label>
+            <input type="text" class="form-control" id="courseDescription" placeholder="Advanced Programming"
+                   required>
+            <div class="invalid-feedback">
+                Please enter a description.
+            </div>
+        </div>
+        <button type="button" class="btn btn-primary">Submit</button>
+        <p id="successMessage"></p>
+    </form>
+</div>
+</body>
+</html>

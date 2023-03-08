@@ -1,0 +1,39 @@
+package be.kdg.programming5.repository.database;
+
+import be.kdg.programming5.domain.User;
+import be.kdg.programming5.repository.UserRepository;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.CommandLineRunner;
+import org.springframework.security.crypto.password.PasswordEncoder;
+import org.springframework.stereotype.Component;
+
+import java.util.ArrayList;
+import java.util.List;
+
+import static be.kdg.programming5.security.ApplicationUserRole.ADMIN;
+
+@Component
+public class Seeder implements CommandLineRunner {
+    private final PasswordEncoder encoder;
+    private final UserRepository userRepository;
+
+    @Autowired
+    public Seeder(PasswordEncoder encoder, UserRepository userRepository) {
+        this.encoder = encoder;
+        this.userRepository = userRepository;
+    }
+
+    @Override
+    public void run(String... args) throws Exception {
+
+        List<User> admins = new ArrayList<>(List.of(
+                new User("admin", "admin", ADMIN),
+                new User("admin1", "admin12", ADMIN),
+                new User("admin2", "admin23", ADMIN)
+        ));
+        admins.forEach(admin -> {
+            admin.setPassword(encoder.encode(admin.getPassword()));
+            userRepository.save(admin);
+        });
+    }
+}

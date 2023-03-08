@@ -1,0 +1,424 @@
+<!DOCTYPE HTML>
+<html lang="">
+<head>
+    <title>Courses</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/webjars/bootstrap/5.2.3/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+    <script type="module" src="/js/course.js" defer></script>
+    <script type="module" src="/js/courses.js" defer></script>
+    <script type="module" src="/js/add_course.js" defer></script>
+    <script type="module" src="/js/search_courses.js" defer></script>
+    <script defer src="/webjars/bootstrap/5.2.3/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+
+<header>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid align-items-lg-center text-left">
+            <a class="navbar-brand  card-title" href="/home">Students Managements System</a>
+
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <ul class="navbar-nav mb-1 me-auto mb-lg-0 collapse navbar-collapse" id="navbarSupportedContent">
+                <!--            <a href="/homePage/waiters" class="nav-link nav-tabs">Waiters</a>-->
+                <!--            <a href="/homePage/restaurants" class="nav-link nav-tabs">Restaurants</a>-->
+                <!--            <a href="/homePage/meals" class="nav-link nav-tabs">Services</a>-->
+                <!--            <a href="/homePage/history" class="nav-link nav-tabs">History</a>-->
+                <li class="nav-item">
+                    <a href="/students" class="nav-link active ">Students</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/courses" class="nav-link ">Courses</a>
+
+                </li>
+                <li class="nav-item">
+                    <a href="/group" class="nav-link ">Groups</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/history" class="nav-link ">History</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/students/search" class="nav-link ">Search</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!--    <div th:replace="~{fragments/navbar::navigationbar(0)}"></div>-->
+</header>
+<div class="container">
+    <div class="container-fluid mt-5">
+
+        <div class="row align-items-center justify-content-center ">
+            <div class="  col-8 justify-items-md-center">
+                <h3>Search Courses</h3>
+                <label for="searchValue" class="form-label">Enter a part of the course's name or description</label>
+                <input id="searchValue" class="form-control">
+            </div>
+        </div>
+
+        <h6 id="show_addCourseForm"><a href="#">Click To Add New Course</a></h6>
+        <h6 id="viewAllCourses"><a href="#">Click To View All Courses</a></h6>
+        <form id="addCourseForm" class="p-md-5 form-inline card  row ">
+            <h4 class=" card-header text-uppercase text-center font-weight-bold">Add New Course</h4>
+            <!--                <div class="mb-3 ">-->
+            <div class="form-group mb-2">
+                <label for="courseName" class="form-label">Course Name</label>
+                <input type="text" class="form-control" id="courseName" placeholder="Programming 5" required
+                       minlength="5">
+                <div class="invalid-feedback">
+                    Please enter a name of min length 5 .
+                </div>
+            </div>
+            <!--                <div class="mb-3 ">-->
+            <div class="form-group mb-2">
+                <label for="courseDescription" class="form-label">Course Description</label>
+                <input type="text" class="form-control" id="courseDescription" placeholder="Advanced Programming"
+                       required>
+                <div class="invalid-feedback">
+                    Please enter a description.
+                </div>
+            </div>
+            <button type="button" class="btn btn-primary">Submit</button>
+        </form>
+
+        <div id="row_1" class="row m-5">
+            <main class="col-6">
+                <div class="panel-heading">
+                    <h3>List of courses</h3>
+                </div>
+                <table class="table" id="coursesTable">
+                    <thead>
+                    <tr>
+                        <th>Course Name</th>
+                        <th>Description</th>
+                        <th>Action</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr id="course_5">
+                        <td>Cloud Computing</td>
+                        <td>Introduction to AWS/Azure/GCP/DevOps</td>
+                        <!--                        <td ><a th:href="@{/course(id=${course.id})}">Details</a></td>-->
+                        <td>
+                            <button class="btn-danger btn">delete</button>
+                        </td>
+                    </tr>
+                    <tr id="course_6">
+                        <td>Cybersecurity</td>
+                        <td>Introduction to Penetration Testing/Ethical Hacking</td>
+                        <!--                        <td ><a th:href="@{/course(id=${course.id})}">Details</a></td>-->
+                        <td>
+                            <button class="btn-danger btn">delete</button>
+                        </td>
+                    </tr>
+                    <tr id="course_7">
+                        <td>Data Visualization</td>
+                        <td>Introduction to Tableau/Power BI/D3.js</td>
+                        <!--                        <td ><a th:href="@{/course(id=${course.id})}">Details</a></td>-->
+                        <td>
+                            <button class="btn-danger btn">delete</button>
+                        </td>
+                    </tr>
+                    <tr id="course_8">
+                        <td>Blockchain</td>
+                        <td>Introduction to Ethereum/Smart Contracts/Distributed Ledgers</td>
+                        <!--                        <td ><a th:href="@{/course(id=${course.id})}">Details</a></td>-->
+                        <td>
+                            <button class="btn-danger btn">delete</button>
+                        </td>
+                    </tr>
+                    <tr id="course_9">
+                        <td>Agile Development</td>
+                        <td>Introduction to Scrum/Kanban/Lean</td>
+                        <!--                        <td ><a th:href="@{/course(id=${course.id})}">Details</a></td>-->
+                        <td>
+                            <button class="btn-danger btn">delete</button>
+                        </td>
+                    </tr>
+                    <tr id="course_10">
+                        <td>Game Development</td>
+                        <td>Introduction to Unity/Unreal Engine/Game Design</td>
+                        <!--                        <td ><a th:href="@{/course(id=${course.id})}">Details</a></td>-->
+                        <td>
+                            <button class="btn-danger btn">delete</button>
+                        </td>
+                    </tr>
+                    <tr id="course_11">
+                        <td>Digital Marketing</td>
+                        <td>Introduction to SEO/SEM/Social Media Marketing</td>
+                        <!--                        <td ><a th:href="@{/course(id=${course.id})}">Details</a></td>-->
+                        <td>
+                            <button class="btn-danger btn">delete</button>
+                        </td>
+                    </tr>
+                    <tr id="course_12">
+                        <td>UI/UX Design</td>
+                        <td>Introduction to User Research/Wireframing/Prototyping</td>
+                        <!--                        <td ><a th:href="@{/course(id=${course.id})}">Details</a></td>-->
+                        <td>
+                            <button class="btn-danger btn">delete</button>
+                        </td>
+                    </tr>
+                    <tr id="course_13">
+                        <td>Data Structures and Algorithms</td>
+                        <td>Introduction to Sorting/Searching/Graph Algorithms</td>
+                        <!--                        <td ><a th:href="@{/course(id=${course.id})}">Details</a></td>-->
+                        <td>
+                            <button class="btn-danger btn">delete</button>
+                        </td>
+                    </tr>
+                    <tr id="course_14">
+                        <td>Robotics</td>
+                        <td>Introduction to ROS/Arduino/Raspberry Pi</td>
+                        <!--                        <td ><a th:href="@{/course(id=${course.id})}">Details</a></td>-->
+                        <td>
+                            <button class="btn-danger btn">delete</button>
+                        </td>
+                    </tr>
+                    <tr id="course_15">
+                        <td>Artificial Intelligence Ethics</td>
+                        <td>Introduction to Bias/Fairness/Transparency/Accountability</td>
+                        <!--                        <td ><a th:href="@{/course(id=${course.id})}">Details</a></td>-->
+                        <td>
+                            <button class="btn-danger btn">delete</button>
+                        </td>
+                    </tr>
+                    <tr id="course_1">
+                        <td>Web Development</td>
+                        <td>Introduction to HTML/CSS/JavaScript/PHP</td>
+                        <!--                        <td ><a th:href="@{/course(id=${course.id})}">Details</a></td>-->
+                        <td>
+                            <button class="btn-danger btn">delete</button>
+                        </td>
+                    </tr>
+                    <tr id="course_2">
+                        <td>Python for Data Science</td>
+                        <td>Introduction to Pandas/Numpy/Scikit-learn</td>
+                        <!--                        <td ><a th:href="@{/course(id=${course.id})}">Details</a></td>-->
+                        <td>
+                            <button class="btn-danger btn">delete</button>
+                        </td>
+                    </tr>
+                    <tr id="course_3">
+                        <td>Mobile App Development</td>
+                        <td>Introduction to Android/iOS App Development</td>
+                        <!--                        <td ><a th:href="@{/course(id=${course.id})}">Details</a></td>-->
+                        <td>
+                            <button class="btn-danger btn">delete</button>
+                        </td>
+                    </tr>
+                    <tr id="course_4">
+                        <td>Machine Learning</td>
+                        <td>Introduction to Supervised/Unsupervised Learning/Neural Networks</td>
+                        <!--                        <td ><a th:href="@{/course(id=${course.id})}">Details</a></td>-->
+                        <td>
+                            <button class="btn-danger btn">delete</button>
+                        </td>
+                    </tr>
+                    </tbody>
+                </table>
+            </main>
+            <aside class="col-6">
+                <div class="panel-heading">
+                    <h3>Enrolled Students</h3>
+                </div>
+                <table class="table" id="studentsPerCourseAside">
+                    <thead>
+                    <tr>
+                        <th>First Name</th>
+                        <th>Last Name</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    </tbody>
+                </table>
+            </aside>
+        </div>
+
+
+        <div class="row mt-5" id="row_2">
+            <main class="col-6">
+                <div class="panel-heading">
+                    <h3>Search Results</h3>
+                </div>
+                <table class="table" id="search_results">
+                    <thead>
+                    <tr>
+                        <th>Course Name</th>
+                        <th>Description</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    </tbody>
+                </table>
+            </main>
+            <aside class="col-6">
+                <div class="panel-heading">
+                    <h3>Enrolled Students</h3>
+                </div>
+                <table class="table">
+                    <thead>
+                    <tr>
+                        <th>First Name</th>
+                        <th>Last Name</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    </tbody>
+                </table>
+            </aside>
+        </div>
+
+        <a onclick="history.back()">Back</a>
+
+    </div>
+</div>
+<div class=footer>
+    <div class="blockquote-footer">
+        <footer class="text-center  ">
+            <!-- Section: Social media -->
+            <section class="d-flex justify-content-center justify-content-lg-between p-4 border-bottom">
+                <!-- Left -->
+                <div class="me-5 d-none d-lg-block">
+                    <span>Get connected with us on social networks:</span>
+                </div>
+                <!-- Left -->
+
+                <!-- Right -->
+                <div>
+                    <a href="" class="me-4 text-reset">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="" class="me-4 text-reset">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="" class="me-4 text-reset">
+                        <i class="fab fa-google"></i>
+                    </a>
+                    <a href="" class="me-4 text-reset">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="" class="me-4 text-reset">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="" class="me-4 text-reset">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+                <!-- Right -->
+            </section>
+            <!-- Section: Social media -->
+
+            <!-- Section: Links  -->
+            <section class="">
+                <div class="container text-center text-md-start mt-5">
+                    <!-- Grid row -->
+                    <div class="row mt-3">
+                        <!-- Grid column -->
+                        <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+                            <!-- Content -->
+                            <h6 class="text-uppercase fw-bold mb-4">
+                                <i class="fas fa-gem me-3"></i>Company name
+                            </h6>
+                            <p>
+                                Here you can use rows and columns to organize your footer content. Lorem ipsum
+                                dolor sit amet, consectetur adipisicing elit.
+                            </p>
+                        </div>
+                        <!-- Grid column -->
+
+                        <!-- Grid column -->
+                        <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+                            <!-- Links -->
+                            <h6 class="text-uppercase fw-bold mb-4">
+                                Products
+                            </h6>
+                            <p>
+                                <a href="#!" class="text-reset">Angular</a>
+                            </p>
+                            <p>
+                                <a href="#!" class="text-reset">React</a>
+                            </p>
+                            <p>
+                                <a href="#!" class="text-reset">Vue</a>
+                            </p>
+                            <p>
+                                <a href="#!" class="text-reset">Laravel</a>
+                            </p>
+                        </div>
+                        <!-- Grid column -->
+
+                        <!-- Grid column -->
+                        <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+                            <!-- Links -->
+                            <h6 class="text-uppercase fw-bold mb-4">
+                                Useful links
+                            </h6>
+                            <p>
+                                <a href="#!" class="text-reset">Pricing</a>
+                            </p>
+                            <p>
+                                <a href="#!" class="text-reset">Settings</a>
+                            </p>
+                            <p>
+                                <a href="#!" class="text-reset">Orders</a>
+                            </p>
+                            <p>
+                                <a href="#!" class="text-reset">Help</a>
+                            </p>
+                        </div>
+                        <!-- Grid column -->
+
+                        <!-- Grid column -->
+                        <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+                            <!-- Links -->
+                            <h6 class="text-uppercase fw-bold mb-4">Contact</h6>
+                            <p><i class="fas fa-home me-3"></i> New York, NY 10012, US</p>
+                            <p>
+                                <i class="fas fa-envelope me-3"></i>
+                                info@example.com
+                            </p>
+                            <p><i class="fas fa-phone me-3"></i> + 01 234 567 88</p>
+                            <p><i class="fas fa-print me-3"></i> + 01 234 567 89</p>
+                        </div>
+                        <!-- Grid column -->
+                    </div>
+                    <!-- Grid row -->
+                </div>
+            </section>
+            <!-- Section: Links  -->
+
+            <!-- Copyright -->
+            <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
+                © 2021 Copyright:
+                <a class="text-reset fw-bold" href="https://mdbootstrap.com/">MDBootstrap.com</a>
+            </div>
+            <!-- Copyright -->
+        </footer>
+    </div>
+</div>
+
+
+</body>
+</html>

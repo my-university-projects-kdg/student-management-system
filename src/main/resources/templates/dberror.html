@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <link th:rel="stylesheet" th:href="@{/webjars/bootstrap/css/bootstrap.min.css} "/>
+    <script defer th:src="@{/webjars/bootstrap/js/bootstrap.bundle.min.js}"></script>
+    <title>Database Error</title>
+    <link rel="stylesheet" href="/css/style.css">
+
+</head>
+<body>
+<div class="container mt-5">
+    <div class="card">
+        <div class="card-header bg-danger text-white">
+            <h4>Oops, something went wrong!</h4>
+        </div>
+        <div class="card-body">
+            <p>We're sorry, but there was an error accessing the database.</p>
+            <p>Please try again later or contact customer support if the problem persists.</p>
+            <button onclick="window.history.back();">Go back</button>
+
+        </div>
+    </div>
+</div>
+</body>
+</html>

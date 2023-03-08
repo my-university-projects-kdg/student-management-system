@@ -1,0 +1,31 @@
+package be.kdg.programming5.service;
+
+import be.kdg.programming5.domain.Gender;
+import be.kdg.programming5.domain.Student;
+
+import java.time.LocalDate;
+import java.util.List;
+import java.util.Optional;
+
+/**
+ * Created by
+ *
+ * @author RANSFORD ADDAI
+ * on 07 07/10/2022
+ */
+public interface StudentService {
+	Student getStudentById(Long StudentId);
+
+	List<Student> getAllStudents();
+
+	void removeStudent(Long studentId);
+
+	void updateStudent(Long id, String firstName, String lastName, Gender gender, LocalDate dob, String email);
+
+	Student addStudent(String firstName, String lastName, Gender gender, LocalDate dob, String email);
+
+	List<Student> getStudentByName(String word);
+
+
+
+}

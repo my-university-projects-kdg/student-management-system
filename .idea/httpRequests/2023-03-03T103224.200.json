@@ -1,0 +1,48 @@
+{
+  "id": 1,
+  "name": "Web Development",
+  "description": "Introduction to HTML/CSS/JavaScript/PHP",
+  "registrationDate": "2023-03-03",
+  "students": [
+    {
+      "id": 4,
+      "firstName": "Alice",
+      "lastName": "Johnson",
+      "gender": "FEMALE",
+      "birthdate": "2003-04-04",
+      "email": "alice.johnson@example.com"
+    },
+    {
+      "id": 7,
+      "firstName": "Tom",
+      "lastName": "Wilson",
+      "gender": "MALE",
+      "birthdate": "2006-07-07",
+      "email": "tom.wilson@example.com"
+    },
+    {
+      "id": 5,
+      "firstName": "Mike",
+      "lastName": "Brown",
+      "gender": "MALE",
+      "birthdate": "2004-05-05",
+      "email": "mike.brown@example.com"
+    },
+    {
+      "id": 3,
+      "firstName": "Bob",
+      "lastName": "Smith",
+      "gender": "MALE",
+      "birthdate": "2002-03-03",
+      "email": "bob.smith@example.com"
+    },
+    {
+      "id": 2,
+      "firstName": "Jane",
+      "lastName": "Doe",
+      "gender": "FEMALE",
+      "birthdate": "2001-02-02",
+      "email": "jane.doe@example.com"
+    }
+  ]
+}

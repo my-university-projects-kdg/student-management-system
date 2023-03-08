@@ -1,0 +1,80 @@
+<!DOCTYPE HTML>
+<html xmlns:th="http://www.thymeleaf.org" lang="">
+<head>
+    <title>Students</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <link rel="stylesheet" th:href="@{/webjars/bootstrap/css/bootstrap.min.css}"/>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+    <script defer th:src="@{/webjars/bootstrap/js/bootstrap.bundle.min.js}"></script>
+</head>
+<body>
+
+<header>
+    <div th:replace="~{fragments/navbar::my-nav}"></div>
+</header>
+
+<div class="container">
+    <div class="container-fluid mt-5">
+        <div class="row align-items-center justify-content-center ">
+            <div class="  col-8 justify-items-md-center">
+                <h3>Search Students</h3>
+                <label for="studentSearchValue" class="form-label">Enter a part of a student's name </label>
+                <input id="studentSearchValue" class="form-control">
+            </div>
+        </div>
+        <a th:href="@{/students/addnewstudent}" class="btn btn-primary">Add Student</a>
+
+        <div class="panel-heading">
+            <h3>Students</h3>
+        </div>
+        <div class="panel-body">
+
+            <table class="table table-condensed table-striped">
+                <thead>
+
+                <tr>
+                    <th>First Name</th>
+                    <th>Last Name</th>
+                    <th>Actions</th>
+                </tr>
+                </thead>
+                <tbody>
+
+                <tr th:each="student : *{students}">
+                    <td><a th:text="${student.firstName}" type="text"
+                           th:href="@{students/{id}/profile(id=${student.id})}" class=" table-link">
+
+                    </a></td>
+                    <td><a th:text="${student.lastName}" type="text" class=" table-link"
+                           th:href="@{students/{id}/profile(id=${student.id})}"></a></td>
+                    <!--                        <td>-->
+                    <!--                        				<span th:each="course,iterStat : ${student.courses}">-->
+                    <!--                        					<span th:text="${course.name}"/><th:block-->
+                    <!--                                                th:if="${!iterStat.last}">,</th:block>-->
+                    <!--                        				</span>-->
+                    <!--                        </td>-->
+
+                    <td>
+
+                        <a th:href="@{/students/addcourse/{id}(id=${student.id})}"
+                           class="btn  btn-outline-dark btn-sm">AddToCourse</a>
+                        <a th:href="@{/students/addcourse/{id}(id=${student.id})}"
+                           class="btn btn-outline-secondary btn-sm">AddToGroup</a>
+                        <a th:href="@{students/{id}/profile/edit(id=${student.id})}"
+                           class="btn btn-outline-primary btn-sm">Update</a>
+                        <a th:href="@{/api/v1/management/students/remove/{id}(id=${student.id})}"
+                           class="btn btn-danger btn-sm">Delete</a>
+                    </td>
+                </tr>
+                </tbody>
+            </table>
+
+
+        </div>
+    </div>
+</div>
+<div class="blockquote-footer" th:insert="~{fragments/navbar::footer} "></div>
+</body>
+</html>

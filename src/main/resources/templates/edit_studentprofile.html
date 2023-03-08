@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="https://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Edit Your Profile</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <link rel="stylesheet" th:href="@{/webjars/bootstrap/css/bootstrap.min.css}"/>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script defer th:src="@{/webjars/bootstrap/js/bootstrap.bundle.min.js}">
+    </script>
+</head>
+<body>
+<div th:replace="~{fragments/navbar::my-nav}"></div>
+
+<div class="container">
+    <div class="container-fluid w-75">
+
+
+        <form method="post" th:object="${profile}" th:action="@{/students/student/{id}/profile(id=${profile.id})}">
+            <input type="text" th:field="*{id}" class="form-control" disabled/>
+            <div style="clear: both; display: block; height: 10px;"></div>
+
+            <input type="text" th:field="*{firstName}" class="form-control"
+                   placeholder="Firstname"/>
+            <div style="clear: both; display: block; height: 10px;"></div>
+            <input type="text" th:field="*{lastName}" class="form-control"
+                   placeholder="Lastname"/>
+            <div style="clear: both; display: block; height: 10px;"></div>
+            <input type="text" th:field="*{gender}" class="form-control"
+                   placeholder="Gender"/>
+            <div style="clear: both; display: block; height: 10px;"></div>
+            <input type="date" th:field="*{birthdate}" class="form-control"
+                   placeholder="Birthdate"/>
+            <div style="clear: both; display: block; height: 10px;"></div>
+            <input type="text" th:field="*{email}" class="form-control"
+                   placeholder="Email"/>
+            <div style="clear: both; display: block; height: 10px;"></div>
+            <hr>
+            <!--        <fieldset>-->
+            <!--            <label for="disabledTextInput">Student ID</label>-->
+            <!--            <input type="text" placeholder="Student ID" name="id" id="disabledTextInput"-->
+            <!--                   th:value="${profile.id}" class="form-control" disabled>-->
+            <!--        </fieldset>-->
+
+            <!--        <label for="email">Email</label>-->
+            <!--        <input type="email" placeholder="Email" name="email" id="email"-->
+            <!--               th:value="${profile.getEmail()}" class="form-control" required><br>-->
+
+            <!--        <label for="FirstName">FirstName</label>-->
+            <!--        <input placeholder="FirstName" id="FirstName"-->
+            <!--               name="FirstName"-->
+            <!--               th:value="${profile.firstName}"-->
+            <!--               class="form-control" required><br>-->
+
+            <!--        <label for="LastName">LastName</label>-->
+            <!--        <input placeholder="LastName" id="LastName"-->
+            <!--               name="LastName"-->
+            <!--               th:value="${profile.getLastName()}"-->
+            <!--               class="form-control"-->
+            <!--               required><br>-->
+
+            <!--        <label for="studyYear">studyYear</label>-->
+            <!--        <input placeholder="studyYear" id="studyYear"-->
+            <!--               name="studyYear"-->
+            <!--               type="number"-->
+            <!--               min="1" max="3"-->
+            <!--               th:value="${profile.getGrade}"-->
+            <!--               class="form-control"-->
+            <!--               required><br>-->
+            <input type="submit" value="Apply" class="btn btn-primary">
+        </form>
+    </div>
+</div>
+<a th:onclick="history.back()">Back</a>
+</body>
+<div class=footer>
+    <div class="blockquote-footer" th:insert="~{fragments/navbar::footer} ">
+    </div>
+</div>
+</html>
