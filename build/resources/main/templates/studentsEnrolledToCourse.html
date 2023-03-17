@@ -12,7 +12,7 @@
 </head>
 <body>
 <nav>
-    <div th:replace="~{fragments/navbar::navigationbar(0)}"></div>
+    <div th:replace="~{fragments/fragment::navigationbar(0)}"></div>
 </nav>
 
 <div class="container-fluid w-75">
@@ -52,9 +52,6 @@
     </div>
 </div>
 
-<div class=footer>
-    <div class="blockquote-footer" th:insert="~{fragments/navbar::footer} ">
-    </div>
-</div>
+<footer class="blockquote-footer" th:insert="~{fragments/fragment::footer} "></footer>
 </body>
 </html>

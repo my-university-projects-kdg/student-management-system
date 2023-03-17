@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="">
 <head>
     <title>Database Error</title>
     <!-- Load Bootstrap CSS -->
@@ -18,7 +18,8 @@
         <div class="card-body">
             <p>We're sorry, but there was an error accessing the database.</p>
             <p>Please try again later or contact customer support if the problem persists.</p>
-            <button onclick="window.history.back();">Go back</button>
+            <a class="btn btn-primary btn-lg" th:onclick="history.back()" role="button">Go back to Homepage</a>
+
 
         </div>
     </div>

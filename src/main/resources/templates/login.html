@@ -1,21 +1,38 @@
-<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE HTML>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:sec="http://www.thymeleaf.org/extras/spring-security"
+      lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Login</title>
-    <link rel="stylesheet" th:href="@{/webjars/bootstrap/5.1.2/css/bootstrap.min.css}"/>
-    <script defer th:src="@{/webjars/bootstrap/js/5.1.2/bootstrap.bundle.min.js}"></script>
-    <link rel="stylesheet" th:href="@{/css/style.css}">
-    <link rel="stylesheet" href="/css/style.css">
-    <link rel="stylesheet" th:href="@{/webjars/bootstrap/css/bootstrap.min.css}"/>
-
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-
-    <script defer th:src="@{/webjars/bootstrap/js/bootstrap.bundle.min.js}"></script>
-    <script src="/js/homepage.js" defer></script>
+    <title></title>
+    <thymeleaf th:replace="~{fragments/fragment :: meta_script_link}"></thymeleaf>
 </head>
 <body>
-<div th:replace="~{fragments/navbar::my-nav}"></div>
+
+<nav class=" dropdown-menu navbar navbar-expand-lg navbar-light bg-light" th:fragment="my-nav">
+    <div class="container-fluid align-items-lg-start text-left">
+        <a class="navbar-brand  card-title" href="/">Students Managements System</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <ul class="navbar-nav mb-1 me-auto mb-lg-0 collapse navbar-collapse">
+            <li class="nav-item">
+                <a th:href="@{/}" class="nav-link active ">Home</a></li>
+            <li class="nav-item">
+        </ul>
+    </div>
+
+    <div class="container-fluid align-items-lg-end">
+        <div sec:authorize="isAuthenticated()">
+            <h4>Username:<span sec:authentication="name"></span></h4>
+        </div>
+        <div sec:authorize="isAuthenticated()">
+            <a id="navbar-login-btn-desktop" class="btn  btn-outline-info" th:href="@{/logout}">Logout</a>
+        </div>
+    </div>
+</nav>
 <section class="align-content-center m-5">
     <div class="container-fluid h-custom ">
         <div class="row d-flex justify-content-center align-items-center  ">
@@ -23,10 +40,8 @@
                 <!--    START OF LOGIN PAGE HTML -->
                 <form th:action="@{/login}" th:method="POST" id="loginForms">
                     <div class="d-flex flex-row align-items-center justify-content-center justify-content-lg-start">
-                        <p class="lead fw-normal mb-0 me-3">Sign in </p>
                     </div>
                     <div class="divider d-flex align-items-center my-4">
-                        <p class="text-center fw-bold mx-3 mb-0">Or</p>
                     </div>
                     <!-- Email input -->
                     <div class="form-floating mb-3">
@@ -57,6 +72,7 @@
                                 style="padding-left: 2.5rem; padding-right: 2.5rem;">Login
                         </button>
                         <p id="show_registrationForms" class="small fw-bold mt-2 pt-1 mb-0">Don't have an account? <a
+                                th:href="@{/register}"
                                 class="link-danger">Register</a>
                         </p>
                     </div>
@@ -65,95 +81,6 @@
 
                 <!--    END OF LOGIN PAGE HTML -->
 
-                <!--    START OF REGISTRATION PAGE HTML -->
-                <form action="/signup" id="registrationForms">
-                    <!--                    <div class=" card card-registration justify-content-center align-items-center">-->
-                    <div class=" justify-content-center align-items-center">
-                        <div class="row">
-                            <div class="col">
-                                <!--                            <div class="col-xl-6">-->
-                                <div class="card-body p-md-1 text-black">
-                                    <h3 class="mb-5 text-uppercase">Student registration form</h3>
-                                </div>
-
-                                <div class="row">
-                                    <div class="col-md-6 mb-2">
-                                        <div class="form-outline">
-                                            <input type="text" id="firstname"
-                                                   class="form-control form-control-lg"/>
-                                            <label class="form-label" for="firstname">First name</label>
-                                        </div>
-                                    </div>
-                                    <div class="col-md-6 mb-2">
-                                        <div class="form-outline">
-                                            <input type="text" id="lastname"
-                                                   class="form-control form-control-lg"/>
-                                            <label class="form-label" for="lastname">Last name</label>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <div class="form-outline mb-2">
-                                    <input name="username" type="text" id="email" class="form-control form-control-lg"/>
-                                    <label class="form-label" for="email">Email</label>
-                                </div>
-
-                                <div class="d-md-flex justify-content-start align-items-center mb-4 py-2">
-
-                                    <h6 class="mb-0 me-4">Gender: </h6>
-
-                                    <div class="form-check form-check-inline mb-0 me-4">
-                                        <input class="form-check-input" type="radio" name="inlineRadioOptions"
-                                               id="femaleGender"
-                                               value="option1"/>
-                                        <label class="form-check-label" for="femaleGender">Female</label>
-                                    </div>
-
-                                    <div class="form-check form-check-inline mb-0 me-4">
-                                        <input class="form-check-input" type="radio" name="inlineRadioOptions"
-                                               id="maleGender"
-                                               value="option2"/>
-                                        <label class="form-check-label" for="maleGender">Male</label>
-                                    </div>
-
-                                    <div class="form-check form-check-inline mb-0">
-                                        <input class="form-check-input" type="radio" name="inlineRadioOptions"
-                                               id="otherGender"
-                                               value="option3"/>
-                                        <label class="form-check-label" for="otherGender">Other</label>
-                                    </div>
-
-                                </div>
-
-                                <div class="form-outline mb-2">
-                                    <input type="date" id="dob" class="form-control form-control-lg"/>
-                                    <label class="form-label" for="dob">DOB</label>
-                                </div>
-
-                                <div class="form-outline mb-2">
-                                    <input  name="password" type="password" id="password" class="form-control form-control-lg"/>
-                                    <label class="form-label" for="password">Password</label>
-                                </div>
-                                <div class="form-outline mb-2">
-                                    <input name="password" type="password" id="confirm_password"
-                                           class="form-control form-control-lg"/>
-                                    <label class="form-label" for="confirm_password">Confirm Password</label>
-                                </div>
-
-                                <div class="d-flex justify-content-end pt-3">
-                                    <button type="button" class="btn btn-light btn-lg">Reset all</button>
-                                    <button type="button" class="btn btn-warning btn-lg ms-2">Submit form</button>
-                                </div>
-
-                                <p id="show_loginForms" class="small fw-bold mt-2 pt-1 mb-0">Have an account? <a
-                                        class="link-success">Login</a>
-                                </p>
-
-                            </div>
-                        </div>
-                    </div>
-                </form>
-                <!--    END OF REGISTRATION PAGE HTML -->
             </div>
 
 
@@ -161,6 +88,6 @@
     </div>
 </section>
 
-<div class="blockquote-footer" th:insert="~{fragments/navbar::footer} "></div>
+<footer class="blockquote-footer" th:insert="~{fragments/fragment::footer} "></footer>
 </body>
 </html>

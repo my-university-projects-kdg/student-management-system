@@ -2,6 +2,8 @@ const allRows = document.querySelectorAll("#coursesTable tbody tr");
 const studentPerCourseAside = document.querySelector("aside");
 const tableBodyAside = document.querySelector("#studentsPerCourseAside tbody");
 studentPerCourseAside.style.visibility = "hidden";
+
+
 let handleClick = (event) => {
     if (event.target.tagName.toLowerCase() === "a") {
         return;
@@ -61,3 +63,4 @@ function processActualCourseData(course) {
         }
     }
 }
+

@@ -9,3 +9,11 @@ export const getCookieValue = (cookieName) => {
         }
     }
 }
+
+export const countdown = (element) => {
+    setTimeout(function () {
+        element.style.display = "none";
+    }, 5000);
+}
+
+export const csrfToken = getCookieValue('XSRF-TOKEN');

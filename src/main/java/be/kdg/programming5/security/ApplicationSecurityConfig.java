@@ -23,25 +23,45 @@ public class ApplicationSecurityConfig {
     @Bean
     public SecurityFilterChain filterChain(HttpSecurity http) throws Exception {
         http
-                .csrf().csrfTokenRepository(CookieCsrfTokenRepository.withHttpOnlyFalse())
-                .and()
+//                .csrf()
+//                .csrfTokenRepository(CookieCsrfTokenRepository.withHttpOnlyFalse())
+//                .and()
+//                .httpBasic()
+//                .authenticationEntryPoint(httpStatusEntryPoint())
+//                .and()
+//                .csrf().disable()
+//                .authorizeHttpRequests()
+//                .antMatchers("/register", ",/css/**", "/js/**", "/webjars/**").permitAll()
+////                .antMatchers("/students/**").hasRole(STUDENT.name())
+////                .antMatchers(HttpMethod.POST, "/management/api/**").hasAuthority(COURSE_WRITE.getPermission())
+////                .antMatchers(HttpMethod.PUT, "/management/api/**").hasAuthority(COURSE_WRITE.getPermission())
+////                .antMatchers(HttpMethod.DELETE, "/management/api/**").hasAuthority(COURSE_WRITE.getPermission())
+////                .antMatchers(HttpMethod.GET, "/management/api/**").hasRole(ADMIN.name())
+////                .antMatchers("/", "/courses" ,"/groups").permitAll()
+////                .antMatchers(HttpMethod.GET, "/api/**").permitAll()
+//                .anyRequest()
+//                .authenticated()
+//                .and()
+//                .formLogin()
+//                .loginPage("/login")
+//                .permitAll();
+                .csrf().disable()
                 .httpBasic()
                 .authenticationEntryPoint(httpStatusEntryPoint())
                 .and()
-                .csrf().disable()
-                .authorizeRequests()
-                .antMatchers("/css/**", "/js/**", "/webjars/**").permitAll()
-                .antMatchers("/students/**").hasRole(STUDENT.name())
-                .antMatchers(HttpMethod.POST, "/management/api/**").hasAuthority(COURSE_WRITE.getPermission())
-                .antMatchers(HttpMethod.PUT, "/management/api/**").hasAuthority(COURSE_WRITE.getPermission())
-                .antMatchers(HttpMethod.DELETE, "/management/api/**").hasAuthority(COURSE_WRITE.getPermission())
-                .antMatchers(HttpMethod.GET, "/management/api/**").hasRole(ADMIN.name())
-
-                .anyRequest()
-                .authenticated()
-                .and()
+                .authorizeHttpRequests(
+                        auths ->
+                                auths
+                                        .antMatchers("/register", ",/css/**", "/js/**", "/webjars/**").permitAll()
+                                        .antMatchers("/","/courses","/groups", "/register")
+                                        .permitAll()
+                                        .anyRequest()
+                                        .authenticated())
                 .formLogin()
                 .loginPage("/login")
+                .permitAll()
+                .and()
+                .logout()
                 .permitAll();
 //
         return http.build();

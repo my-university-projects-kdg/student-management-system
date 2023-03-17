@@ -1,11 +1,15 @@
 package be.kdg.programming5.controllers.api.dtos;
 
 import be.kdg.programming5.domain.Gender;
+import lombok.Getter;
+import lombok.Setter;
 import org.springframework.format.annotation.DateTimeFormat;
 
 import javax.validation.constraints.*;
 import java.time.LocalDate;
 
+@Getter
+@Setter
 public class NewStudentDto {
 
     @NotBlank(message = "first name is mandatory")

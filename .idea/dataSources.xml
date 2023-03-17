@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="DataSourceManagerImpl" format="xml" multifile-model="true">
-    <data-source source="LOCAL" name="sms_academy" uuid="b0fd67cd-7d16-487c-a347-8eeed65e7b25">
+    <data-source source="LOCAL" name="sms_academy" uuid="f2b02a6d-b927-4030-b8d0-dc97e3412ddf">
       <driver-ref>postgresql</driver-ref>
       <synchronize>true</synchronize>
       <jdbc-driver>org.postgresql.Driver</jdbc-driver>

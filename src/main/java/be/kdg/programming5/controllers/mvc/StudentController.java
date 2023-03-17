@@ -11,6 +11,7 @@ import org.springframework.ui.Model;
 import org.springframework.validation.BindingResult;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.context.annotation.SessionScope;
+import org.springframework.web.servlet.ModelAndView;
 
 import javax.servlet.http.HttpServletRequest;
 import javax.validation.Valid;
@@ -26,6 +27,7 @@ import javax.validation.Valid;
 @Slf4j
 public class StudentController {
 
+    private static final int LIMIT = 5;
     private final SessionHistoryService sessionHistoryService;
     private final StudentService studentService;
     private String word = "";
@@ -37,14 +39,23 @@ public class StudentController {
 
     }
 
+    @GetMapping("/students")
+    public ModelAndView showCoursesPage(@RequestParam(defaultValue = "0") int pageNumber) {
 
-   @GetMapping("/students")
-    public String viewAllStudents(Model model, HttpServletRequest request) {
-        sessionHistoryService.addSessionToHistory(request.getRequestURI());
-        log.info("controller is running viewAllStudents!");
-        model.addAttribute("students", studentService.getAllStudents());
-        return "students";
+        var mav = new ModelAndView();
+        mav.setViewName("students");
+        var page = studentService.getStudentsPage(pageNumber, LIMIT);
+        mav.addObject("students", page);
+        return mav;
     }
+
+//    @GetMapping("/students")
+//    public String viewAllStudents(Model model, HttpServletRequest request) {
+//        sessionHistoryService.addSessionToHistory(request.getRequestURI());
+//        log.info("controller is running viewAllStudents!");
+//        model.addAttribute("students", studentService.getAllStudents());
+//        return "students";
+//    }
 
 
     @GetMapping("/students/addnewstudent")

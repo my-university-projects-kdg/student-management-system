@@ -1,9 +1,12 @@
 package be.kdg.programming5.controllers.api;
 
-import be.kdg.programming5.controllers.api.dtos.*;
+import be.kdg.programming5.controllers.api.dtos.CourseDto;
+import be.kdg.programming5.controllers.api.dtos.CourseStudentDto;
+import be.kdg.programming5.controllers.api.dtos.NewCourseDto;
+import be.kdg.programming5.security.AdminOnly;
 import be.kdg.programming5.service.CourseService;
+import lombok.extern.slf4j.Slf4j;
 import org.modelmapper.ModelMapper;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -12,19 +15,35 @@ import javax.validation.Valid;
 import java.util.List;
 import java.util.stream.Collectors;
 
+/**
+ * This is a REST API controller for managing courses and students.
+ * The controller is responsible for handling HTTP requests and responses for CRUD (Create, Read, Update, Delete) operations on courses and students.
+ */
+@Slf4j
 @RestController
 @RequestMapping("/api/courses")
 public class CoursesController {
-
+    /**
+     * The course service that provides access to course data.
+     */
     private final CourseService courseService;
+
+    /**
+     * The model mapper for mapping objects to DTOs.
+     */
     private final ModelMapper modelMapper;
 
-    @Autowired
     public CoursesController(CourseService courseService, ModelMapper modelMapper) {
         this.courseService = courseService;
         this.modelMapper = modelMapper;
     }
 
+    /**
+     * Searches for courses that match a specified search value.
+     *
+     * @param searchValue The search value to match.
+     * @return A response entity containing a list of matching courses or a NO_CONTENT response if no courses were found.
+     */
 
     @GetMapping()
     public ResponseEntity<List<CourseDto>> searchCourses(@RequestParam String searchValue) {
@@ -34,28 +53,98 @@ public class CoursesController {
         } else {
             System.out.println(courses);
             return new ResponseEntity<>(courses.stream().map(course -> new CourseDto(course.getId(),
-                    course.getName(), course.getDescription(), course.getRegistrationDate(),
-                    course.getStudents().stream().map(student ->
-                                    new CourseStudentDto(student.getId(), student.getFirstName(), student.getLastName(),
-                                            student.getGender(), student.getBirthdate(), student.getEmail()))
-                            .collect(Collectors.toSet()))).collect(Collectors.toSet()).stream().toList(), HttpStatus.OK);
-
+                            course.getName(), course.getDescription(), course.getRegistrationDate(),
+                            course.getStudents().stream().map(student ->
+                                            modelMapper.map(student, CourseStudentDto.class))
+                                    .collect(Collectors.toSet())))
+                    .collect(Collectors.toSet()).stream().toList(),
+                    HttpStatus.OK);
         }
     }
 
+    /**
+     * Retrieves a specific course by its ID.
+     *
+     * @param courseId The ID of the course to retrieve.
+     * @return A response entity containing the retrieved course or a NOT_FOUND response if no course was found.
+     */
     @GetMapping("{courseId}")
     public ResponseEntity<CourseDto> getCourse(@PathVariable Long courseId) {
         var course = courseService.getCourseById(courseId);
         if (course == null) {
             return new ResponseEntity<>(HttpStatus.NOT_FOUND);
         } else {
-            var students = course.getStudents().stream().map(student ->
-                    new CourseStudentDto(student.getId(), student.getFirstName(), student.getLastName(),
-                            student.getGender(), student.getBirthdate(), student.getEmail())).collect(Collectors.toSet());
+            var students = course
+                    .getStudents()
+                    .stream()
+                    .map(student -> modelMapper.map(student, CourseStudentDto.class));
 
             return new ResponseEntity<>(new CourseDto(course.getId(), course.getName(), course.getDescription(),
-                    course.getRegistrationDate(), students), HttpStatus.OK);
+                    course.getRegistrationDate(), students.collect(Collectors.toSet())), HttpStatus.OK);
         }
+    }
+
+    /**
+     * Deletes a course by its ID.
+     *
+     * @param courseId The ID of the course to delete.
+     * @return A response entity with a NO_CONTENT status code if the course was deleted,or a NOT_FOUND status code if no course was found.
+     */
+    @AdminOnly
+    @DeleteMapping("{courseId}")
+    public ResponseEntity<Void> deleteCourse(@PathVariable Long courseId) {
+        var course = courseService.getCourseById(courseId);
+        if (course == null) {
+            return new ResponseEntity<>(HttpStatus.NOT_FOUND);
+        } else {
+            courseService.deleteCourseById(courseId);
+            log.info(String.format("Course Id %d deleted", courseId));
+            return new ResponseEntity<>(HttpStatus.NO_CONTENT);
+        }
+    }
+
+    /**
+     * Create a new course
+     *
+     * @param newCourse Object to create the course.
+     * @return ResponseEntity with the newCourseDto object and an HTTP status code.
+     */
+
+    @AdminOnly
+    @PostMapping()
+    public ResponseEntity<NewCourseDto> createNewCourse(@RequestBody @Valid NewCourseDto newCourse) {
+        courseService.addCourse(newCourse.getName(), newCourse.getDescription());
+
+        return new ResponseEntity<>(modelMapper.map(newCourse, NewCourseDto.class), HttpStatus.CREATED);
+    }
+
+
+    /**
+     * Endpoint to update an existing course.
+     *
+     * @param courseId      ID of the course to update.
+     * @param updatedCourse DTO object representing the updated course.
+     * @return ResponseEntity with the updated CourseDto object and an HTTP status code.
+     */
+    @AdminOnly
+    @PatchMapping("/{courseId}")
+    public ResponseEntity<CourseDto> updateCourse(@PathVariable Long courseId, @RequestBody @Valid CourseDto updatedCourse) {
+        var existingCourse = courseService.getCourseById(courseId);
+        if (existingCourse == null) {
+            return new ResponseEntity<>(HttpStatus.NOT_FOUND);
+        } else {
+            existingCourse.setName(updatedCourse.getName());
+            existingCourse.setDescription(updatedCourse.getDescription());
+            courseService.updateCourse(existingCourse.getId(), existingCourse.getName(), existingCourse.getDescription());
+            log.info(String.format("Course %s has been updated",updatedCourse));
+            return new ResponseEntity<>(modelMapper.map(updatedCourse, CourseDto.class), HttpStatus.OK);
+        }
+    }
+
+
+    @GetMapping("/pageSize")
+    public int getPageSize() {
+        return 5;
     }
 
 }

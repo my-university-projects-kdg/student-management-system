@@ -3,34 +3,30 @@
       xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
 <head>
     <title>Courses</title>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
-    <link rel="stylesheet" th:href="@{/css/style.css}">
-    <link rel="stylesheet" th:href="@{/webjars/bootstrap/css/bootstrap.min.css}"/>
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="/css/style.css">
-    <script type="module" src="/js/course.js" defer></script>
+    <thymeleaf th:replace="~{fragments/fragment :: meta_script_link}"></thymeleaf>
     <script type="module" src="/js/courses.js" defer></script>
+<!--    <script type="module" src="/js/pagination.js" defer></script>-->
+    <script type="module" src="/js/edit_course.js" defer></script>
+    <script type="module" src="/js/delete_course.js" defer></script>
     <script type="module" src="/js/search_courses.js" defer></script>
-    <script defer th:src="@{/webjars/bootstrap/js/bootstrap.bundle.min.js}"></script>
-
 </head>
 <body>
 
 <header>
-    <div th:replace="~{fragments/navbar::my-nav}"></div>
+    <div th:replace="~{fragments/fragment::my-nav}"></div>
 </header>
-<div class="container">
-    <div class="container-fluid mt-5">
-        <div class="row align-items-center justify-content-center ">
-            <div class="  col-8 justify-items-md-center">
-                <h3>Search Courses</h3>
-                <label for="searchValue" class="form-label">Enter a part of the course's name or description</label>
-                <input id="searchValue" class="form-control">
-            </div>
+<main>
+    <div class="container">
+        <div class="container-fluid mt-5">
+            <div class="row align-items-center justify-content-center ">
+                <div class="  col-8 justify-items-md-center" sec:authorize="isAuthenticated()">
+                    <h3>Search Courses</h3>
+                    <label for="searchValue" class="form-label">Enter a part of the course's name or description</label>
+                    <input id="searchValue" class="form-control">
+                </div>
 
-            <div id="row_1" class="row m-5">
-                <main class="col-6">
-
+                <div id="row_1" class="row m-5">
+                    <main class="col-8">
 
 
                         <div class="panel-heading">
@@ -41,96 +37,74 @@
                             <tr>
                                 <th>Course Name</th>
                                 <th>Description</th>
-                                <th>Action</th>
+                                <th sec:authorize="hasRole('ROLE_ADMIN')">Action</th>
                             </tr>
                             </thead>
                             <tbody>
                             <tr th:each="course: ${all_courses}" th:id="'course_'+ ${course.id}">
                                 <td th:text="${course.name}"></td>
                                 <td th:text="${course.description}"></td>
-                                <td>
-                                    <button class="btn-danger btn">delete</button>
+                                <td sec:authorize="hasRole('ROLE_ADMIN')">
+                                    <button class="delete-button btn-danger btn">Delete</button>
                                 </td>
-                                <!--                            <td>-->
-                                <!--                                <button class="btn-danger btn">edit</button>-->
-                                <!--                            </td>-->
+                                <td sec:authorize="hasRole('ROLE_ADMIN')">
+                                    <button class="edit-button  btn btn-primary">Edit</button>
+                                </td>
                             </tr>
                             </tbody>
                         </table>
-                </main>
-                <aside class="col">
-                    <div class="panel-heading">
-                        <h3>Enrolled Students</h3>
-                    </div>
-                    <table class="table" id="studentsPerCourseAside">
-                        <thead>
-                        <tr>
-                            <th>First Name</th>
-                            <th>Last Name</th>
-                        </tr>
-                        </thead>
-                        <tbody>
-                        <tr>
-                            <td></td>
-                            <td></td>
-                        </tr>
-                        </tbody>
-                    </table>
-                </aside>
+                        <div>
+                            <span>
+                                Page
+                                <span th:text="${all_courses.number+1}"></span>
+                                of
+                                <span th:text="${all_courses.totalPages}"></span>
+                            </span>
+                            <ul class="pagination">
+
+                                <li class="page-item" th:class="${all_courses.hasPrevious()} ? '': 'disabled'">
+                                    <a class="page-link"
+                                       th:href="@{/courses(pageNumber=${all_courses.previousPageable().pageNumber})}"
+                                       th:if="${all_courses.hasPrevious()}">Previous</a>
+                                </li>
+                                <li class="page-item" th:class="${all_courses.hasNext()} ? '': 'disabled'">
+                                    <a class="page-link"
+                                       th:href="@{/courses(pageNumber=${all_courses.nextPageable().pageNumber})}"
+                                       th:if="${all_courses.hasNext()}">Next</a>
+
+                                </li>
+                            </ul>
+
+
+                        </div>
+                    </main>
+                    <aside class="col" sec:authorize="isAuthenticated()">
+                        <div class="panel-heading">
+                            <h3>Enrolled Students</h3>
+                        </div>
+                        <table class="table" id="studentsPerCourseAside">
+                            <thead>
+                            <tr>
+                                <th>First Name</th>
+                                <th>Last Name</th>
+                            </tr>
+                            </thead>
+                            <tbody>
+                            <tr>
+                                <td></td>
+
+                                <td></td>
+                            </tr>
+                            </tbody>
+                        </table>
+                    </aside>
+                </div>
+                <a th:onclick="history.back()">Back</a>
+
             </div>
-
-
-            <div class="row mt-5" id="row_2">
-                <main class="col-6">
-                    <div class="panel-heading">
-                        <h3>Search Results</h3>
-                    </div>
-                    <table class="table" id="search_results">
-                        <thead>
-                        <tr>
-                            <th>Course Name</th>
-                            <th>Description</th>
-                        </tr>
-                        </thead>
-                        <tbody>
-                        <tr>
-                            <td></td>
-                            <td></td>
-                        </tr>
-                        </tbody>
-                    </table>
-                </main>
-                <aside class="col-6">
-                    <div class="panel-heading">
-                        <h3>Enrolled Students</h3>
-                    </div>
-                    <table class="table">
-                        <thead>
-                        <tr>
-                            <th>First Name</th>
-                            <th>Last Name</th>
-                        </tr>
-                        </thead>
-                        <tbody>
-                        <tr>
-                            <td></td>
-                            <td></td>
-                        </tr>
-                        </tbody>
-                    </table>
-                </aside>
-            </div>
-
-            <a th:onclick="history.back()">Back</a>
-
         </div>
     </div>
-</div>
-
-
-<div class=footer>
-    <div class="blockquote-footer" th:insert="~{fragments/navbar::footer} ">
-    </div>
-</div>
+</main>
+<footer class="blockquote-footer" th:insert="~{fragments/fragment::footer} "></footer>
 </body>
 </html>

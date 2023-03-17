@@ -8,7 +8,7 @@ import org.springframework.stereotype.Service;
 import java.util.List;
 
 @Service
-@Profile("springdata")
+@Profile("spring-data")
 public class GroupServiceImpl implements GroupService {
     private final GroupRepository groupRepository;
 

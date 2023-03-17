@@ -1,11 +1,9 @@
 package be.kdg.programming5.service;
 
 import be.kdg.programming5.domain.Course;
-import be.kdg.programming5.domain.Student;
+import org.springframework.data.domain.Page;
 
-import java.time.LocalDate;
 import java.util.List;
-import java.util.Set;
 
 /**
  * Created by
@@ -22,13 +20,14 @@ public interface CourseService {
 
     Course addCourse(String name, String description);
 
-    Set<Student> getEnrolledStudentsPerCourse(Long courseId);
 
     List<Course> searchCourseByNameOrDescription(String value);
 
 
     void deleteCourseById(Long courseId);
+
     void updateCourse(Long id, String name, String description);
 
 
+    Page<Course> getCoursesPage(int pageNo);
 }

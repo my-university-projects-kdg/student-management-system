@@ -9,7 +9,7 @@
     <script defer th:src="@{/webjars/bootstrap/js/bootstrap.bundle.min.js}"></script>
 </head>
 <body>
-<div th:replace="~{fragments/navbar::my-nav}"></div>
+<div th:replace="~{fragments/fragment::my-nav}"></div>
 
 <div class="container">
 
@@ -103,9 +103,6 @@
     </div>
     </div>
 </div>
-<div class=footer>
-    <div class="blockquote-footer" th:insert="~{fragments/navbar::footer} ">
-    </div>
-</div>
+<footer class="blockquote-footer" th:insert="~{fragments/fragment::footer} "></footer>
 </body>
 </html>

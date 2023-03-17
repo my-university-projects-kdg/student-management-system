@@ -1,0 +1,130 @@
+<!DOCTYPE HTML>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:sec="http://www.thymeleaf.org/extras/spring-security"
+      lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title></title>
+    <thymeleaf th:replace="~{fragments/fragment :: meta_script_link}"></thymeleaf>
+</head>
+<body>
+
+<nav class=" dropdown-menu navbar navbar-expand-lg navbar-light bg-light" th:fragment="my-nav">
+    <div class="container-fluid align-items-lg-start text-left">
+        <a class="navbar-brand  card-title" href="/">Students Managements System</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <ul class="navbar-nav mb-1 me-auto mb-lg-0 collapse navbar-collapse">
+            <li class="nav-item">
+                <a th:href="@{/}" class="nav-link active ">Home</a></li>
+            <li class="nav-item">
+        </ul>
+    </div>
+
+    <div class="container-fluid align-items-lg-end">
+        <div sec:authorize="isAuthenticated()">
+            <h4>Username:<span sec:authentication="name"></span> </h4>
+        </div>
+    </div>
+</nav>
+<section class="align-content-center m-5">
+    <div class="container-fluid h-custom ">
+        <div class="row d-flex justify-content-center align-items-center  ">
+            <div class="col-md-8 col-lg-6 col-xl-4 offset-xl-1">
+
+
+
+<!--                    START OF REGISTRATION PAGE HTML -->
+                                <form th:action="@{/register}" th:method="POST" id="registrationForms">
+                                    <!--                    <div class=" card card-registration justify-content-center align-items-center">-->
+                                    <div class=" justify-content-center align-items-center">
+                                        <div class="row">
+                                            <div class="col">
+                                                <!--                            <div class="col-xl-6">-->
+                                                <div class="card-body p-md-1 text-black">
+                                                    <h3 class="mb-5 text-uppercase">Student registration form</h3>
+                                                </div>
+
+                                                <div class="row">
+                                                    <div class="col-md-6 mb-2">
+                                                        <div class="form-outline">
+                                                            <input type="text" id="firstname"
+                                                                   class="form-control form-control-lg"/>
+                                                            <label class="form-label" for="firstname">First name</label>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-6 mb-2">
+                                                        <div class="form-outline">
+                                                            <input type="text" id="lastname"
+                                                                   class="form-control form-control-lg"/>
+                                                            <label class="form-label" for="lastname">Last name</label>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="form-outline mb-2">
+                                                    <input name="username" type="text" id="email" class="form-control form-control-lg"/>
+                                                    <label class="form-label" for="email">Email</label>
+                                                </div>
+
+                                                <div class="d-md-flex justify-content-start align-items-center mb-4 py-2">
+
+                                                    <h6 class="mb-0 me-4">Gender: </h6>
+                                                    <div class="form-check form-check-inline mb-0 me-4">
+                                                        <input class="form-check-input" type="radio" name="inlineRadioOptions"
+                                                               id="femaleGender"
+                                                               value="option1"/>
+                                                        <label class="form-check-label" for="femaleGender">Female</label>
+                                                    </div>
+                                                    <div class="form-check form-check-inline mb-0 me-4">
+                                                        <input class="form-check-input" type="radio" name="inlineRadioOptions"
+                                                               id="maleGender"
+                                                               value="option2"/>
+                                                        <label class="form-check-label" for="maleGender">Male</label>
+                                                    </div>
+                                                    <div class="form-check form-check-inline mb-0">
+                                                        <input class="form-check-input" type="radio" name="inlineRadioOptions"
+                                                               id="otherGender"
+                                                               value="option3"/>
+                                                        <label class="form-check-label" for="otherGender">Other</label>
+                                                    </div>
+                                                </div>
+                                                <div class="form-outline mb-2">
+                                                    <input type="date" id="dob" class="form-control form-control-lg"/>
+                                                    <label class="form-label" for="dob">DOB</label>
+                                                </div>
+
+                                                <div class="form-outline mb-2">
+                                                    <input name="password" type="password" id="password"
+                                                           class="form-control form-control-lg"/>
+                                                    <label class="form-label" for="password">Password</label>
+                                                </div>
+                                                <div class="form-outline mb-2">
+                                                    <input name="password" type="password" id="confirm_password"
+                                                           class="form-control form-control-lg"/>
+                                                    <label class="form-label" for="confirm_password">Confirm Password</label>
+                                                </div>
+
+                                                <div class="d-flex justify-content-end pt-3">
+                                                    <button type="button" class="btn btn-light btn-lg">Reset all</button>
+                                                    <button type="submit" class="btn btn-warning btn-lg ms-2">Submit form</button>
+                                                </div>
+
+                                                <p id="show_loginForms" class="small fw-bold mt-2 pt-1 mb-0">Have an account? <a
+                                                     th:href="@{/login}"   class="link-success">Login</a>
+                                                </p>
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                </form>
+<!--                    END OF REGISTRATION PAGE HTML -->
+            </div>
+        </div>
+    </div>
+</section>
+<footer class="blockquote-footer" th:insert="~{fragments/fragment::footer} "></footer>
+</body>
+</html>

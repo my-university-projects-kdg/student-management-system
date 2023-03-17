@@ -7,7 +7,7 @@ import org.springframework.data.jpa.repository.Query;
 import org.springframework.stereotype.Repository;
 
 @Repository
-@Profile("springdata")
+@Profile("spring-data")
 public interface GroupRepository extends JpaRepository<Group,Long> {
      Group findGroupByName(String name);
      @Query("SELECT c FROM Group c LEFT JOIN FETCH c.students WHERE c.id = ?1")

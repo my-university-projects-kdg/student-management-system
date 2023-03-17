@@ -1,25 +1,121 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE HTML>
+<html xmlns:th="http://www.thymeleaf.org" lang=""
+      xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <link rel="preconnect" href="https://fonts.gstatic.com">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;700;800&display=swap" rel="stylesheet">
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
-    <link rel="stylesheet" th:href="@{/css/style.css}">
-    <link rel="stylesheet" th:href="@{/webjars/bootstrap/css/bootstrap.min.css}"/>
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="/css/style.css">
-    <script defer th:src="@{/webjars/bootstrap/js/bootstrap.bundle.min.js}"></script>
-    <title>home</title>
+    <title>Home</title>
+    <thymeleaf th:replace="~{fragments/fragment :: meta_script_link}"></thymeleaf>
+
 </head>
+<style>
+    body{
+        background: #131010;
+    }
+    h2 {
+        font-family: "Times New Roman", Times, serif;
+        font-weight: bold;
+    }
+
+    a:link {
+        text-decoration: none;
+    }
+
+    h2 > ul > li {
+        color: cadetblue;
+    }
+
+    h2 > ul > li > h4 > ul > li > a {
+        color: cadetblue;
+        font-family: "Lucida Console", "Courier New", monospace;
+
+    }
+
+    h2 > ul > li > h4 > ul > li>a:hover {
+        background: cadetblue;
+        color: #131010;
+
+        border-style:outset;
+        border-color: #225659;
+        /*border-color:#1a3f41 ;*/
+    }
+
+</style>
 <body>
-<header>
-    <div th:replace="~{fragments/navbar::my-nav}"></div>
-</header>
-<h1>Welcome to our homepage</h1>
-<p>It is currently under construction</p>
+<nav class=" dropdown-menu navbar navbar-expand-lg navbar-light bg-light" th:fragment="my-nav">
+    <div class="container-fluid  justify-content-start align-items-lg-center text-left">
+        <a class="navbar-brand  card-title">Students Managements System</a>
+
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+    </div>
+
+    <div class="container-fluid  align-content-center-lg-center text-left ">
+        <div class=" container-fluid align-content-lg-center text-left" sec:authorize="!isAuthenticated()">
+            <span>Have An Account?</span>
+            <a class="btn  btn-outline-primary" th:href="@{/login}"
+               data-uilc-cta="login" data-uilc-onlogin="hide"> Log in</a>
+        </div>
+        <div class="container-fluid align-items-lg-center text-left" sec:authorize="!isAuthenticated()">
+            <a class="btn  btn-outline-info" th:href="@{/register}"
+               data-uilc-cta="register" data-uilc-onlogin="hide">Sign up</a>
+        </div>
+
+        <div class="container-fluid align-items-lg-end" sec:authorize="isAuthenticated()">
+            <h4>Username: <span sec:authentication="name"></span></h4>
+        </div>
+        <div class="container-fluid align-items-lg-end">
+            <div sec:authorize="isAuthenticated()">
+                <a class="btn  btn-outline-info" th:href="@{/logout}">Logout</a>
+            </div>
+        </div>
+    </div>
+
+</nav>
+<main class="container my-5">
+    <h2>
+        <ul>
+            <li>
+                <a>Courses</a>
+                <h4>
+                    <ul>
+                        <li><a th:href="@{/courses}">Courses List</a></li>
+                        <li><a th:href="@{/courses/add}">Add New Course</a></li>
+                        <li><a th:href="@{/courses/}">Remove Course</a></li>
+                        <li><a th:href="@{/courses/}">Edit Course</a></li>
+                        <li><a href="#">Enroll Student To Course </a></li>
+                        <li><a href="#">Dis-enroll Student From Course </a></li>
+                    </ul>
+                </h4>
+            </li>
+            <li>
+                <a>Students</a>
+                <h4>
+                    <ul>
+                        <li><a th:href="@{/students}">Students List</a></li>
+                        <li><a th:href="@{/students/addnewstudent}">Enroll New Student</a></li>
+                        <li><a th:href="@{/students/addnewstudent}">Enroll New Student</a></li>
+                        <li><a th:href="@{/students/addnewstudent}">Enroll New Student</a></li>
+                    </ul>
+                </h4>
+            </li>
+            <li>
+                <a>Groups</a>
+                <h4>
+                    <ul>
+                        <li><a th:href="@{/groups/}">Groups List</a></li>
+                        <li><a th:href="@{/group/addnewstudent}">Create a new group</a></li>
+                        <li><a th:href="@{/group/addnewstudent}">Delete a group</a></li>
+                        <li><a th:href="@{/groups/}">Add Student to Group</a></li>
+                        <li><a th:href="@{/groups/}">Remove Student From Group</a></li>
+                    </ul>
+                </h4>
+            </li>
+        </ul>
+    </h2>
+
+</main>
 </body>
 </html>

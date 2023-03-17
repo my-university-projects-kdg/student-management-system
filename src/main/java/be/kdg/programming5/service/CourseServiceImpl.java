@@ -1,48 +1,77 @@
 package be.kdg.programming5.service;
 
 import be.kdg.programming5.domain.Course;
-import be.kdg.programming5.domain.Student;
 import be.kdg.programming5.repository.CourseRepository;
-import be.kdg.programming5.repository.StudentRepository;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.annotation.Profile;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.PageRequest;
+import org.springframework.data.domain.Pageable;
 import org.springframework.stereotype.Service;
-import org.webjars.NotFoundException;
 
-import javax.persistence.EntityNotFoundException;
-import java.time.LocalDate;
+import javax.transaction.Transactional;
 import java.util.List;
-import java.util.Objects;
-import java.util.Set;
 
+/**
+ * A service class that provides operations on courses
+ * Created by
+ *
+ * @author RANSFORD ADDAI
+ * on 07 07/10/2022
+ */
+@Transactional
 @Service
-@Profile("springdata")
+@Profile("spring-data")
 public class CourseServiceImpl implements CourseService {
     private final CourseRepository courseRepository;
-    private final StudentRepository studentRepository;
 
-    @Autowired
-    public CourseServiceImpl(CourseRepository courseRepository, StudentRepository studentRepository) {
+    /**
+     * Constructs a new CourseServiceImpl with the specified CourseRepository
+     *
+     * @param courseRepository the repository to use for course operations
+     */
+    public CourseServiceImpl(CourseRepository courseRepository) {
         this.courseRepository = courseRepository;
-        this.studentRepository = studentRepository;
     }
 
+    /**
+     * Returns a list of all courses
+     *
+     * @return a list of all courses
+     */
     @Override
     public List<Course> getAllCourses() {
-        return (List<Course>) courseRepository.findAll();
+        return courseRepository.findAll();
     }
 
+    /**
+     * Returns the course with the specified ID
+     *
+     * @param courseId the ID of the course to retrieve
+     * @return the course with the specified ID
+     */
     @Override
     public Course getCourseById(Long courseId) {
         return courseRepository.findCourseByIdAndStudents(courseId);
     }
 
+    /**
+     * Returns the course with the specified name
+     *
+     * @param courseName the name of the course to retrieve
+     * @return the course with the specified name
+     */
     @Override
     public Course getCourseByName(String courseName) {
         return courseRepository.findCourseByName(courseName);
     }
 
-
+    /**
+     * Adds a new course with the specified name and description
+     *
+     * @param name        the name of the course to add
+     * @param description the description of the course to add
+     * @return the newly created course
+     */
     @Override
     public Course addCourse(String name, String description) {
         Course course = new Course(name, description);
@@ -50,29 +79,52 @@ public class CourseServiceImpl implements CourseService {
         return course;
     }
 
-    @Override
-    public Set<Student> getEnrolledStudentsPerCourse(Long courseId) {
-        Course course = courseRepository.findById(courseId).orElseThrow(() -> new NotFoundException(String.format("Course with %d not found", courseId)));
-        return Objects.requireNonNull(course).getStudents();
-    }
-
+    /**
+     * Searches for courses with names or descriptions that contain the specified value
+     *
+     * @param value the value to search for
+     * @return a list of courses that match the search value
+     */
     @Override
     public List<Course> searchCourseByNameOrDescription(String value) {
         return courseRepository.findCourseByNameOrDescription(value);
     }
 
+    /**
+     * Deletes the course with the specified ID
+     *
+     * @param courseId the ID of the course to delete
+     */
     @Override
     public void deleteCourseById(Long courseId) {
         courseRepository.deleteCourseWithoutStudents(courseId);
         courseRepository.deleteCourseById(courseId);
     }
 
-
-
+    /**
+     * Updates the course with the specified ID with the new name and description
+     *
+     * @param id          the ID of the course to update
+     * @param name        the new name of the course
+     * @param description the new description of the course
+     */
     @Override
     public void updateCourse(Long id, String name, String description) {
         courseRepository.updateCourse(id, name, description);
 
+    }
+
+    /**
+     * Returns a page of courses, with the specified page number and page size
+     *
+     * @param pageNo   the page number to retrieve
+     * @return a page of courses
+     */
+    @Override
+    public Page<Course> getCoursesPage(int pageNo) {
+        int pageSize = 5;
+        Pageable pageable = PageRequest.of(pageNo, pageSize);
+        return courseRepository.findAll(pageable);
     }
 
 

@@ -30,7 +30,6 @@ public class Course {
     @Column(name = "registration_date" ,columnDefinition = "DATE DEFAULT CURRENT_DATE")
     private LocalDate registrationDate;
 
-    //	@Enumerated(EnumType.STRING)
     @Column(name = "name", nullable = false, unique = true)
     private String name;
     @Column(name = "description")

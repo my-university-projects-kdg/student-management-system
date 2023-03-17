@@ -15,7 +15,6 @@ import java.util.Set;
 
 @Setter
 @Getter
-@NoArgsConstructor
 @AllArgsConstructor
 public class StudentDto{
     private Long id;

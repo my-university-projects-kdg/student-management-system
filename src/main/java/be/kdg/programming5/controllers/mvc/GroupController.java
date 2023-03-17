@@ -25,28 +25,26 @@ public class GroupController {
         this.sessionHistoryService = sessionHistoryService;
     }
 
-    @GetMapping("/group")
-    public String viewAllStudents(Model model, HttpServletRequest request) {
+    @GetMapping("/groups")
+    public String showGroupList(Model model, HttpServletRequest request) {
         sessionHistoryService.addSessionToHistory(request.getRequestURI());
         model.addAttribute("groups", groupService.getAllGroup());
         model.addAttribute("group", new GroupViewModel());
-
         log.info("controller is running viewAllStudents!");
         return "groups";
-
     }
 
-    @PostMapping(value = "/group")
+    @PostMapping(value = "/groups")
     public String processAddGroup(@Valid @ModelAttribute("group")
-                                      GroupViewModel courseViewModel,
-                                      BindingResult errors, HttpServletRequest request) {
+                                  GroupViewModel courseViewModel,
+                                  BindingResult errors, HttpServletRequest request) {
         sessionHistoryService.addSessionToHistory(request.getRequestURI());
         if (errors.hasErrors()) {
             errors.getAllErrors().forEach(error -> log.error(error.toString()));
-            return   "groups";
+            return "groups";
         } else {
             groupService.addGroup(courseViewModel.getName(), courseViewModel.getSeats());
-            return "redirect:/group";
+            return "redirect:/groups";
         }
     }
 

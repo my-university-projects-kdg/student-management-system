@@ -31,6 +31,8 @@ public class StudentViewModel {
     @Email
     @NotBlank(message = "email cannot be empty")
     private String email;
+    @NotBlank(message = "username cannot be empty")
+    private String username;
 
     @DateTimeFormat(pattern = "yyyy-MM-dd")
     @NotNull(message = "birthday is mandatory")

@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <link th:rel="stylesheet" th:href="@{/webjars/bootstrap/css/bootstrap.min.css} "/>
     <script defer th:src="@{/webjars/bootstrap/js/bootstrap.bundle.min.js}"></script>
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
 
     <title>Error 405: Method Not Allowed</title>
 </head>
@@ -14,7 +13,7 @@
         <h1 class="display-4">Error 405: Method Not Allowed</h1>
         <hr class="my-4">
         <p class="lead">The requested method is not supported for the requested resource.</p>
-        <a class="btn btn-primary btn-lg" th:onclick="history.back()" role="button">Go back</a>
+        <a class="btn  btn-primary" th:href="@{/}">Go back to Homepage</a>
 
     </div>
 </div>

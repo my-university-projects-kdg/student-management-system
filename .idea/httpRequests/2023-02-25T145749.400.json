@@ -1,6 +1,0 @@
-{
-  "timestamp": "2023-02-25T13:57:49.974+00:00",
-  "status": 400,
-  "error": "Bad Request",
-  "path": "/api/courses"
-}

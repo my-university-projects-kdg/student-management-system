@@ -20,7 +20,8 @@ import java.util.*;
 @Getter
 @AllArgsConstructor
 @Entity(name = "Student")
-@Table(name = "students", uniqueConstraints = {@UniqueConstraint(name = "student_email_unique", columnNames = "email")})
+@Table(name = "students")
+//, uniqueConstraints = {@UniqueConstraint(name = "student_email_unique", columnNames = "email")})
 public class Student implements Serializable {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)

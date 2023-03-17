@@ -1,7 +1,12 @@
 package be.kdg.programming5.controllers.api.dtos;
 
+import lombok.Getter;
+import lombok.Setter;
+
 import javax.validation.constraints.NotBlank;
 
+@Setter
+@Getter
 public class NewCourseDto {
     @NotBlank(message = "course name is mandatory")
 

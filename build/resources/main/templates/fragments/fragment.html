@@ -1,0 +1,80 @@
+<!DOCTYPE HTML>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:sec="http://www.thymeleaf.org/extras/spring-security"
+      lang="en">
+<head>
+    <title>Title</title>
+    <thymeleaf th:fragment="meta_script_link" th:remove="tag">
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script defer src="/webjars/bootstrap/5.2.3/js/bootstrap.min.js"></script>
+        <link rel="stylesheet" href="/webjars/bootstrap/5.2.3/css/bootstrap.min.css"/>
+    </thymeleaf>
+</head>
+
+<body>
+
+<footer th:fragment="footer" class="text-center  ">
+    <div class="text-center ">
+        © 2023 Copyright:
+    </div>
+</footer>
+
+
+<nav class=" dropdown-menu navbar navbar-expand-lg navbar-light bg-light" th:fragment="my-nav">
+    <div class="container-fluid align-items-lg-start text-left">
+        <a class="navbar-brand  card-title" href="/">Students Managements System</a>
+
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <ul class="  navbar-nav mb-1 me-auto mb-lg-0 collapse navbar-collapse" id="navbarSupportedContent"
+            th:fragment="my-ul">
+            <li class="nav-item">
+                <a th:href="@{/}" class="nav-link active ">Home</a></li>
+            <li class="nav-item">
+                <a th:href="@{/students}" class="nav-link  " th:utext="#{students}">Students</a></li>
+            <li class="nav-item">
+                <a th:href="@{/courses}" class="nav-link " th:utext="#{courses}">Courses</a>
+            </li>
+            <li class="nav-item">
+                <a th:href="@{/courses/add}" class="nav-link ">Add Course</a>
+            </li>
+            <li class="nav-item">
+                <a th:href="@{/groups}" class="nav-link " th:utext="#{groups}">Groups </a>
+            </li>
+            <li class="nav-item">
+                <a th:href="@{/history}" class="nav-link " th:utext="#{history}">History</a>
+            </li>
+        </ul>
+    </div>
+
+
+    <div class="container-fluid  align-content-center-lg-center text-left ">
+        <div class=" container-fluid align-content-lg-center text-left" sec:authorize="!isAuthenticated()">
+            <span>Have An Account?</span>
+            <a class="btn  btn-outline-primary" th:href="@{/login}"
+               data-uilc-cta="login" data-uilc-onlogin="hide"> Log in</a>
+        </div>
+        <div class="container-fluid align-items-lg-center text-left" sec:authorize="!isAuthenticated()">
+            <a class="btn  btn-outline-info" th:href="@{/register}"
+               data-uilc-cta="register" data-uilc-onlogin="hide">Sign up</a>
+        </div>
+
+        <div class="container-fluid align-items-lg-end" sec:authorize="isAuthenticated()">
+            <h4>Username: <span sec:authentication="name"></span></h4>
+        </div>
+        <div class="container-fluid align-items-lg-end">
+            <div sec:authorize="isAuthenticated()">
+                <a class="btn  btn-outline-info" th:href="@{/logout}">Logout</a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+
+</body>
+</html>

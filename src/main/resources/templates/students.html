@@ -2,79 +2,102 @@
 <html xmlns:th="http://www.thymeleaf.org" lang="">
 <head>
     <title>Students</title>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
-    <link rel="stylesheet" th:href="@{/css/style.css}">
-    <link rel="stylesheet" th:href="@{/webjars/bootstrap/css/bootstrap.min.css}"/>
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="/css/style.css">
-    <script defer th:src="@{/webjars/bootstrap/js/bootstrap.bundle.min.js}"></script>
+    <thymeleaf th:replace="~{fragments/fragment :: meta_script_link}"></thymeleaf>
+
 </head>
 <body>
 
 <header>
-    <div th:replace="~{fragments/navbar::my-nav}"></div>
+    <div th:replace="~{fragments/fragment::my-nav}"></div>
 </header>
+<main>
+    <div class="container">
+        <div class="container-fluid mt-5">
+            <div class="row align-items-center justify-content-center ">
+                <div class="  col-8 justify-items-md-center">
+                    <h3>Search Students</h3>
+                    <label for="studentSearchValue" class="form-label">Enter a part of a student's name </label>
+                    <input id="studentSearchValue" class="form-control">
+                </div>
+            </div>
+            <div class="panel-heading">
+                <h3>List of Students</h3>
+            </div>
+            <div class="container my-4">
+                <div class="row justify-content-between mb-3">
+                    <div class="col-md-6 col-lg-4">
+                        <a th:href="@{/students/addnewstudent}" class="btn btn-primary">Enroll New Student</a>
+                    </div>
 
-<div class="container">
-    <div class="container-fluid mt-5">
-        <div class="row align-items-center justify-content-center ">
-            <div class="  col-8 justify-items-md-center">
-                <h3>Search Students</h3>
-                <label for="studentSearchValue" class="form-label">Enter a part of a student's name </label>
-                <input id="studentSearchValue" class="form-control">
+                    <div class="col-lg-2">
+                        <label for="sort-list"></label><select class="form-control" id="sort-list">
+                        <option value="name">Sort by First Name</option>
+                        <option value="email">Sort by Last Name</option>
+                    </select>
+                    </div>
+                    <div class=" col-lg-2">
+                        <label for="sort-order"></label><select class="form-control" id="sort-order">
+                        <option value="ascending">Ascending</option>
+                        <option value="descending">Descending</option>
+                    </select>
+                    </div>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="table table-bordered table-hover">
+                        <thead>
+                        <tr>
+                        <tr>
+                            <th>First Name</th>
+                            <th>Last Name</th>
+                            <th>Actions</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+
+                        <tr th:each="student : *{students}">
+                            <td><a th:text="${student.firstName}" type="text"
+                                   th:href="@{students/{id}/profile(id=${student.id})}" class=" table-link">
+
+                            </a></td>
+                            <td><a th:text="${student.lastName}" type="text" class=" table-link"
+                                   th:href="@{students/{id}/profile(id=${student.id})}"></a></td>
+
+                            <td>
+
+                                <a th:href="@{/students/addcourse/{id}(id=${student.id})}"
+                                   class="btn  btn-outline-dark btn-sm">AddToCourse</a>
+                                <a th:href="@{/students/addcourse/{id}(id=${student.id})}"
+                                   class="btn btn-outline-secondary btn-sm">AddToGroup</a>
+                                <a th:href="@{students/{id}/profile/edit(id=${student.id})}"
+                                   class="btn btn-outline-primary btn-sm">Update</a>
+                                <a th:href="@{/api/v1/management/students/remove/{id}(id=${student.id})}"
+                                   class="btn btn-danger btn-sm">Delete</a>
+                            </td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div>
+            <span>Page <span th:text="${students.number+1}"></span> of <span
+                    th:text="${students.totalPages}"></span></span>
+                    <ul class="pagination">
+                        <li class="page-item" th:class="${students.hasPrevious()} ? '': 'disabled'">
+                            <a class="page-link"
+                               th:href="@{/students(pageNumber=${students.previousPageable().pageNumber})}"
+                               th:if="${students.hasPrevious()}">Previous</a>
+                        </li>
+                        <li class="page-item" th:class="${students.hasNext()} ? '': 'disabled'">
+                            <a class="page-link"
+                               th:href="@{/students(pageNumber=${students.nextPageable().pageNumber})}"
+                               th:if="${students.hasNext()}">Next</a>
+                        </li>
+                    </ul>
+                </div>
             </div>
         </div>
-        <a th:href="@{/students/addnewstudent}" class="btn btn-primary">Add Student</a>
-
-        <div class="panel-heading">
-            <h3>Students</h3>
-        </div>
-        <div class="panel-body">
-
-            <table class="table table-condensed table-striped">
-                <thead>
-
-                <tr>
-                    <th>First Name</th>
-                    <th>Last Name</th>
-                    <th>Actions</th>
-                </tr>
-                </thead>
-                <tbody>
-
-                <tr th:each="student : *{students}">
-                    <td><a th:text="${student.firstName}" type="text"
-                           th:href="@{students/{id}/profile(id=${student.id})}" class=" table-link">
-
-                    </a></td>
-                    <td><a th:text="${student.lastName}" type="text" class=" table-link"
-                           th:href="@{students/{id}/profile(id=${student.id})}"></a></td>
-                    <!--                        <td>-->
-                    <!--                        				<span th:each="course,iterStat : ${student.courses}">-->
-                    <!--                        					<span th:text="${course.name}"/><th:block-->
-                    <!--                                                th:if="${!iterStat.last}">,</th:block>-->
-                    <!--                        				</span>-->
-                    <!--                        </td>-->
-
-                    <td>
-
-                        <a th:href="@{/students/addcourse/{id}(id=${student.id})}"
-                           class="btn  btn-outline-dark btn-sm">AddToCourse</a>
-                        <a th:href="@{/students/addcourse/{id}(id=${student.id})}"
-                           class="btn btn-outline-secondary btn-sm">AddToGroup</a>
-                        <a th:href="@{students/{id}/profile/edit(id=${student.id})}"
-                           class="btn btn-outline-primary btn-sm">Update</a>
-                        <a th:href="@{/api/v1/management/students/remove/{id}(id=${student.id})}"
-                           class="btn btn-danger btn-sm">Delete</a>
-                    </td>
-                </tr>
-                </tbody>
-            </table>
-
-
-        </div>
     </div>
-</div>
-<div class="blockquote-footer" th:insert="~{fragments/navbar::footer} "></div>
+</main>
+<footer class="blockquote-footer" th:insert="~{fragments/fragment::footer} "></footer>
 </body>
 </html>
