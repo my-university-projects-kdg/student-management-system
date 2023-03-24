@@ -24,9 +24,8 @@ public class Group {
     private String name;
     @Column(name = "seats", nullable = false)
     private int seats;
-    //    @OneToMany(mappedBy = "group",cascade = CascadeType.ALL)
     @JsonSerialize
-    @OneToMany(mappedBy = "group" ,fetch = FetchType.EAGER)
+    @OneToMany(mappedBy = "group", fetch = FetchType.EAGER)
     private Set<Student> students = new HashSet<>();
 
     public Group(String name, int seats) {
@@ -61,26 +60,7 @@ public class Group {
 
     @Override
     public String toString() {
-        return "Group{" + "id=" + id + ", name='" + name + '\'' + ", seats=" + seats +
-//                ", students=" +(students == null ? "NO STUDENT" :students )+
-
-                '}';
+        return "Group{" + "id=" + id + ", name='" + name + '\'' + ", seats=" + seats + '}';
     }
 
-//    @Override
-//    public boolean equals(Object o) {
-//        if (this == o) return true;
-//        if (o == null || getClass() != o.getClass()) return false;
-//        Group group = (Group) o;
-//        return seats == group.seats && id.equals(group.id) && name.equals(group.name);
-//    }
-//
-//    @Override
-//    public int hashCode() {
-//        return Objects.hash(id, name, seats, students);
-//    }
-
-    public boolean hasStudent(Student student) {
-        return students.stream().anyMatch(s -> Objects.equals(s.getId(), student.getId()));
-    }
 }

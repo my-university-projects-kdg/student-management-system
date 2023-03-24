@@ -35,7 +35,6 @@ public class StudentViewModel {
     private String username;
 
     @DateTimeFormat(pattern = "yyyy-MM-dd")
-    @NotNull(message = "birthday is mandatory")
     @Past(message = "your birthday should be in the past")
     private LocalDate dob;
 }

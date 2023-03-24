@@ -1,13 +1,15 @@
 package be.kdg.programming5.service;
 
 
-import be.kdg.programming5.domain.Course;
-import be.kdg.programming5.domain.Student;
 import be.kdg.programming5.repository.CourseRepository;
+import be.kdg.programming5.repository.StudentCourseRepository;
 import be.kdg.programming5.repository.StudentRepository;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.context.annotation.Profile;
 import org.springframework.stereotype.Service;
+
+import javax.transaction.Transactional;
+import java.util.Objects;
 
 @Slf4j
 @Service
@@ -15,16 +17,19 @@ import org.springframework.stereotype.Service;
 public class StudentCourseServiceImpl implements StudentCourseService {
 
     private final StudentRepository studentRepository;
+    private final StudentCourseRepository studentCourseRepository;
     private final CourseRepository courseRepository;
 
     /**
      * Constructs a new StudentCourseServiceImpl instance with the specified repositories.
      *
-     * @param studentRepository the StudentRepository instance to use
-     * @param courseRepository  the CourseRepository instance to use
+     * @param studentRepository       the StudentRepository instance to use
+     * @param studentCourseRepository the studentCourseRepository instance to use
+     * @param courseRepository        the CourseRepository instance to use
      */
-    public StudentCourseServiceImpl(StudentRepository studentRepository, CourseRepository courseRepository) {
+    public StudentCourseServiceImpl(StudentRepository studentRepository, StudentCourseRepository studentCourseRepository, CourseRepository courseRepository) {
         this.studentRepository = studentRepository;
+        this.studentCourseRepository = studentCourseRepository;
         this.courseRepository = courseRepository;
     }
 
@@ -54,12 +59,16 @@ public class StudentCourseServiceImpl implements StudentCourseService {
     /**
      * Removes student from a specific course.
      *
-     * @param course  the course to remove the student from
-     * @param student the student to remove from the course
+     * @param courseId  the courseId to remove the student from
+     * @param studentId the studentId to remove from the course
      */
+
+
     @Override
-    public void removeStudentFromCourse(Course course, Student student) {
-        courseRepository.removeStudentFromCourse(course.getId(), student.getId());
+    @Transactional
+    public void removeStudentFromCourse(Long courseId, Long studentId) {
+        studentCourseRepository.removeStudentFromCourse(studentId, courseId);
+
     }
 
     /**
@@ -69,9 +78,13 @@ public class StudentCourseServiceImpl implements StudentCourseService {
      * @param studentId the ID of the student to add to the course
      */
     @Override
+    @Transactional
     public void addStudentToCourse(Long courseId, Long studentId) {
-        courseRepository.enrolledStudentsToCourse(courseId, studentId);
-
+        studentCourseRepository.addStudentToCourse(studentId, courseId);
     }
 
+    @Override
+    public Boolean existsStudentAndCourse(Long studentId, Long courseId) {
+        return existStudent(studentId) && existCourse(courseId);
+    }
 }

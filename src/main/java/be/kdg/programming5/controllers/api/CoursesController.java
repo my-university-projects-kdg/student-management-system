@@ -7,8 +7,10 @@ import be.kdg.programming5.security.AdminOnly;
 import be.kdg.programming5.service.CourseService;
 import lombok.extern.slf4j.Slf4j;
 import org.modelmapper.ModelMapper;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
+import org.springframework.stereotype.Repository;
 import org.springframework.web.bind.annotation.*;
 
 import javax.validation.Valid;
@@ -16,8 +18,9 @@ import java.util.List;
 import java.util.stream.Collectors;
 
 /**
- * This is a REST API controller for managing courses and students.
- * The controller is responsible for handling HTTP requests and responses for CRUD (Create, Read, Update, Delete) operations on courses and students.
+ * This is a REST API controller for managing courses.
+ * The controller is responsible for handling HTTP requests and responses for CRUD (Create, Read, Update, Delete)
+ * operations on courses.
  */
 @Slf4j
 @RestController
@@ -33,6 +36,7 @@ public class CoursesController {
      */
     private final ModelMapper modelMapper;
 
+    @Autowired
     public CoursesController(CourseService courseService, ModelMapper modelMapper) {
         this.courseService = courseService;
         this.modelMapper = modelMapper;
@@ -45,7 +49,7 @@ public class CoursesController {
      * @return A response entity containing a list of matching courses or a NO_CONTENT response if no courses were found.
      */
 
-    @GetMapping()
+    @GetMapping("search")
     public ResponseEntity<List<CourseDto>> searchCourses(@RequestParam String searchValue) {
         var courses = courseService.searchCourseByNameOrDescription(searchValue);
         if (courses.isEmpty()) {
@@ -114,7 +118,6 @@ public class CoursesController {
     @PostMapping()
     public ResponseEntity<NewCourseDto> createNewCourse(@RequestBody @Valid NewCourseDto newCourse) {
         courseService.addCourse(newCourse.getName(), newCourse.getDescription());
-
         return new ResponseEntity<>(modelMapper.map(newCourse, NewCourseDto.class), HttpStatus.CREATED);
     }
 
@@ -127,7 +130,7 @@ public class CoursesController {
      * @return ResponseEntity with the updated CourseDto object and an HTTP status code.
      */
     @AdminOnly
-    @PatchMapping("/{courseId}")
+    @PatchMapping("{courseId}")
     public ResponseEntity<CourseDto> updateCourse(@PathVariable Long courseId, @RequestBody @Valid CourseDto updatedCourse) {
         var existingCourse = courseService.getCourseById(courseId);
         if (existingCourse == null) {
@@ -136,15 +139,8 @@ public class CoursesController {
             existingCourse.setName(updatedCourse.getName());
             existingCourse.setDescription(updatedCourse.getDescription());
             courseService.updateCourse(existingCourse.getId(), existingCourse.getName(), existingCourse.getDescription());
-            log.info(String.format("Course %s has been updated",updatedCourse));
+            log.info(String.format("Course %s has been updated", existingCourse));
             return new ResponseEntity<>(modelMapper.map(updatedCourse, CourseDto.class), HttpStatus.OK);
         }
     }
-
-
-    @GetMapping("/pageSize")
-    public int getPageSize() {
-        return 5;
-    }
-
 }

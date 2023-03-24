@@ -6,10 +6,17 @@ import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.stereotype.Repository;
 
+import java.util.List;
+
 @Repository
 @Profile("spring-data")
-public interface GroupRepository extends JpaRepository<Group,Long> {
-     Group findGroupByName(String name);
-     @Query("SELECT c FROM Group c LEFT JOIN FETCH c.students WHERE c.id = ?1")
-     Group findGroupByIdAndStudents(Long groupId);
+public interface GroupRepository extends JpaRepository<Group, Long> {
+    Group findGroupByName(String name);
+
+    @Query("SELECT c FROM Group c LEFT JOIN FETCH c.students WHERE c.id = ?1")
+    Group findGroupByIdAndStudents(Long groupId);
+
+    List<Group>findGroupByNameContainingIgnoreCase(String name);
+
+
 }

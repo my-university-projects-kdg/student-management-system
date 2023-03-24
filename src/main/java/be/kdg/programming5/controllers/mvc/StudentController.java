@@ -1,20 +1,17 @@
 package be.kdg.programming5.controllers.mvc;
 
-import be.kdg.programming5.controllers.mvc.viewmodels.StudentViewModel;
-import be.kdg.programming5.domain.Gender;
+
+import be.kdg.programming5.service.CourseService;
+import be.kdg.programming5.service.GroupService;
 import be.kdg.programming5.service.SessionHistoryService;
 import be.kdg.programming5.service.StudentService;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Controller;
-import org.springframework.ui.Model;
-import org.springframework.validation.BindingResult;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.context.annotation.SessionScope;
 import org.springframework.web.servlet.ModelAndView;
 
-import javax.servlet.http.HttpServletRequest;
-import javax.validation.Valid;
 
 /**
  * Created by
@@ -25,21 +22,24 @@ import javax.validation.Valid;
 @Controller
 @SessionScope
 @Slf4j
+@RequestMapping("/students")
 public class StudentController {
 
     private static final int LIMIT = 5;
     private final SessionHistoryService sessionHistoryService;
     private final StudentService studentService;
-    private String word = "";
+    private final GroupService groupService;
+    private final CourseService courseService;
 
     @Autowired
-    public StudentController(SessionHistoryService sessionHistoryService, StudentService studentService) {
+    public StudentController(SessionHistoryService sessionHistoryService, StudentService studentService, GroupService groupService, CourseService courseService) {
         this.sessionHistoryService = sessionHistoryService;
         this.studentService = studentService;
-
+        this.groupService = groupService;
+        this.courseService = courseService;
     }
 
-    @GetMapping("/students")
+    @GetMapping()
     public ModelAndView showCoursesPage(@RequestParam(defaultValue = "0") int pageNumber) {
 
         var mav = new ModelAndView();
@@ -49,101 +49,29 @@ public class StudentController {
         return mav;
     }
 
-//    @GetMapping("/students")
-//    public String viewAllStudents(Model model, HttpServletRequest request) {
-//        sessionHistoryService.addSessionToHistory(request.getRequestURI());
-//        log.info("controller is running viewAllStudents!");
-//        model.addAttribute("students", studentService.getAllStudents());
-//        return "students";
-//    }
-
-
-    @GetMapping("/students/addnewstudent")
-    public String getAddStudent(Model model, HttpServletRequest request) {
-        sessionHistoryService.addSessionToHistory(request.getRequestURI());
-        model.addAttribute("gender_values", Gender.values());
-        model.addAttribute("students", new StudentViewModel());
-        return "add_student";
+    @GetMapping(value = "add")
+    public ModelAndView addStation() {
+        var mav = new ModelAndView();
+        mav.setViewName("add_student");
+        return mav;
     }
 
-    //
-    @PostMapping(value = "/students/addnewstudent")
-    public String processAddStudent(@Valid @ModelAttribute("students")
-                                    StudentViewModel studentViewModel,
-                                    BindingResult errors, Model model, HttpServletRequest request) {
-        sessionHistoryService.addSessionToHistory(request.getRequestURI());
-        if (errors.hasErrors()) {
-            errors.getAllErrors().forEach(error -> log.error(error.toString()));
-            model.addAttribute("gender_values", Gender.values());
-            return "add_student";
-        } else {
-            studentService.addStudent(studentViewModel.getFirstName(), studentViewModel.getLastName(), studentViewModel.getGender(),
-                    studentViewModel.getDob(), studentViewModel.getEmail());
-            return "redirect:/students";
-        }
+    @GetMapping(value = "profile")
+    public ModelAndView showStudentProfile(@RequestParam Long studentId) {
+        var mav = new ModelAndView();
+        mav.setViewName("student_profile");
+        mav.addObject("student", studentService.getStudentById(studentId));
+        return mav;
     }
 
-    @PostMapping("/students/search")
-    public String postStudentName(Model model, String name, HttpServletRequest request) {
-        sessionHistoryService.addSessionToHistory(request.getRequestURI());
-        log.info("controller is running postStudentName!");
-        word = name;
-        model.addAttribute("postStudent", studentService.getStudentByName(word));
-        return "searchstudentbyname";
+    @GetMapping("{studentId}")
+    public ModelAndView showAddStudentsToCoursesPages(@PathVariable Long studentId) {
+        var mav = new ModelAndView();
+        mav.setViewName("add_studentToCourseOrGroup");
+        mav.addObject("student", studentService.getStudentWithGroupAndCourses(studentId));
+        mav.addObject("groups", groupService.getAllGroup());
+        mav.addObject("courses", courseService.getAllCourses());
+        return mav;
     }
-
-    //
-    @GetMapping("/students/search")
-    public String searchStudentByName(Model model, HttpServletRequest request) {
-        sessionHistoryService.addSessionToHistory(request.getRequestURI());
-        log.info("controller is running searchStudentByName!");
-        postStudentName(model, word, request);
-        return "searchstudentbyname";
-    }
-
-    @GetMapping("/search/remove/{id}")
-    public String deleteFromSearch(@PathVariable(value = "id") long id, HttpServletRequest request) {
-        sessionHistoryService.addSessionToHistory(request.getRequestURI());
-        log.info("controller is running deleteStudentsById!");
-        studentService.removeStudent(id);
-        return "redirect:/students/search";
-    }
-
-    //
-    @GetMapping("/api/v1/management/students/remove/{id}")
-    public String deleteStudentsById(@PathVariable(value = "id") long id, HttpServletRequest request) {
-        sessionHistoryService.addSessionToHistory(request.getRequestURI());
-        log.info("controller is running deleteStudentsById!");
-        studentService.removeStudent(id);
-        return "redirect:/students";
-    }
-
-    //
-    @GetMapping("students/{id}/profile")
-    public String showStudentProfile(@PathVariable("id") long id, Model model, HttpServletRequest request) {
-        sessionHistoryService.addSessionToHistory(request.getRequestURI());
-        model.addAttribute("student", studentService.getStudentById(id));
-        log.info("Controller is showing showStudentProfile");
-        return "student-profile";
-    }
-
-    @GetMapping("students/student/{id}/profile/edit")
-    public String editStudentProfile(@PathVariable("id") long id, Model model, HttpServletRequest request) {
-        sessionHistoryService.addSessionToHistory(request.getRequestURI());
-        model.addAttribute("profile", studentService.getStudentById(id));
-        log.info("Controller is showing editStudentProfile");
-        return "edit_studentprofile";
-    }
-
-    @PostMapping("students/student/{id}/profile")
-    public String processEditStudentProfile(Model model, StudentViewModel studentViewModel, HttpServletRequest request) {
-        sessionHistoryService.addSessionToHistory(request.getRequestURI());
-//        model.addAttribute("save", studentService.updateStudent(studentViewModel.getId(), studentViewModel.getFirstName(),
-//                studentViewModel.getLastName(), studentViewModel.getGender(), studentViewModel.getDob(),
-//                studentViewModel.getEmail()));
-        log.info("Controller is running editProfile");
-        return showStudentProfile(studentViewModel.getId(), model, request);
-    }
-
-
 }
+

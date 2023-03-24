@@ -4,14 +4,9 @@
       lang="en">
 <head>
     <title>Add Course</title>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <link rel="stylesheet" th:href="@{/css/style.css}">
-    <link rel="stylesheet" th:href="@{/webjars/bootstrap/css/bootstrap.min.css}"/>
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="/css/style.css">
-    <script type="module" src="/js/add_course.js" defer></script>
-    <script defer th:src="@{/webjars/bootstrap/js/bootstrap.bundle.min.js}"></script>
+    <thymeleaf th:replace="~{fragments/fragment :: meta_script_link}"></thymeleaf>
+    <script type="module" src="/js/course/add_course.js" defer></script>
+
 </head>
 <body>
 

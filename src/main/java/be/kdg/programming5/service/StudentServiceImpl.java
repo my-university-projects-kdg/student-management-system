@@ -12,7 +12,6 @@ import org.springframework.stereotype.Service;
 import javax.transaction.Transactional;
 import java.time.LocalDate;
 import java.util.List;
-import java.util.Optional;
 
 /**
  * Created by
@@ -45,8 +44,7 @@ public class StudentServiceImpl implements StudentService {
      */
     @Override
     public Student getStudentById(Long studentId) {
-        Optional<Student> studentOptional = studentRepository.findById(studentId);
-        Student student = studentOptional.orElseThrow(() -> new RuntimeException("Student not found"));
+        var student = studentRepository.findStudentById(studentId);
         if (student.getGroup() == null) {
             student.setGroup(Group.defaultGroup());
         }
@@ -130,5 +128,21 @@ public class StudentServiceImpl implements StudentService {
     @Override
     public Page<Student> getStudentsPage(int pageNumber, int limit) {
         return studentRepository.findAll(PageRequest.of(pageNumber, limit));
+    }
+
+    @Override
+    @Transactional
+    public void register(Long userId, String firstName, String lastName, Gender gender, LocalDate birthdate, String email) {
+        studentRepository.register(userId, firstName, lastName, gender, birthdate, email);
+    }
+
+    @Override
+    public List<Student> searchStudents(String name) {
+        return studentRepository.findStudentsByFirstNameContainsIgnoreCaseOrLastNameContainsIgnoreCase(name, name);
+    }
+
+    @Override
+    public Student getStudentWithGroupAndCourses(Long studentId) {
+        return studentRepository.findStudentByIdAndGroupAndCourses(studentId);
     }
 }

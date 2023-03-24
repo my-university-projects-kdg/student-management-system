@@ -1,67 +1,62 @@
-// const table = document.createElement('table');
-// const thead = document.createElement('thead');
-// const tbody = document.createElement('tbody');
-//
-// thead.innerHTML = `
-//   <tr>
-//     <th>ID</th>
-//     <th>Name</th>
-//     <th>Description</th>
-//   </tr>
-// `;
-//
-// table.appendChild(thead);
-// table.appendChild(tbody);
-//
-// document.body.appendChild(table);
-//
-// function populateTable(page) {
-//     fetch(`/api/courses?pageNumber=${page}`)
-//         .then(response => response.json())
-//         .then(data => {
-//             tbody.innerHTML = '';
-//
-//             data.content.forEach(course => {
-//                 const tr = document.createElement('tr');
-//                 const td1 = document.createElement('td');
-//                 const td2 = document.createElement('td');
-//                 const td3 = document.createElement('td');
-//
-//                 td1.textContent = course.id;
-//                 td2.textContent = course.name;
-//                 td3.textContent = course.description;
-//
-//                 tr.appendChild(td1);
-//                 tr.appendChild(td2);
-//                 tr.appendChild(td3);
-//
-//                 tbody.appendChild(tr);
-//             });
-//         })
-//         .catch(error => console.error(error));
-// }
-//
-// fetch('/api/courses/pageSize')
-//     .then(response => response.json())
-//     .then(data => {
-//         pageSize = data.pageSize;
-//         // fetch initial page
-//         populateTable(location);
-//     })
-//     .catch(error => console.error(error));
-//
-// const pagination = document.querySelector('.pagination');
-// const prev = pagination.querySelector('.prev');
-// const next = pagination.querySelector('.next');
-//
-// prev.addEventListener('click', () => {
-//     if (location > 0) {
-//         location--;
-//         populateTable(location);
-//     }
-// });
-//
-// next.addEventListener('click', () => {
-//     location++;
-//     populateTable(currentPage);
-// });
+const pageNumber = 0, defaultSortingField = 'id', defaultSortingDirection = 'DESC';
+let previousPage, nextPage, sortingDirection = 'DESC', sortingField = 'id', currentPage;
+
+function displayPageable(pageable, totalElements, totalPages) {
+    previousPage = pageable.pageNumber - 1;
+    if (previousPage < 0) {
+        previousPage = 0;
+    }
+    nextPage = pageable.pageNumber + 1;
+    if (nextPage > totalPages) {
+        nextPage = totalPages;
+    }
+    var html = '<button onclick="getUsers(\'' + previousPage + '\',\'' + defaultSortingField + '\',\'' + defaultSortingDirection + '\')">Previous</button>' +
+        '<button onclick="getUsers(\'' + nextPage + '\',\'' + defaultSortingField + '\',\'' + defaultSortingDirection + '\')">Next</button>' +
+        '<br><span>' + pageable.offset + ' of ' + totalElements + ' elements</span>';
+    document.getElementById("pageable_div_id").innerHTML = html;
+}
+
+function sort(field) {
+    if (sortingDirection === 'ASC') {
+        sortingDirection = 'DESC';
+    } else {
+        sortingDirection = 'ASC';
+    }
+    getUsers(currentPage, field, sortingDirection);
+}
+
+
+function getUsers(page, sortingField, sortingDirection) {
+    var pageSize = document.getElementById("page_size_id").value;
+    if (page == null) {
+        page = pageNumber;
+    }
+    if (sortingField == null) {
+        sortingField = defaultSortingField;
+    }
+    if (sortingDirection == null) {
+        sortingDirection = defaultSortingDirection
+    }
+
+    $.get("http://localhost:8080/getUsers?page=" + page + "&size=" + pageSize + "&sortingField=" + sortingField + "&sortingDirection=" + sortingDirection, function (data, status) {
+        console.log(data);
+        var html = '<tr>\n' +
+            '        <th onclick="sort(\'' + 'id' + '\')">Id</th>\n' +
+            '        <th onclick="sort(\'' + 'login' + '\')">Login</th>\n' +
+            '        <th onclick="sort(\'' + 'age' + '\')">Age</th>\n' +
+            '        <th onclick="sort(\'' + 'email' + '\')">Email</th>\n' +
+            '    </tr>';
+
+        for (var i = 0; i < data.content.length; i++) {
+            html = html + '<tr>\n' +
+                '        <td>' + data.content[i].id + '</td>\n' +
+                '        <td>' + data.content[i].login + '</td>\n' +
+                '        <td>' + data.content[i].age + '</td>\n' +
+                '        <td>' + data.content[i].email + '</td>\n' +
+                '    </tr>';
+        }
+        document.getElementById("users_table_id").innerHTML = html;
+        displayPageable(data.pageable, data.totalElements, data.totalPages);
+        currentPage = data.number;
+    });
+}

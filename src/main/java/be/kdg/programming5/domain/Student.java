@@ -21,7 +21,6 @@ import java.util.*;
 @AllArgsConstructor
 @Entity(name = "Student")
 @Table(name = "students")
-//, uniqueConstraints = {@UniqueConstraint(name = "student_email_unique", columnNames = "email")})
 public class Student implements Serializable {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -39,16 +38,16 @@ public class Student implements Serializable {
     @Column(name = "birthdate")
     private LocalDate birthdate;
     @OneToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name = "user_id", nullable = false)
+    @JoinColumn(name = "user_id" )
     @JsonIgnoreProperties("student")
     private User user;
 
-    @ManyToOne(fetch = FetchType.EAGER, cascade = CascadeType.MERGE)
+    @ManyToOne(fetch = FetchType.LAZY, cascade = {CascadeType.MERGE} )
     @JoinColumn(name = "group_id")
     private Group group;
     @Column(name = "email")
     private String email;
-    @ManyToMany(fetch = FetchType.EAGER, cascade = {CascadeType.DETACH,
+    @ManyToMany(fetch = FetchType.LAZY, cascade = {CascadeType.DETACH,
             CascadeType.MERGE, CascadeType.REFRESH})
     @JoinTable(name = "students_courses", joinColumns = {
             @JoinColumn(name = "student_id")}, inverseJoinColumns = {@JoinColumn(name = "course_id")})
@@ -89,9 +88,7 @@ public class Student implements Serializable {
     }
 
 
-    public boolean hasCourse(Course course) {
-        return courses.stream().noneMatch(studentCourse -> Objects.equals(studentCourse.getId(), course.getId()));
-    }
+
 
     public void addCourse(Course course) {
         if (courses == null) {
@@ -140,13 +137,6 @@ public class Student implements Serializable {
     public String toString() {
         return String.format("--Students--\nid - %d\nfirstName - %s\nlastName - %s\ngender - %s\nbirthdate - %s\ngroup - %s\nemail - %s\ncourses - %s\n"
                 , id, firstName, lastName, gender, birthdate, group, email, (courses != null ? courses : "NOT ENROLLED IN ANY COURSE"));
-//                ", lastName='" + lastName + '\'' +
-//                ", gender=" + gender +
-//                ", birthdate=" + birthdate +
-//                ", group=" + (group != null ? group : "NO GROUP") +
-//                ", email='" + email + '\'' +
-//                ", courses=" + (courses != null ? courses : "NOT ENROLLED IN ANY COURSE")+
-//                '}');
     }
 
 

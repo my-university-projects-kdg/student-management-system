@@ -12,4 +12,8 @@ public interface GroupService {
     Group addGroup(String name, int seats);
 
     Group getGroupByName(String courseName);
+
+    void deleteGroupById(Long groupId);
+
+    List<Group> searchCourse(String searchValue);
 }

@@ -25,7 +25,6 @@ public class RegisterDto {
     private String email;
 
     @DateTimeFormat(pattern = "yyyy-MM-dd")
-    @NotNull(message = "birthday is mandatory")
     @Past(message = "your birthday should be in the past")
     private LocalDate dob;
 

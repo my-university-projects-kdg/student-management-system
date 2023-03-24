@@ -22,9 +22,9 @@ public class UsersController {
         this.userService = userService;
     }
 
-    @PostMapping("/register")
-    public ResponseEntity<?> registerUser(@Valid @RequestBody RegisterDto registrationDto) {
-        userService.createNewUser(registrationDto.getFirstName()+registrationDto.getLastName(), registrationDto.getPassword());
-        return new ResponseEntity<>(HttpStatus.CREATED);
-    }
+//    @PostMapping("/register")
+//    public ResponseEntity<?> registerUser(@Valid @RequestBody RegisterDto registrationDto) {
+//        userService.createNewUser(registrationDto.getFirstName()+registrationDto.getLastName(), registrationDto.getPassword());
+//        return new ResponseEntity<>(HttpStatus.CREATED);
+//    }
 }

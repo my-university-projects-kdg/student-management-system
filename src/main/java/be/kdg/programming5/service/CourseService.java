@@ -30,4 +30,5 @@ public interface CourseService {
 
 
     Page<Course> getCoursesPage(int pageNo);
+
 }

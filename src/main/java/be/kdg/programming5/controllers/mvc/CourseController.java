@@ -2,9 +2,7 @@ package be.kdg.programming5.controllers.mvc;
 
 import be.kdg.programming5.controllers.mvc.viewmodels.CourseViewModel;
 import be.kdg.programming5.domain.Course;
-import be.kdg.programming5.repository.CourseRepository;
 import be.kdg.programming5.service.CourseService;
-import be.kdg.programming5.service.SessionHistoryService;
 import lombok.extern.slf4j.Slf4j;
 import org.modelmapper.ModelMapper;
 import org.springframework.data.domain.Page;
@@ -23,19 +21,14 @@ import org.springframework.web.servlet.ModelAndView;
 @Controller
 @Slf4j
 public class CourseController {
-    private static final int LIMIT = 5;
     private final CourseService courseService;
-    private final CourseRepository courseRepository;
     private final ModelMapper modelMapper;
-    private final SessionHistoryService sessionHistoryService;
 
-
-    public CourseController(CourseService courseService, CourseRepository courseRepository, ModelMapper modelMapper, SessionHistoryService sessionHistoryService) {
+    public CourseController(CourseService courseService, ModelMapper modelMapper) {
         this.courseService = courseService;
-        this.courseRepository = courseRepository;
         this.modelMapper = modelMapper;
-        this.sessionHistoryService = sessionHistoryService;
     }
+
 
 //    @GetMapping("/courses")
 ////    @PreAuthorize("hasRole('ROLE_ADMIN')")

@@ -7,14 +7,14 @@ import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
-import org.springframework.validation.BindingResult;
 import org.springframework.web.bind.annotation.*;
+import org.springframework.web.servlet.ModelAndView;
 
 import javax.servlet.http.HttpServletRequest;
-import javax.validation.Valid;
 
 @Controller
 @Slf4j
+@RequestMapping("/groups")
 public class GroupController {
     private final GroupService groupService;
     private final SessionHistoryService sessionHistoryService;
@@ -25,7 +25,7 @@ public class GroupController {
         this.sessionHistoryService = sessionHistoryService;
     }
 
-    @GetMapping("/groups")
+    @GetMapping()
     public String showGroupList(Model model, HttpServletRequest request) {
         sessionHistoryService.addSessionToHistory(request.getRequestURI());
         model.addAttribute("groups", groupService.getAllGroup());
@@ -34,18 +34,11 @@ public class GroupController {
         return "groups";
     }
 
-    @PostMapping(value = "/groups")
-    public String processAddGroup(@Valid @ModelAttribute("group")
-                                  GroupViewModel courseViewModel,
-                                  BindingResult errors, HttpServletRequest request) {
-        sessionHistoryService.addSessionToHistory(request.getRequestURI());
-        if (errors.hasErrors()) {
-            errors.getAllErrors().forEach(error -> log.error(error.toString()));
-            return "groups";
-        } else {
-            groupService.addGroup(courseViewModel.getName(), courseViewModel.getSeats());
-            return "redirect:/groups";
-        }
+    @GetMapping("add")
+    public ModelAndView newGroup() {
+        var mav = new ModelAndView();
+        mav.setViewName("add_group");
+        return mav;
     }
 
 

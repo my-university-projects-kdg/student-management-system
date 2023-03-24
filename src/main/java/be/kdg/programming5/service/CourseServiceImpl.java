@@ -18,7 +18,6 @@ import java.util.List;
  * @author RANSFORD ADDAI
  * on 07 07/10/2022
  */
-@Transactional
 @Service
 @Profile("spring-data")
 public class CourseServiceImpl implements CourseService {
@@ -96,6 +95,7 @@ public class CourseServiceImpl implements CourseService {
      * @param courseId the ID of the course to delete
      */
     @Override
+    @Transactional
     public void deleteCourseById(Long courseId) {
         courseRepository.deleteCourseWithoutStudents(courseId);
         courseRepository.deleteCourseById(courseId);
@@ -109,6 +109,7 @@ public class CourseServiceImpl implements CourseService {
      * @param description the new description of the course
      */
     @Override
+    @Transactional
     public void updateCourse(Long id, String name, String description) {
         courseRepository.updateCourse(id, name, description);
 
@@ -117,7 +118,7 @@ public class CourseServiceImpl implements CourseService {
     /**
      * Returns a page of courses, with the specified page number and page size
      *
-     * @param pageNo   the page number to retrieve
+     * @param pageNo the page number to retrieve
      * @return a page of courses
      */
     @Override
@@ -126,6 +127,5 @@ public class CourseServiceImpl implements CourseService {
         Pageable pageable = PageRequest.of(pageNo, pageSize);
         return courseRepository.findAll(pageable);
     }
-
 
 }

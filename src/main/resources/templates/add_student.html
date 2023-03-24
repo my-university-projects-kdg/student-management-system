@@ -3,6 +3,9 @@
 <head>
     <title>Add student</title>
     <thymeleaf th:replace="~{fragments/fragment :: meta_script_link}"></thymeleaf>
+    <script type="module" src="/js/students/add_student.js" defer></script>
+    <script type="module" src="/js/students/student_form_validations.js" defer></script>
+
 </head>
 <body>
 
@@ -13,91 +16,72 @@
         <div class="row d-flex justify-content-center align-items-center">
             <div class="col-lg-8 col-xl-6">
                 <div class="card-body p-4 p-md-5">
-                    <form class="px-md-2" th:action="@{addnewstudent} " method="post" th:object="${students} ">
+                    <form id="registrationForms" class="px-md-2">
                         <div class=" justify-content-center align-items-center">
                             <div class="row">
                                 <div class="col">
                                     <div class="card-body p-md-1 text-black">
-                                        <h3 class="mb-5 text-uppercase">Student registration form</h3>
+                                        <h3 class="mb-5 text-uppercase">Add New Student</h3>
                                     </div>
 
                                     <div class="row">
                                         <div class="col-md-6 mb-2">
                                             <div class="form-outline">
-                                                <input th:field="*{firstName} " placeholder="First Name" type="text"
+                                                <input placeholder="First Name" type="text"
                                                        id="firstname"
-                                                       class="form-control"/>
+                                                       class="form-control" min="3"/>
                                                 <label class="form-label" for="firstname">Firstname</label>
-                                                <ul>
-                                                    <li th:each="firstName : ${#fields.errors('firstName')}"
-                                                        th:utext="${firstName}"
-                                                        class="error"></li>
-                                                </ul>
                                             </div>
                                         </div>
                                         <div class="col-md-6 mb-2">
                                             <div class="form-outline">
-                                                <input th:field="*{lastName} " placeholder="Last Name" type="text"
-                                                       id="lastName"
-                                                       class="form-control"/>
-                                                <label class="form-label" for="lastName">Lastname</label>
-                                                <ul>
-                                                    <li th:each="lastName : ${#fields.errors('lastName')}"
-                                                        th:text="${lastName}"
-                                                        class="error"/>
-                                                </ul>
+                                                <input placeholder="Last Name" type="text"
+                                                       id="lastname"
+                                                       class="form-control" min="3" required/>
+                                                <label class="form-label" for="lastname">Lastname</label>
+                                                <!--                                                <ul class="invalid-feedback">-->
+                                                <!--                                                    <li th:each="lastName : ${#fields.errors('lastName')}"-->
+                                                <!--                                                        th:text="${lastName}"-->
+                                                <!--                                                        class="error"/>-->
+                                                <!--                                                </ul>-->
                                             </div>
                                         </div>
                                     </div>
                                     <div class="form-outline mb-2">
-                                        <input th:field="*{email} " placeholder="Email" type="text" id="email"
-                                               class="form-control"/>
+                                        <input placeholder="Email" type="text" id="email"
+                                               class="form-control" required/>
                                         <label class="form-label" for="email">Email</label>
-                                        <ul>
-                                            <li th:each="email : ${#fields.errors('email')}"
-                                                th:text="${email}"
-                                                class="error"/>
-                                        </ul>
+                                        <!--                                        <ul class="invalid-feedback">-->
+                                        <!--                                            <li th:each="email : ${#fields.errors('email')}"-->
+                                        <!--                                                th:text="${email}"-->
+                                        <!--                                                class="error"/>-->
+                                        <!--                                        </ul>-->
                                     </div>
-                                    <div class="d-md-flex justify-content-start align-items-center mb-4 py-2">
-                                        <h6 class="mb-0 me-4">Gender: </h6>
-                                        <div class="form-check form-check-inline mb-0 me-4">
-                                            <input class="form-check-input" type="radio" name="inlineRadioOptions"
-                                                   id="femaleGender"
-                                                   value="option1"/>
-                                            <label class="form-check-label" for="femaleGender">Female</label>
+                                    <div class="row">
+                                        <div class="col-md-6 mb-2">
+                                            <div class="form-group">
+                                                <select class="form-control" id="gender" required>
+                                                    <option value="">Choose...</option>
+                                                    <option value="MALE">Male</option>
+                                                    <option value="FEMALE">Female</option>
+                                                </select>
+                                                <label for="gender">Gender</label>
+
+                                            </div>
                                         </div>
-                                        <div class="form-check form-check-inline mb-0 me-4">
-                                            <input class="form-check-input" type="radio" name="inlineRadioOptions"
-                                                   id="maleGender"
-                                                   value="option2"/>
-                                            <label class="form-check-label" for="maleGender">Male</label>
+                                        <div class="col-md-6 mb-2 ">
+                                            <div class="form-outline mb-2">
+                                                <input type="date" id="dob" class="form-control form-control-lg"
+                                                       required/>
+                                                <label class="form-label" for="dob">Birthdate</label>
+                                            </div>
                                         </div>
-                                        <div class="form-check form-check-inline mb-0">
-                                            <input class="form-check-input" type="radio" name="inlineRadioOptions"
-                                                   id="otherGender"
-                                                   value="option3"/>
-                                            <label class="form-check-label" for="otherGender">Other</label>
-                                        </div>
-                                    </div>
-                                    <div class="form-outline mb-2">
-                                        <input type="date" id="dob" class="form-control form-control-lg"/>
-                                        <label class="form-label" for="dob">Birthdate</label>
-                                        <ul>
-                                            <li th:each="dob : ${#fields.errors('dob')}"
-                                                th:text="${dob}"
-                                                class="error"/>
-                                        </ul>
                                     </div>
                                     <div class="form-outline mb-2">
-                                        <input th:field="*{username} " placeholder="Username" type="text" id="username"
+                                        <input placeholder="Username" type="text"
+                                               id="username"
                                                class="form-control"/>
                                         <label class="form-label" for="username">Username</label>
-                                        <ul>
-                                            <li th:each="username : ${#fields.errors('username')}"
-                                                th:text="${username}"
-                                                class="error"/>
-                                        </ul>
                                     </div>
                                     <div class="form-outline mb-2">
                                         <input name="password" type="password" id="password"
@@ -106,24 +90,23 @@
                                     </div>
                                     <div class="form-outline mb-2">
                                         <input name="password" type="password" id="confirm_password"
-                                               class="form-control form-control-lg"/>
-                                        <label class="form-label" for="confirm_password">Confirm Password</label>
+                                               class="form-control form-control-lg" required/>
+                                        <label class="form-label" for="confirm_password">Confirm
+                                            Password</label>
                                     </div>
-
-
                                 </div>
                             </div>
                         </div>
-                        <div class="d-flex justify-content-end pt-3">
-                            <button id="reset-button" type="reset" class="btn btn-light btn-lg">Reset all
-                            </button>
-                            <button id="submit-button" type="submit" class="btn btn-info btn-lg ms-2">Submit
-                                form
-                            </button>
+
+
+                        <div class="text-center">
+                            <button id="submit-button" type="button" class="btn btn-primary px-5 py-2">Create</button>
+                        </div>
+                        <div class="text-body">
+                            <p id="successMessage"></p>
+
                         </div>
                     </form>
-                    <!--                    END OF REGISTRATION PAGE HTML -->
-
                 </div>
             </div>
         </div>

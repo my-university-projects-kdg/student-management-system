@@ -4,6 +4,7 @@ import be.kdg.programming5.domain.Gender;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
+import org.checkerframework.common.aliasing.qual.Unique;
 import org.springframework.format.annotation.DateTimeFormat;
 
 import javax.validation.constraints.*;
@@ -36,7 +37,9 @@ public class RegistrationViewModel {
     @NotNull(message = "birthday is mandatory")
     @Past(message = "your birthday should be in the past")
     private LocalDate dob;
-
+    @NotBlank(message = "username cannot be empty")
+    @Unique
+    private String username;
     @Size(min = 4, message = "password length must be greater than 4")
     private String password;
     @Size(min = 4, message = "password length must be greater than 4")

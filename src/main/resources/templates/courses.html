@@ -4,11 +4,10 @@
 <head>
     <title>Courses</title>
     <thymeleaf th:replace="~{fragments/fragment :: meta_script_link}"></thymeleaf>
-    <script type="module" src="/js/courses.js" defer></script>
-<!--    <script type="module" src="/js/pagination.js" defer></script>-->
-    <script type="module" src="/js/edit_course.js" defer></script>
-    <script type="module" src="/js/delete_course.js" defer></script>
-    <script type="module" src="/js/search_courses.js" defer></script>
+    <thymeleaf th:replace="~{fragments/fragment :: meta_script}"></thymeleaf>
+    <script type="module" src="/js/course/courses.js" defer></script>
+    <script type="module" src="/js/course/edit_course.js" defer></script>
+    <script type="module" src="/js/course/removeStudentFromCourse.js" defer></script>
 </head>
 <body>
 
@@ -24,11 +23,8 @@
                     <label for="searchValue" class="form-label">Enter a part of the course's name or description</label>
                     <input id="searchValue" class="form-control">
                 </div>
-
                 <div id="row_1" class="row m-5">
                     <main class="col-8">
-
-
                         <div class="panel-heading">
                             <h3>List of courses</h3>
                         </div>
@@ -41,7 +37,7 @@
                             </tr>
                             </thead>
                             <tbody>
-                            <tr th:each="course: ${all_courses}" th:id="'course_'+ ${course.id}">
+                            <tr th:each="course: ${all_courses}" th:id="'object_'+ ${course.id}">
                                 <td th:text="${course.name}"></td>
                                 <td th:text="${course.description}"></td>
                                 <td sec:authorize="hasRole('ROLE_ADMIN')">
@@ -87,12 +83,12 @@
                             <tr>
                                 <th>First Name</th>
                                 <th>Last Name</th>
+                                <th sec:authorize="hasRole('ROLE_ADMIN')">Action</th>
                             </tr>
                             </thead>
                             <tbody>
                             <tr>
                                 <td></td>
-
                                 <td></td>
                             </tr>
                             </tbody>

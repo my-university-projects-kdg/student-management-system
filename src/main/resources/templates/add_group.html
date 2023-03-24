@@ -1,0 +1,36 @@
+<!DOCTYPE HTML>
+<html lang=""
+      xmlns:th="http://www.thymeleaf.org"
+      xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Group</title>
+    <thymeleaf th:replace="~{fragments/fragment :: meta_script_link}"></thymeleaf>
+    <script type="module" src="/js/group/add_group.js" defer></script>
+
+</head>
+<body>
+<header>
+    <div th:replace="~{fragments/fragment::my-nav}"></div>
+</header>
+<div class="container-fluid w-75 my-5">
+
+    <form class="row justify-content-center my-5 form-inline" id="addGroupForm">
+        <div class="col-md-4 form-group mb-2">
+            <label for="group_name"></label>
+            <input type="text" id="group_name" class="form-control mr-2" placeholder="Group Name" required>
+        </div>
+        <div class="col-md-2 form-group mb-2">
+            <label for="seat"></label>
+            <input class="form-control mr-2" type="number" min="1" max="10" id="seat" placeholder="Number of seats"
+                   required>
+        </div>
+        <div class="col-md-4  form-group mb-2" sec:authorize="hasRole('ROLE_ADMIN')">
+            <button type="button" class="btn btn-primary">Save</button>
+        </div>
+        <span class="text-left md-4" id="log-message"></span>
+    </form>
+
+</div>
+</body>
+</html>

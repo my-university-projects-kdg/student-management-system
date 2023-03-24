@@ -10,6 +10,11 @@
         <script defer src="/webjars/bootstrap/5.2.3/js/bootstrap.min.js"></script>
         <link rel="stylesheet" href="/webjars/bootstrap/5.2.3/css/bootstrap.min.css"/>
     </thymeleaf>
+    <thymeleaf sec:authorize="isAuthenticated()" th:fragment="meta_script" th:remove="tag">
+        <script type="module" src="/js/delete_object.js" defer></script>
+        <script type="module" src="/js/search_objects.js" defer></script>
+    </thymeleaf>
+
 </head>
 
 <body>

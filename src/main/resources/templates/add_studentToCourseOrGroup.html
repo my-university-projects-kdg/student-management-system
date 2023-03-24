@@ -1,0 +1,107 @@
+<!DOCTYPE HTML>
+<html
+        lang=""
+        xmlns:th="http://www.thymeleaf.org"
+        xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+
+<head>
+    <title>Enroll Course</title>
+    <thymeleaf th:replace="~{fragments/fragment :: meta_script_link}"></thymeleaf>
+    <script type="module" src="/js/course/removeStudentFromCourse.js" defer></script>
+
+</head>
+<body>
+<div th:replace="~{fragments/fragment::my-nav}"></div>
+
+<div class="container">
+
+    <div class="container-fluid mt-5">
+
+    <div class=" d-flex row-cols-3 justify-content-center my-5" >
+                <div class="panel panel-default">
+                    <div class="panel-body" style="padding-left: 5px;">
+                        <div class="card border-info mb-3" style="max-width: 18rem;">
+                            <div class="card-header">Student info</div>
+                            <div class="card-body">
+                                <h5 class="card-title"
+                                    th:text="${student.getFirstName()+' '+student.getLastName()}"></h5>
+                                <!--                                <p class="card-text" th:text="${ 'Group :  '+student.getGroup().name}"></p>-->
+                                <p class="card-text"
+                                   th:text="${student.getGroup()==null} ? 'Group : UNKNOWN' : ${ 'Group :  '+student.getGroup().name}">
+                                    </p>
+                                <p class="card-text" th:text="${ 'Email      :  '+student.getEmail()}"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form enctype="multipart/form-data">
+                    <div class="panel panel-default justify-content-center">
+                        <div class="panel-body" style="padding-left: 5px;">
+                            <div class="card-header ">Add Course</div>
+                            <div class="form-control-lg">
+                                <label>
+                                    <select class="form-control form-control-lg" name="courseId">
+                                        <option th:each="type : *{courses}" th:value="${type.name}"
+                                                th:text="${type.name}"></option>
+                                    </select>
+                                </label>
+                                <br>
+                                <hr>
+                                <label>
+                                    <input type="button" name="action" class="btn btn-primary" value="save">
+                                    <input type="button" name="action" class="btn btn-secondary" value="Remove">
+                                </label>
+                            </div>
+
+                        </div>
+                    </div>
+                </form>
+
+                <form>
+                    <div class="panel panel-default justify-content-center">
+                        <div class="panel-body" style="padding-left: 5px;">
+                            <div class="card-header ">Add Group</div>
+                            <div class="form-control-lg">
+                                <label>
+                                    <select class="form-control form-control-lg" name="courseId">
+                                        <option th:id="${group.id}" th:each="group : *{groups}" th:value="${group.name}"
+                                                th:text="${group.name}"></option>
+                                    </select>
+                                </label>
+                                <br>
+                                <hr>
+                                <label>
+                                    <input type="button" name="action" class="btn btn-primary" value="addGroup">
+                                    <input type="button" name="action" class="btn btn-secondary" value="leaveGroup">
+                                </label>
+                            </div>
+
+                        </div>
+                    </div>
+                </form>
+
+            </div>
+            <table class="table table-condensed table-striped justify-content-center">
+                <thead class="table-header">
+                <tr>
+                    <th> Enrolled Courses</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td>
+                        <ul th:each="course : ${student.getCourses()}">
+                            <li th:text="${course.name}"></li>
+                        </ul>
+                    </td>
+
+                </tr>
+                </tbody>
+
+            </table>
+
+        </div>
+    </div>
+<footer class="blockquote-footer" th:insert="~{fragments/fragment::footer} "></footer>
+</body>
+</html>
