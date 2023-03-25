@@ -34,20 +34,29 @@
 
 <img src="src/main/resources/static/uml-diagram.png" alt="uml domain model" width="671"/>
 
-## Profiles
+## Profiles and How to Run
+profiles
+-  Spring data
 
-    -  Spring data
-
-## SDK
-
+sdk
 - JDK 17
 
-- H2 database (JdbcTemplate Repository)
-- postgres ORM (JPA) repositories and Spring data)
-    - database name : sms_academy
-    - you can also change the database name to the prefer database name in the application.properties file but of course
-      you must have it on locally
-- [Courses](http://localhost:8080/courses)
+database
+- postgres
+    - main
+      - database name : sms_academy
+      - database password: Student_1234
+
+    - test
+      - database name : sms_academy_test
+      - database password: Student_1234
+    
+
+#note
+1. Create a postgres database with the name sms_academy and set the password to "Student_1234" .<br>
+   If you want to use and existing database change the database
+   name and password to your existing database name and password in the application.properties file in the resource folder
+
 
 ### Week 1
 
@@ -149,9 +158,9 @@ Accept: application/json
     <Response body is empty>    
 
 ## WEEK 2
+
 Add new course
 <p>Request</p>
-
 
     POST http://localhost:8080/api/courses
     Accept: application/json
@@ -161,11 +170,11 @@ Add new course
     "description": "advanced programming"
     
     }
+
 Response - 200 OK
 
-
-
 ## WEEK 3
+
 GET request that accepts only JSON<br>
 GET http://localhost:8080/courses?format=json <br>
 Accept: application/json
@@ -174,10 +183,9 @@ GET request that accepts only XML <br>
 GET http://localhost:8080/courses?format=xml <br>
 Accept: application/xml
 
-
 #### Add new course
-<p>Request</p>
 
+<p>Request</p>
 
     POST http://localhost:8080/api/courses
     Accept: application/json
@@ -214,8 +222,6 @@ made by ADMIN
     "error": "Forbidden",
     "path": "/api/courses"
     }
-
-
 
 ## WEEK 4
 

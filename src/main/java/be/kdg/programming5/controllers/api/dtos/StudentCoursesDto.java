@@ -10,10 +10,17 @@ import java.time.LocalDate;
 @Setter
 @Getter
 @AllArgsConstructor
-@NoArgsConstructor
 public class StudentCoursesDto {
     private Long id;
     private String name;
     private String description;
     private LocalDate registrationDate;
+
+    public StudentCoursesDto(String name, String description) {
+        this.name = name;
+        this.description = description;
+    }
+
+    public StudentCoursesDto() {
+    }
 }

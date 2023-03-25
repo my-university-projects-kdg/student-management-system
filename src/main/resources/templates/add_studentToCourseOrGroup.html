@@ -7,7 +7,7 @@
 <head>
     <title>Enroll Course</title>
     <thymeleaf th:replace="~{fragments/fragment :: meta_script_link}"></thymeleaf>
-    <script type="module" src="/js/course/removeStudentFromCourse.js" defer></script>
+    <script type="module" src="/js/students/removeStudentFromGroupOrCourse.js" defer></script>
 
 </head>
 <body>
@@ -17,91 +17,101 @@
 
     <div class="container-fluid mt-5">
 
-    <div class=" d-flex row-cols-3 justify-content-center my-5" >
-                <div class="panel panel-default">
-                    <div class="panel-body" style="padding-left: 5px;">
-                        <div class="card border-info mb-3" style="max-width: 18rem;">
-                            <div class="card-header">Student info</div>
-                            <div class="card-body">
-                                <h5 class="card-title"
-                                    th:text="${student.getFirstName()+' '+student.getLastName()}"></h5>
-                                <!--                                <p class="card-text" th:text="${ 'Group :  '+student.getGroup().name}"></p>-->
-                                <p class="card-text"
-                                   th:text="${student.getGroup()==null} ? 'Group : UNKNOWN' : ${ 'Group :  '+student.getGroup().name}">
-                                    </p>
-                                <p class="card-text" th:text="${ 'Email      :  '+student.getEmail()}"></p>
-                            </div>
+        <div class=" d-flex row-cols-3 justify-content-center my-5">
+            <div class="panel panel-default">
+                <div class="panel-body" style="padding-left: 5px;">
+                    <div class="card border-info mb-3" style="max-width: 18rem;">
+
+                        <div id="student-info" class="card-header">Student info</div>
+                        <div class="card-body">
+
+                            <h4 class="card-title" id="student-id" th:text="${student.id}" hidden="hidden"></h4>
+                            <h5 class="card-title" th:text="${student.getFirstName()+' '+student.getLastName()}"></h5>
+                            <!--                                <p class="card-text" th:text="${ 'Group :  '+student.getGroup().name}"></p>-->
+                            <p id="groupName" class="card-text">
+                            </p>
+                            <p class="card-text" th:text="${ 'Email      :  '+student.getEmail()}"></p>
                         </div>
                     </div>
                 </div>
-                <form enctype="multipart/form-data">
-                    <div class="panel panel-default justify-content-center">
-                        <div class="panel-body" style="padding-left: 5px;">
-                            <div class="card-header ">Add Course</div>
-                            <div class="form-control-lg">
-                                <label>
-                                    <select class="form-control form-control-lg" name="courseId">
-                                        <option th:each="type : *{courses}" th:value="${type.name}"
-                                                th:text="${type.name}"></option>
-                                    </select>
-                                </label>
-                                <br>
-                                <hr>
-                                <label>
-                                    <input type="button" name="action" class="btn btn-primary" value="save">
-                                    <input type="button" name="action" class="btn btn-secondary" value="Remove">
-                                </label>
-                            </div>
-
-                        </div>
-                    </div>
-                </form>
-
-                <form>
-                    <div class="panel panel-default justify-content-center">
-                        <div class="panel-body" style="padding-left: 5px;">
-                            <div class="card-header ">Add Group</div>
-                            <div class="form-control-lg">
-                                <label>
-                                    <select class="form-control form-control-lg" name="courseId">
-                                        <option th:id="${group.id}" th:each="group : *{groups}" th:value="${group.name}"
-                                                th:text="${group.name}"></option>
-                                    </select>
-                                </label>
-                                <br>
-                                <hr>
-                                <label>
-                                    <input type="button" name="action" class="btn btn-primary" value="addGroup">
-                                    <input type="button" name="action" class="btn btn-secondary" value="leaveGroup">
-                                </label>
-                            </div>
-
-                        </div>
-                    </div>
-                </form>
-
             </div>
-            <table class="table table-condensed table-striped justify-content-center">
-                <thead class="table-header">
-                <tr>
-                    <th> Enrolled Courses</th>
-                </tr>
-                </thead>
-                <tbody>
-                <tr>
-                    <td>
-                        <ul th:each="course : ${student.getCourses()}">
-                            <li th:text="${course.name}"></li>
-                        </ul>
-                    </td>
+            <form enctype="multipart/form-data">
+                <div class="panel panel-default justify-content-center">
+                    <div class="panel-body" style="padding-left: 5px;">
+                        <div class="card-header ">Add Course</div>
+                        <div class="form-control-lg">
+                            <label>
+                                <select class="form-control form-control-lg" name="courses">
+                                    <option
+                                            th:each="course : *{courses}"
+                                            th:id="${course.id}"
+                                            th:value="${course.name}"
+                                            th:text="${course.name}">
+                                    </option>
+                                </select>
+                            </label>
+                            <br>
+                            <hr>
+                            <label>
+                                <input id="enroll" type="button" name="action" class="btn btn-primary" value="save">
+                                <input id="dis-enroll" type="button" name="action" class="btn btn-secondary"
+                                       value="Remove">
+                            </label>
+                        </div>
 
-                </tr>
-                </tbody>
+                    </div>
+                </div>
+            </form>
 
-            </table>
+            <form>
+                <div class="panel panel-default justify-content-center">
+                    <div class="panel-body" style="padding-left: 5px;">
+                        <div class="card-header ">Add Group</div>
+                        <div class="form-control-lg">
+                            <label>
+                                <select class="form-control form-control-lg" name="groups">
+                                    <option
+                                            th:id="${group.id}"
+                                            th:each="group : *{groups}"
+                                            th:value="${group.name}"
+                                            th:text="${group.name}"></option>
+                                </select>
+                            </label>
+                            <br>
+                            <hr>
+                            <label>
+                                <input id="join-group" type="button" name="action" class="btn btn-primary"
+                                       value="join">
+                                <input id="leave-group" type="button" name="action" class="btn btn-secondary"
+                                       value="leave">
+                            </label>
+                        </div>
+
+                    </div>
+                </div>
+            </form>
 
         </div>
+        <table class="table table-condensed table-striped justify-content-center">
+            <thead class="table-header">
+            <tr>
+                <th> Enrolled Courses</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>
+                    <ul id="enrolled-courses">
+                    </ul>
+                </td>
+
+            </tr>
+            </tbody>
+
+        </table>
+
     </div>
+</div>
 <footer class="blockquote-footer" th:insert="~{fragments/fragment::footer} "></footer>
 </body>
 </html>

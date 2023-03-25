@@ -2,7 +2,6 @@ package be.kdg.programming5.service;
 
 import be.kdg.programming5.domain.Gender;
 import be.kdg.programming5.domain.Student;
-import be.kdg.programming5.domain.User;
 import org.springframework.data.domain.Page;
 
 import java.time.LocalDate;

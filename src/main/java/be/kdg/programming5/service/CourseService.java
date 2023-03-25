@@ -12,6 +12,7 @@ import java.util.List;
  * on 18/10/2022 08:07
  */
 public interface CourseService {
+
     List<Course> getAllCourses();
 
     Course getCourseById(Long courseId);

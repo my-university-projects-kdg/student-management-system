@@ -1,5 +1,7 @@
-const addStudentToCourseBtn = document.querySelectorAll("#addStudentToCourse");
+const addStudentToCourseBtn = document.querySelectorAll("#add-student-to-course");
+const addStudentToGroupBtn = document.querySelectorAll("#add-student-to-group");
 addStudentToCourseBtn.forEach(btn => btn.addEventListener("click", handleAddStudentToCourseBtn))
+addStudentToGroupBtn.forEach(btn => btn.addEventListener("click", handleAddStudentToCourseBtn))
 
 function handleAddStudentToCourseBtn(event) {
     console.log(addStudentToCourseBtn)

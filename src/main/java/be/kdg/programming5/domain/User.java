@@ -10,7 +10,12 @@ import org.springframework.security.core.GrantedAuthority;
 
 import javax.persistence.*;
 import java.util.ArrayList;
-
+/**
+ * Created by
+ *
+ * @author RANSFORD ADDAI
+ * on 07 07/10/2022
+ */
 @Getter
 @Setter
 @AllArgsConstructor

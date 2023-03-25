@@ -16,6 +16,7 @@ import org.springframework.web.servlet.ModelAndView;
 
 import javax.validation.Valid;
 import java.util.List;
+import java.util.Set;
 import java.util.stream.Collectors;
 
 @Slf4j
@@ -102,4 +103,30 @@ public class StudentsController {
                     .toList(), HttpStatus.OK);
         }
     }
+
+    @GetMapping("{studentId}/enrolled-courses")
+    @AdminOnly
+    public ResponseEntity<List<StudentCoursesDto>> getEnrolledCourses(@PathVariable Long studentId) {
+        var student = studentService.getStudentWithGroupAndCourses(studentId);
+        var enrolledCourses = student.getCourses();
+        return new ResponseEntity<>(
+                enrolledCourses
+                        .stream()
+                        .map(course -> modelMapper.map(course, StudentCoursesDto.class))
+                        .collect(Collectors.toSet())
+                        .stream()
+                        .toList(),
+                HttpStatus.OK);
+    }
+
+    @GetMapping("{studentId}/group")
+    @AdminOnly
+    public ResponseEntity<StudentGroupDto> retrieveStudentGroup(@PathVariable Long studentId) {
+        var student = studentService.getStudentWithGroupAndCourses(studentId);
+        var group = student.getGroup();
+        return new ResponseEntity<>(
+                modelMapper.map(group, StudentGroupDto.class),
+                HttpStatus.OK);
+    }
+
 }

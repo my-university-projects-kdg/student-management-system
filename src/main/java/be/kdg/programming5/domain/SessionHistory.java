@@ -5,7 +5,12 @@ import lombok.NoArgsConstructor;
 import lombok.Setter;
 
 import java.time.LocalDateTime;
-
+/**
+ * Created by
+ *
+ * @author RANSFORD ADDAI
+ * on 07 07/10/2022
+ */
 @NoArgsConstructor
 @Getter
 @Setter

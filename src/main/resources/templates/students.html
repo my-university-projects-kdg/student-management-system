@@ -17,7 +17,7 @@
 <main>
     <div class="container">
         <div class="container-fluid mt-5">
-            <div class="  col-8 justify-items-md-center" sec:authorize="isAuthenticated()">
+            <div class="  col-8 justify-items-md-center" sec:authorize="hasRole('ROLE_ADMIN')">
                 <h3>Search Students</h3>
                 <label for="searchValue" class="form-label">Enter a part of a student's name </label>
                 <input id="searchValue" class="form-control">
@@ -37,7 +37,7 @@
                     <tr>
                         <th>First Name</th>
                         <th>Last Name</th>
-                        <th>Actions</th>
+                        <th sec:authorize="hasRole('ROLE_ADMIN')">Actions</th>
                     </tr>
                     </thead>
                     <tbody>
@@ -48,8 +48,8 @@
                         <td sec:authorize="hasRole('ROLE_ADMIN')">
                             <button class="delete-button btn-danger btn">Delete</button>
                             <button class="edit-button  btn btn-primary">Edit</button>
-                            <button id="addStudentToCourse" class="btn-outline-info btn">Add Student To Course</button>
-                            <button class="addStudentToGroup  btn btn-outline-secondary">Add Student To Group</button>
+                            <button id="add-student-to-course" class="btn-outline-info btn">Add Student To Course</button>
+                            <button class="add-student-to-group  btn btn-outline-secondary">Add Student To Group</button>
                         </td>
                     </tr>
                     </tbody>

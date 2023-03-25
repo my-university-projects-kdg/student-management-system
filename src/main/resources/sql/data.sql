@@ -51,8 +51,8 @@ VALUES ('john_doe', '$2a$10$..7NCrdDDSuf.LWNFKeF.OFp/zTkoysz1eQ5CXlYQfAp53x0ozwt
 --        ('Avery', 'Torres', 'FEMALE', '2019-08-20', 'avery.torres@example.com', 4);
 
 INSERT INTO students (firstname, lastname, gender, birthdate, email, group_id, user_id)
-VALUES ('John', 'Doe', 'MALE', '2000-01-01', 'john.doe@example.com', 1, 1),
-       ('Jane', 'Doe', 'FEMALE', '2001-02-02', 'jane.doe@example.com', 1, 2),
+VALUES ('John', 'Doe', 'MALE', '2000-01-01', 'john.doe@example.com', null, 1),
+       ('Jane', 'Doe', 'FEMALE', '2001-02-02', 'jane.doe@example.com', null, 2),
        ('Bob', 'Smith', 'MALE', '2002-03-03', 'bob.smith@example.com', 1, 3),
        ('Alice', 'Johnson', 'FEMALE', '2003-04-04', 'alice.johnson@example.com', 1, 4),
        ('Mike', 'Brown', 'MALE', '2004-05-05', 'mike.brown@example.com', 1, 5),

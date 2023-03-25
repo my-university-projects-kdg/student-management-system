@@ -22,7 +22,6 @@ import java.util.*;
 @Table(name = "courses")
 @NoArgsConstructor
 public class Course {
-
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)//, generator = "course_sequence"
     @Column(name = "id", updatable = false)
@@ -39,6 +38,15 @@ public class Course {
     private Set<Student> students;
 
 
+    /**
+     * Creates a new Course instance with the given parameters.
+     *
+     * @param id                the id of the course
+     * @param registrationDate  the date the course was registered
+     * @param name              the name of the course
+     * @param description       the description of the course
+     * @param students          the set of students enrolled in the course
+     */
     public Course(Long id, LocalDate registrationDate, String name, String description, Set<Student> students) {
         this.id = id;
         this.registrationDate = registrationDate;
@@ -47,12 +55,25 @@ public class Course {
         this.students = students;
     }
 
+    /**
+     * Creates a new Course instance with the given name and description. The registration date is set to the current date.
+     *
+     * @param name              the name of the course
+     * @param description       the description of the course
+     */
     public Course(String name, String description) {
         this.name = name;
         this.description = description;
         registrationDate = LocalDate.now();
     }
 
+    /**
+     * Creates a new Course instance with the given id, name and description. The registration date is set to the current date.
+     *
+     * @param id                the id of the course
+     * @param name              the name of the course
+     * @param description       the description of the course
+     */
     public Course(Long id, String name, String description) {
         this.id = id;
         this.name = name;
@@ -60,23 +81,47 @@ public class Course {
         registrationDate = LocalDate.now();
     }
 
+    /**
+     * Sets the id of the course.
+     *
+     * @param id  the id of the course
+     */
     public void setId(Long id) {
         this.id = id;
     }
 
-
+    /**
+     * Sets the registration date of the course.
+     *
+     * @param registrationDate  the date the course was registered
+     */
     public void setRegistrationDate(LocalDate registrationDate) {
         this.registrationDate = registrationDate;
     }
 
+    /**
+     * Sets the name of the course.
+     *
+     * @param name  the name of the course
+     */
     public void setName(String name) {
         this.name = name;
     }
 
+    /**
+     * Sets the description of the course.
+     *
+     * @param description  the description of the course
+     */
     public void setDescription(String description) {
         this.description = description;
     }
 
+    /**
+     * Sets the set of students enrolled in the course.
+     *
+     * @param students  the set of students enrolled in the course
+     */
     public void setStudents(Set<Student> students) {
         this.students = students;
         students.forEach(this::addStudent);

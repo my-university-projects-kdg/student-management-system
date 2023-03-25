@@ -1,7 +1,6 @@
 package be.kdg.programming5.controllers.api;
 
 import be.kdg.programming5.controllers.api.dtos.CourseDto;
-import be.kdg.programming5.controllers.api.dtos.CourseStudentDto;
 import be.kdg.programming5.controllers.api.dtos.GroupDto;
 import be.kdg.programming5.controllers.api.dtos.NewGroupDto;
 import be.kdg.programming5.security.AdminOnly;
@@ -57,7 +56,7 @@ public class GroupsController {
      */
     @AdminOnly
     @DeleteMapping("{groupId}")
-    public ResponseEntity<Void> deleteCourse(@PathVariable Long groupId) {
+    public ResponseEntity<Void> deleteGroup(@PathVariable Long groupId) {
         var group = groupService.getGroupById(groupId);
         if (group == null) {
             return new ResponseEntity<>(HttpStatus.NOT_FOUND);
@@ -83,32 +82,5 @@ public class GroupsController {
     }
 
 
-//    /**
-//     * Endpoint to update an existing course.
-//     *
-//     * @param courseId      ID of the course to update.
-//     * @param updatedCourse DTO object representing the updated course.
-//     * @return ResponseEntity with the updated CourseDto object and an HTTP status code.
-//     */
-//    @AdminOnly
-//    @PatchMapping("{courseId}")
-//    public ResponseEntity<CourseDto> updateCourse(@PathVariable Long courseId, @RequestBody @Valid CourseDto updatedCourse) {
-//        var existingCourse = courseService.getCourseById(courseId);
-//        if (existingCourse == null) {
-//            return new ResponseEntity<>(HttpStatus.NOT_FOUND);
-//        } else {
-//            existingCourse.setName(updatedCourse.getName());
-//            existingCourse.setDescription(updatedCourse.getDescription());
-//            courseService.updateCourse(existingCourse.getId(), existingCourse.getName(), existingCourse.getDescription());
-//            log.info(String.format("Course %s has been updated", updatedCourse));
-//            return new ResponseEntity<>(modelMapper.map(updatedCourse, CourseDto.class), HttpStatus.OK);
-//        }
-//    }
 
-//    @GetMapping("page")
-//    public Page<Course> getCourses(@RequestParam Integer page, @RequestParam Integer size,
-//                                   @RequestParam String sortingField, @RequestParam String sortingDirection) {
-//        log.info("handling users request: {}, {}, {}, {}", page, size, sortingField, sortingDirection);
-//        return courseService.fetchCourses(page, size, sortingField, sortingDirection);
-//    }
 }

@@ -1,0 +1,13 @@
+be.kdg.programming5
+be.kdg.programming5.config
+be.kdg.programming5.controllers.api
+be.kdg.programming5.controllers.api.dtos
+be.kdg.programming5.controllers.mvc
+be.kdg.programming5.controllers.mvc.viewmodels
+be.kdg.programming5.domain
+be.kdg.programming5.exception
+be.kdg.programming5.repository
+be.kdg.programming5.repository.database
+be.kdg.programming5.security
+be.kdg.programming5.service
+be.kdg.programming5.util

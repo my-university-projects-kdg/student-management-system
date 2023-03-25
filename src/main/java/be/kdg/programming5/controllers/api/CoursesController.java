@@ -20,6 +20,9 @@ import java.util.stream.Collectors;
  * This is a REST API controller for managing courses.
  * The controller is responsible for handling HTTP requests and responses for CRUD (Create, Read, Update, Delete)
  * operations on courses.
+ * Created by
+ *
+ * @author RANSFORD ADDAI
  */
 @Slf4j
 @RestController
@@ -40,7 +43,6 @@ public class CoursesController {
         this.courseService = courseService;
         this.modelMapper = modelMapper;
     }
-
 
 
     /**
