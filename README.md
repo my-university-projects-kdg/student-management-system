@@ -9,6 +9,9 @@
 **Email**: ransford.addai@student.kdg.be <br>
 **Course**: Programming 5 <br>
 **Git Repository**: https://gitlab.com/nojar/student_project/-/tree/main/)
+**Landing Page**:http://localhost:8080)
+
+
 <br>
 
 ## Domain explanation
@@ -54,6 +57,7 @@ GET http://localhost:8080/api/courses/1
 Accept: application/json
 
 #### Response: 200 OK
+
     HTTP/1.1 200
     Content-Type: application/json
     Transfer-Encoding: chunked
@@ -87,8 +91,81 @@ Accept: application/json
     
     <Response body is empty>
 
+#### Search Courses -Response:  OK 200
+
+> GET http://localhost:8080/api/courses/search?searchValue=java <br>
+> headers: {
+> Accept: "application/json"
+> }
+
+    [
+        {
+            "id":1,
+                "name":"Java Fundamentals",
+                "description":"A beginner's guide to Java programming",
+                "registrationDate":"2023-23-01",
+                "students": 
+                    [
+            {
+                "id":1,
+                    "firstName":"John",
+                    "lastName":"Doe",
+                    "email":"johndoe@example.com"
+            },
+            {
+                "id":2,
+                    "firstName":"Jane",
+                    "lastName":"Doe",
+                    "email":"janedoe@example.com"
+            }
+                     ]
+        },
+    
+        {
+            "id":2,
+                "name":"Advanced Java",
+                "description":"An in-depth study of Java programming",
+                "registrationDate":"2023-23-01",
+                "students": [
+            {
+                "id":1,
+                    "firstName":"John",
+                    "lastName":"Doe",
+                    "email":"johndoe@example.com"
+            },
+            {
+                "id":3,
+                    "firstName":"Bob",
+                    "lastName":"Smith",
+                    "email":"bobsmith@example.com"
+            }
+            ]
+        }
+    ]
+
+#### Search Courses -Response:  NO_CONTENT 204
+
+     HTTP/1.1 204
+    <Response body is empty>    
 
 ## WEEK 2
+Add new course
+<p>Request</p>
+
+
+    POST http://localhost:8080/api/courses
+    Accept: application/json
+    Content-Type: application/json
+    {
+    "name": "programming 5",
+    "description": "advanced programming"
+    
+    }
+Response - 200 OK
+
+
+
+## WEEK 3
 GET request that accepts only JSON<br>
 GET http://localhost:8080/courses?format=json <br>
 Accept: application/json
@@ -98,12 +175,55 @@ GET http://localhost:8080/courses?format=xml <br>
 Accept: application/xml
 
 
+#### Add new course
+<p>Request</p>
 
-## WEEK 3
+
+    POST http://localhost:8080/api/courses
+    Accept: application/json
+    Content-Type: application/json
+    Cookie: JSESSIONID=D5D189BF1FD435424605263EBC21A677
+    X-CSRF-TOKEN: 382e9159-8f6a-4f34-a401-fc01728bb451
+    
+    {
+    "name": "programming 5",
+    "description": "advanced programming"
+    
+    }
+
+Response - 403 Forbidden
+<p>This is forbidden between the user accessing the api has no legal access since he is a STUDENT and post request can be
+made by ADMIN
+
+    HTTP/1.1 403
+    X-Content-Type-Options: nosniff
+    X-XSS-Protection: 1; mode=block
+    Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+    Pragma: no-cache
+    Expires: 0
+    X-Frame-Options: DENY
+    Content-Type: application/json
+    Transfer-Encoding: chunked
+    Date: Fri, 24 Mar 2023 23:33:43 GMT
+    Keep-Alive: timeout=60
+    Connection: keep-alive
+    
+    {
+    "timestamp": "2023-03-24T23:33:43.280+00:00",
+    "status": 403,
+    "error": "Forbidden",
+    "path": "/api/courses"
+    }
+
+
+
+## WEEK 4
+
 ##### Response: 403
+
 This is a forbidden error. <br>
-In this application students are not allow to make POST request 
-if students or non-admins try making a POST i simply show a warning message 
+In this application students are not allow to make POST request
+if students or non-admins try making a POST i simply show a warning message
 
 <p>
 User for testing <br>
@@ -117,19 +237,17 @@ Note that the passwords of our users are encrypted  in our database
     bob_smith      bob123         STUDENT
 
 Student role <br>
-At the moments only users with STUDENT role are allow to access the student api  /student/** <br>
+At the moments only users with STUDENT role are allow to access the student api/student/** <br>
 They can also access the course api but at can only read. and cant add or delete a course <br>
 In the future they will only have the option to read only courses they are enrolled in <br>
 
- 
 Admin role <br>
-Admins can add a POST,PUT DELETE on course api 
-Admins can not accept the student api at the moment <br> 
+Admins can add a POST,PUT DELETE on course api
+Admins can not accept the student api at the moment <br>
 In the future they will be able to POST ,DELETE on the student api
 
-<br>` master
-The REST principles are mostly applied on Courses
-Thank you.
+<br>` 
+
 
 
 

@@ -3,6 +3,7 @@
  */
 import {csrfToken, countdown, responseStatus} from "../lib.js";
 
+
 const form = document.getElementById("addCourseForm");
 const courseNameInput = document.getElementById("courseName");
 const courseDescriptionInput = document.getElementById("courseDescription");

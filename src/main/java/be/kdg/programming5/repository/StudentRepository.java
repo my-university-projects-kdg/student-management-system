@@ -16,8 +16,9 @@ import java.util.List;
 public interface StudentRepository extends JpaRepository<Student, Long> {
 
 
-    @Query(value = "select s from students s where s.lastName like('%?%')or s.firstname like('%?%')", nativeQuery = true)
-    Student findStudentByName(String word);
+
+//    @Query(value = "select s from students s where s.lastName like('%?%')or s.firstname like('%?%')", nativeQuery = true)
+//    Student findStudentByName(String word);
 
     Student findStudentById(Long studentId);
 

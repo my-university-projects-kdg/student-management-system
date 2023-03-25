@@ -10,7 +10,6 @@ import org.modelmapper.ModelMapper;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
-import org.springframework.stereotype.Repository;
 import org.springframework.web.bind.annotation.*;
 
 import javax.validation.Valid;
@@ -41,6 +40,8 @@ public class CoursesController {
         this.courseService = courseService;
         this.modelMapper = modelMapper;
     }
+
+
 
     /**
      * Searches for courses that match a specified search value.
