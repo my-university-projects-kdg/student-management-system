@@ -8,18 +8,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="63504500-8183-4f9c-875c-2ab43582f574" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/logs/archived/spring-boot-logger-2023-03-25.0.log" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/controllers/mvc/CourseControllerTest.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/logs/spring-boot-logger.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/spring-boot-logger.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/mvc/CourseController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/mvc/CourseController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/mvc/SaveToJsonController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/mvc/SaveToJsonController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/mvc/StudentController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/mvc/StudentController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/mvc/Students_Courses_Groups_Controller.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/controllers/api/CoursesControllerTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/controllers/api/CoursesControllerTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/controllers/api/StudentsCoursesControllerTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/controllers/api/StudentsCoursesControllerTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/resources/sql/data.sql" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/sql/data.sql" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -256,7 +246,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1679668667396</updated>
-      <workItem from="1679668668424" duration="74135000" />
+      <workItem from="1679668668424" duration="75892000" />
     </task>
     <servers />
   </component>
