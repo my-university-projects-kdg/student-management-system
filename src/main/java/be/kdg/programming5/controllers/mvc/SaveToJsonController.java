@@ -28,11 +28,6 @@ public class SaveToJsonController {
     public String saveCourses(@RequestParam(value = "action") String action, HttpServletRequest request) {
         sessionHistoryService.addSessionToHistory(request.getRequestURI());
 
-//        model.addAttribute("student", studentService.getStudentById(studentId));
-//        model.addAttribute("students", studentService.getAllStudents());
-//        model.addAttribute("courses", courseService.getAllCourses());
-//        model.addAttribute("student_courses", studentService.getStudentById(studentId).getCourses());
-
         if (action.equalsIgnoreCase("saveStudents")) {
             jsonWriterService.writeStudents(studentService.getAllStudents());
             System.out.println((studentService.getAllStudents()));

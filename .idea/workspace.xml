@@ -8,35 +8,18 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="63504500-8183-4f9c-875c-2ab43582f574" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/logs/archived/spring-boot-logger-2023-03-25.0.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/controllers/mvc/CourseControllerTest.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/logs/spring-boot-logger.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/spring-boot-logger.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/CoursesController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/CoursesController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/GroupsController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/GroupsController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/StudentsController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/StudentsController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/dtos/StudentCoursesDto.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/dtos/StudentCoursesDto.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/dtos/StudentDto.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/dtos/StudentDto.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/domain/Course.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/domain/Course.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/domain/Gender.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/domain/Gender.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/domain/Group.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/domain/Group.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/domain/SessionHistory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/domain/SessionHistory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/domain/Student.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/domain/Student.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/domain/User.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/domain/User.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/service/CourseService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/service/CourseService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/service/CourseServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/service/CourseServiceImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/service/StudentGroupImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/service/StudentGroupServiceImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/service/StudentGroupService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/service/StudentGroupService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/service/StudentService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/service/StudentService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/sql/data.sql" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/sql/data.sql" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/static/js/search_objects.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/static/js/search_objects.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/static/js/students/addStudentsToCourse.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/static/js/students/addStudentsToCourse.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/add_studentToCourseOrGroup.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/templates/add_studentToCourseOrGroup.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/students.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/templates/students.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/mvc/CourseController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/mvc/CourseController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/mvc/SaveToJsonController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/mvc/SaveToJsonController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/mvc/StudentController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/mvc/StudentController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/mvc/Students_Courses_Groups_Controller.java" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/controllers/api/CoursesControllerTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/controllers/api/CoursesControllerTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/repository/CourseRepositoryTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/repository/CourseRepositoryTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/repository/StudentRepositoryTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/repository/StudentRepositoryTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/service/CourseServiceTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/service/CourseServiceTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/controllers/api/StudentsCoursesControllerTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/controllers/api/StudentsCoursesControllerTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/resources/sql/data.sql" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/sql/data.sql" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -123,6 +106,7 @@
       <recent name="" />
     </key>
     <key name="CreateTestDialog.RecentsKey">
+      <recent name="be.kdg.programming5.controllers.mvc" />
       <recent name="be.kdg.programming5.service" />
       <recent name="be.kdg.programming5.controllers.api" />
       <recent name="be.kdg.programming5.repository" />
@@ -131,8 +115,8 @@
       <recent name="be.kdg.programming5.controllers.api" />
     </key>
   </component>
-  <component name="RunManager" selected="Gradle.StudentsCoursesControllerTest.deleteCourseById">
-    <configuration name="CoursesControllerTest.searchCourses" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+  <component name="RunManager" selected="Gradle.CoursesControllerTest.updateCourse">
+    <configuration name="CourseControllerTest" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
       <ExternalSystemSettings>
         <option name="executionName" />
         <option name="externalProjectPath" value="$PROJECT_DIR$" />
@@ -145,7 +129,7 @@
           <list>
             <option value=":test" />
             <option value="--tests" />
-            <option value="&quot;be.kdg.programming5.controllers.api.CoursesControllerTest.searchCourses&quot;" />
+            <option value="&quot;be.kdg.programming5.controllers.mvc.CourseControllerTest&quot;" />
           </list>
         </option>
         <option name="vmOptions" />
@@ -155,7 +139,7 @@
       <DebugAllEnabled>false</DebugAllEnabled>
       <method v="2" />
     </configuration>
-    <configuration name="CoursesControllerTest.searchCoursesShouldSearchCoursesInsensitive" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+    <configuration name="CourseControllerTest.oneCourse" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
       <ExternalSystemSettings>
         <option name="executionName" />
         <option name="externalProjectPath" value="$PROJECT_DIR$" />
@@ -168,7 +152,7 @@
           <list>
             <option value=":test" />
             <option value="--tests" />
-            <option value="&quot;be.kdg.programming5.controllers.api.CoursesControllerTest.searchCoursesShouldSearchCoursesInsensitive&quot;" />
+            <option value="&quot;be.kdg.programming5.controllers.mvc.CourseControllerTest.oneCourse&quot;" />
           </list>
         </option>
         <option name="vmOptions" />
@@ -178,7 +162,7 @@
       <DebugAllEnabled>false</DebugAllEnabled>
       <method v="2" />
     </configuration>
-    <configuration name="StudentRepositoryTest" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+    <configuration name="CourseControllerTest.showCoursesPage" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
       <ExternalSystemSettings>
         <option name="executionName" />
         <option name="externalProjectPath" value="$PROJECT_DIR$" />
@@ -191,7 +175,7 @@
           <list>
             <option value=":test" />
             <option value="--tests" />
-            <option value="&quot;be.kdg.programming5.repository.StudentRepositoryTest&quot;" />
+            <option value="&quot;be.kdg.programming5.controllers.mvc.CourseControllerTest.showCoursesPage&quot;" />
           </list>
         </option>
         <option name="vmOptions" />
@@ -201,7 +185,7 @@
       <DebugAllEnabled>false</DebugAllEnabled>
       <method v="2" />
     </configuration>
-    <configuration name="StudentRepositoryTest.findStudentsByFirstNameOrLastName" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+    <configuration name="CoursesControllerTest.updateCourse" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
       <ExternalSystemSettings>
         <option name="executionName" />
         <option name="externalProjectPath" value="$PROJECT_DIR$" />
@@ -214,7 +198,7 @@
           <list>
             <option value=":test" />
             <option value="--tests" />
-            <option value="&quot;be.kdg.programming5.repository.StudentRepositoryTest.findStudentsByFirstNameOrLastName&quot;" />
+            <option value="&quot;be.kdg.programming5.controllers.api.CoursesControllerTest.updateCourse&quot;" />
           </list>
         </option>
         <option name="vmOptions" />
@@ -224,7 +208,7 @@
       <DebugAllEnabled>false</DebugAllEnabled>
       <method v="2" />
     </configuration>
-    <configuration name="StudentsCoursesControllerTest.deleteCourseById" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+    <configuration name="StudentsCoursesControllerTest" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
       <ExternalSystemSettings>
         <option name="executionName" />
         <option name="externalProjectPath" value="$PROJECT_DIR$" />
@@ -237,7 +221,7 @@
           <list>
             <option value=":test" />
             <option value="--tests" />
-            <option value="&quot;be.kdg.programming5.controllers.api.StudentsCoursesControllerTest.deleteCourseById&quot;" />
+            <option value="&quot;be.kdg.programming5.controllers.api.StudentsCoursesControllerTest&quot;" />
           </list>
         </option>
         <option name="vmOptions" />
@@ -256,11 +240,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Gradle.StudentsCoursesControllerTest.deleteCourseById" />
-        <item itemvalue="Gradle.CoursesControllerTest.searchCourses" />
-        <item itemvalue="Gradle.CoursesControllerTest.searchCoursesShouldSearchCoursesInsensitive" />
-        <item itemvalue="Gradle.StudentRepositoryTest" />
-        <item itemvalue="Gradle.StudentRepositoryTest.findStudentsByFirstNameOrLastName" />
+        <item itemvalue="Gradle.CoursesControllerTest.updateCourse" />
+        <item itemvalue="Gradle.CourseControllerTest" />
+        <item itemvalue="Gradle.CourseControllerTest.oneCourse" />
+        <item itemvalue="Gradle.CourseControllerTest.showCoursesPage" />
+        <item itemvalue="Gradle.StudentsCoursesControllerTest" />
       </list>
     </recent_temporary>
   </component>
@@ -272,7 +256,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1679668667396</updated>
-      <workItem from="1679668668424" duration="64023000" />
+      <workItem from="1679668668424" duration="74135000" />
     </task>
     <servers />
   </component>

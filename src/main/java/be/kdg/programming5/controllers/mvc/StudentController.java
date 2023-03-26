@@ -3,7 +3,6 @@ package be.kdg.programming5.controllers.mvc;
 
 import be.kdg.programming5.service.CourseService;
 import be.kdg.programming5.service.GroupService;
-import be.kdg.programming5.service.SessionHistoryService;
 import be.kdg.programming5.service.StudentService;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -26,18 +25,17 @@ import org.springframework.web.servlet.ModelAndView;
 public class StudentController {
 
     private static final int LIMIT = 5;
-    private final SessionHistoryService sessionHistoryService;
     private final StudentService studentService;
     private final GroupService groupService;
     private final CourseService courseService;
 
     @Autowired
-    public StudentController(SessionHistoryService sessionHistoryService, StudentService studentService, GroupService groupService, CourseService courseService) {
-        this.sessionHistoryService = sessionHistoryService;
+    public StudentController(StudentService studentService, GroupService groupService, CourseService courseService) {
         this.studentService = studentService;
         this.groupService = groupService;
         this.courseService = courseService;
     }
+
 
     @GetMapping()
     public ModelAndView showCoursesPage(@RequestParam(defaultValue = "0") int pageNumber) {

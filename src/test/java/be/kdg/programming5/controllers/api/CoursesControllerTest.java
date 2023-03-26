@@ -6,6 +6,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
+import be.kdg.programming5.service.CourseService;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.TestInstance;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -14,18 +15,18 @@ import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.context.annotation.Profile;
 import org.springframework.http.HttpHeaders;
 import org.springframework.http.MediaType;
+import org.springframework.security.test.context.support.WithUserDetails;
 import org.springframework.test.web.servlet.MockMvc;
 
-import java.time.LocalDate;
 
-@AutoConfigureMockMvc(addFilters = false)
 @SpringBootTest
-@TestInstance(TestInstance.Lifecycle.PER_CLASS)
+@WithUserDetails("admin")
 @Profile("controller-test")
+@AutoConfigureMockMvc(addFilters = false)
+@TestInstance(TestInstance.Lifecycle.PER_CLASS)
 class CoursesControllerTest {
     @Autowired
     private MockMvc mockMvc;
-
 
 
 
@@ -43,9 +44,11 @@ class CoursesControllerTest {
 
     @Test
     void searchCourses() throws Exception {
+
         mockMvc.perform(get("/api/courses/search")
                         .param("searchValue", "Web Development")
                         .accept(MediaType.APPLICATION_JSON))
+
                 .andExpect(status().isOk())
                 .andExpect(header().string(HttpHeaders.CONTENT_TYPE, MediaType.APPLICATION_JSON.toString()))
                 .andExpect(jsonPath("$[0].id", equalTo(1)))
@@ -60,21 +63,18 @@ class CoursesControllerTest {
 /*
     // commented because I could not get It to work
     @Test
-    @Transactional
     public void updateCourse() throws Exception {
-        var course = new Course("Math", "Math for Beginners");
-        courseRepository.updateCourse(course.getId(), "Mathematics", "Introduction to Mathematics");
-        mockMvc.perform(post("/api/courses")
+        var course = courseService.getCourseById(1L);
+//        courseRepository.updateCourse(course.getId(), "Mathematics", "Introduction to Mathematics");
+        mockMvc.perform(patch("/api/courses/{courseId}", course.getId())
                         .param("name", "Mathematics")
                         .param("description", "Introduction to Mathematics")
                         .accept(MediaType.APPLICATION_JSON))
                 .andExpect(status().isOk())
                 .andExpect(header().string(HttpHeaders.CONTENT_TYPE, MediaType.APPLICATION_JSON.toString()))
-                .andExpect(jsonPath("$.id", equalTo(1)))
+                .andExpect(jsonPath("$.id", equalTo(course.getId())))
                 .andExpect(jsonPath("$.name", equalTo("Mathematics")))
                 .andExpect(jsonPath("$.description", equalTo("Introduction to Mathematics")));
     }
 */
-
-
 }

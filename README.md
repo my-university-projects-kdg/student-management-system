@@ -35,28 +35,32 @@
 <img src="src/main/resources/static/uml-diagram.png" alt="uml domain model" width="671"/>
 
 ## Profiles and How to Run
+
 profiles
--  Spring data
+
+- Spring data
 
 sdk
+
 - JDK 17
 
 database
+
 - postgres
     - main
-      - database name : sms_academy
-      - database password: Student_1234
+        - database name : sms_academy
+        - database password: Student_1234
 
     - test
-      - database name : sms_academy_test
-      - database password: Student_1234
-    
+        - database name : sms_academy_test
+        - database password: Student_1234
 
 #note
+
 1. Create a postgres database with the name sms_academy and set the password to "Student_1234" .<br>
    If you want to use and existing database change the database
-   name and password to your existing database name and password in the application.properties file in the resource folder
-
+   name and password to your existing database name and password in the application.properties file in the resource
+   folder
 
 ### Week 1
 
@@ -242,17 +246,31 @@ Note that the passwords of our users are encrypted  in our database
     john_doe       john123        STUDENT
     bob_smith      bob123         STUDENT
 
-Student role <br>
-At the moments only users with STUDENT role are allow to access the student api/student/** <br>
-They can also access the course api but at can only read. and cant add or delete a course <br>
-In the future they will only have the option to read only courses they are enrolled in <br>
+## WEEK 5 && WEEK 6
 
-Admin role <br>
-Admins can add a POST,PUT DELETE on course api
-Admins can not accept the student api at the moment <br>
-In the future they will be able to POST ,DELETE on the student api
+- test database postgres
+    - database name : sms_academy_test
+    - database password: Student_1234
 
-<br>` 
+required profiles to run test
+
+controllers - controller-test
+services - service-test
+repository - repository-test
+
+example <b>
+when running a CourseControllerTest<br>
+the active profile in the application.properties should be<br>
+  spring.profiles.active=spring-data, controller-test
+
+spring-data is the profile in the main but since the application.properties in the test/resource folder overrides the one in the main 
+you have you to add it to successfully rest all tests
+
+
+
+
+    
+
 
 
 

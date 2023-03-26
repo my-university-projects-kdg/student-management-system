@@ -32,7 +32,7 @@ VALUES ('Web Development', 'Introduction to HTML/CSS/JavaScript/PHP'),
 
 
 INSERT INTO students_courses (STUDENT_ID, COURSE_ID)
-VALUES (1, 2);
+VALUES (1, 1);
 INSERT INTO students_courses (STUDENT_ID, COURSE_ID)
 VALUES (1, 3);
 INSERT INTO students_courses (STUDENT_ID, COURSE_ID)

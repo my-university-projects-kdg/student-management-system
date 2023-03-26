@@ -29,65 +29,6 @@ public class CourseController {
         this.modelMapper = modelMapper;
     }
 
-
-//    @GetMapping("/courses")
-////    @PreAuthorize("hasRole('ROLE_ADMIN')")
-//    public ModelAndView allCourses() {
-//        var mav = new ModelAndView();
-//        mav.setViewName("courses");
-//        mav.addObject("all_courses",
-//                courseService.getAllCourses()
-//                        .stream()
-//                        .map(course -> new CourseViewModel(course.getId(), course.getName(), course.getDescription())).toList());
-//        return mav;
-//    }
-//    @GetMapping("/courses")
-//    public ModelAndView getCourses(
-//                                   @RequestParam(defaultValue = "0") int pageNo,
-//                                   @RequestParam(defaultValue = "10") int pageSize,
-//                                   @RequestParam(defaultValue = "id") String sortBy) {
-//        var mav = new ModelAndView();
-//        var page = courseService.getCourses(pageNo, pageSize, sortBy);
-//        mav.addObject("all_courses", page.getContent());
-//        return mav;
-//
-////    }
-//
-//    @GetMapping("/courses")
-//    public ModelAndView getCoursesPage(@RequestParam(defaultValue = "0" ) int page ) {
-//
-//
-//        int pageSize = 5; // number of items per page
-//        Page<Course> coursesPage = courseService.getAllCoursesPaginated(page, pageSize);
-//
-//        ModelAndView modelAndView = new ModelAndView("courses");
-//        modelAndView.addObject("coursesPage", coursesPage);
-//        modelAndView.addObject("currentPage", page);
-//        modelAndView.addObject("totalPages", coursesPage.getTotalPages());
-//
-//        return modelAndView;
-//    }
-//
-//    @GetMapping("/courses")
-//    public ModelAndView getAllCoursesPaginated(@RequestParam(defaultValue = "0") int page,
-//                                               @RequestParam(defaultValue = "10") int size) {
-//        Page<Course> courses = courseRepository.findAll(PageRequest.of(page, size));
-//        ModelAndView modelAndView = new ModelAndView("courses");
-//        modelAndView.addObject("courses", courses.getContent());
-//        modelAndView.addObject("currentPage", courses.getNumber());
-//        modelAndView.addObject("totalPages", courses.getTotalPages());
-//        return modelAndView;
-//    }
-
-    //    @GetMapping("/courses")
-//    public String getCoursesPage(@RequestParam(defaultValue = "0") int page,
-//                                 @RequestParam(defaultValue = "8") int pageSize,
-//                                 @RequestParam(defaultValue = "id") String sortBy,
-//                                 Model model) {
-//        Page<Course> coursesPage = courseService.getCourses(page, pageSize, sortBy);
-//        model.addAttribute("all_courses", coursesPage);
-//        return "courses";
-//    }
     @GetMapping("/courses")
     public ModelAndView showCoursesPage(@RequestParam(defaultValue = "0") int pageNumber) {
 
@@ -109,8 +50,6 @@ public class CourseController {
     }
 
     @GetMapping("/courses/add")
-//    @PreAuthorize("hasPermission()")
-    @PreAuthorize("hasAuthority('course:write')")
     public ModelAndView addStation() {
         var mav = new ModelAndView();
         mav.setViewName("add_course");
