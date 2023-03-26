@@ -8,8 +8,10 @@
 **Name**: Ransford Addai <br>
 **Email**: ransford.addai@student.kdg.be <br>
 **Course**: Programming 5 <br>
-**Git Repository**: https://gitlab.com/nojar/student_project/-/tree/main/)
-**Landing Page**:http://localhost:8080)
+**Git Repository**: https://gitlab.com/kdg-ti/programming-5/projects-22-23/ransford.addai/programming-5 <br>
+**Landing Page**:http://localhost:8080<br>
+**[javadoc](src/main/resources/static/javadoc/index.html)** documentation
+
 
 
 <br>
@@ -247,6 +249,7 @@ Note that the passwords of our users are encrypted  in our database
     bob_smith      bob123         STUDENT
 
 ## WEEK 5 && WEEK 6
+## Testing the Application
 
 - test database postgres
     - database name : sms_academy_test
@@ -262,17 +265,17 @@ example <b>
 when running a CourseControllerTest<br>
 the active profile in the application.properties should be<br>
   spring.profiles.active=spring-data, controller-test
+`./gradlew test -D  spring.profiles.active=spring-data, controller-test`
+
 
 spring-data is the profile in the main but since the application.properties in the test/resource folder overrides the one in the main 
 you have you to add it to successfully rest all tests
 
 
-
-
-    
-
-
-
+Run the following command:
+`./gradlew build`  to build the project.<br>
+`./gradlew run`  to run  the project.
+The application will be open on port on `http://localhost:8080`.
 
 
 
