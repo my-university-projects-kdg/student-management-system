@@ -8,7 +8,9 @@ public class StudentProjectApplicationTests {
 
     @Test
     void contextLoads() {
-
+        // Arrange - given
+        // Act - when
+        // Assert - then
     }
 
 

@@ -8,10 +8,31 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="63504500-8183-4f9c-875c-2ab43582f574" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/build.gradle" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/logs/spring-boot-logger.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/spring-boot-logger.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/mvc/CourseController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/mvc/CourseController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/domain/Student.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/domain/Student.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/repository/CourseRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/repository/CourseRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/repository/StudentRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/repository/StudentRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/security/ApplicationSecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/security/WebSecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/service/CourseServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/service/CourseServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/static/javadoc/be/kdg/programming5/security/ApplicationSecurityConfig.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/static/javadoc/be/kdg/programming5/security/ApplicationSecurityConfig.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/testcourses.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/StudentProjectApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/StudentProjectApplicationTests.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/controllers/api/CoursesControllerTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/controllers/api/CoursesControllerTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/controllers/api/StudentsCoursesControllerTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/controllers/api/StudentsCoursesControllerTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/controllers/mvc/CourseControllerTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/controllers/mvc/CourseControllerTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/repository/CourseRepositoryTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/repository/CourseRepositoryTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/repository/StudentRepositoryTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/repository/StudentRepositoryTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/service/CourseServiceTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/service/CourseServiceTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/service/StudentCourseServiceTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/service/StudentCourseServiceTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/resources/application-controller-test.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/application-test.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/resources/application-repository-test.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/resources/application-service-test.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/resources/sql/data.sql" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/sql/data.sql" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -31,7 +52,12 @@
         </task>
         <projects_view>
           <tree_state>
-            <expand />
+            <expand>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="student_project" type="f1a62948:ProjectNode" />
+              </path>
+            </expand>
             <select />
           </tree_state>
         </projects_view>
@@ -46,6 +72,9 @@
       </list>
     </option>
   </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
   <component name="MarkdownSettingsMigration">
     <option name="stateVersion" value="1" />
   </component>
@@ -57,38 +86,39 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "RequestMappingsPanelOrder0": "0",
-    "RequestMappingsPanelOrder1": "1",
-    "RequestMappingsPanelOrder2": "2",
-    "RequestMappingsPanelWidth0": "75",
-    "RequestMappingsPanelWidth1": "75",
-    "RequestMappingsPanelWidth2": "75",
-    "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "WebServerToolWindowFactoryState": "false",
-    "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary": "JUnit5",
-    "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.JUnit5": "",
-    "last_opened_file_path": "/Users/nanaoseijnr/Be/kdg/programming5/student_project/src/test/resources",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Project",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.2",
-    "settings.editor.selected.configurable": "preferences.editor",
-    "spring.configuration.checksum": "948d9c0578442d80d0141426fedb4fbb",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelOrder2&quot;: &quot;2&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth2&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary&quot;: &quot;JUnit5&quot;,
+    &quot;com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.JUnit5&quot;: &quot;&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/nanaoseijnr/Be/kdg/programming5/student_project&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Libraries&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.19218242&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;spring.configuration.checksum&quot;: &quot;f888b361aeaa4815aa1c07a1c8624ed4&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   },
-  "keyToStringList": {
-    "DatabaseDriversLRU": [
-      "postgresql"
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;postgresql&quot;
     ]
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/src/test/resources" />
@@ -98,17 +128,24 @@
       <recent name="" />
     </key>
     <key name="CreateTestDialog.RecentsKey">
-      <recent name="be.kdg.programming5.controllers.mvc" />
+      <recent name="be.kdg.programming5.repository" />
       <recent name="be.kdg.programming5.service" />
       <recent name="be.kdg.programming5.controllers.api" />
-      <recent name="be.kdg.programming5.repository" />
+      <recent name="be.kdg.programming5.controllers.mvc" />
     </key>
     <key name="CopyClassDialog.RECENTS_KEY">
       <recent name="be.kdg.programming5.controllers.api" />
     </key>
   </component>
-  <component name="RunManager" selected="Spring Boot.StudentProjectApplication">
-    <configuration name="CourseControllerTest" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+  <component name="RunDashboard">
+    <option name="configurationTypes">
+      <set>
+        <option value="SpringBootApplicationConfigurationType" />
+      </set>
+    </option>
+  </component>
+  <component name="RunManager" selected="Gradle.CourseRepositoryTest.findCourseByNameOrDescriptionShouldReturnAListAllCoursesWithTheNameOrDescriptionGiven">
+    <configuration name="CourseRepositoryTest.findCourseByNameOrDescriptionShouldReturnAListAllCoursesWithTheNameOrDescription" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
       <ExternalSystemSettings>
         <option name="executionName" />
         <option name="externalProjectPath" value="$PROJECT_DIR$" />
@@ -121,7 +158,7 @@
           <list>
             <option value=":test" />
             <option value="--tests" />
-            <option value="&quot;be.kdg.programming5.controllers.mvc.CourseControllerTest&quot;" />
+            <option value="&quot;be.kdg.programming5.repository.CourseRepositoryTest.findCourseByNameOrDescriptionShouldReturnAListAllCoursesWithTheNameOrDescription&quot;" />
           </list>
         </option>
         <option name="vmOptions" />
@@ -129,9 +166,10 @@
       <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
       <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
       <DebugAllEnabled>false</DebugAllEnabled>
+      <ForceTestExec>true</ForceTestExec>
       <method v="2" />
     </configuration>
-    <configuration name="CourseControllerTest.oneCourse" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+    <configuration name="CourseRepositoryTest.findCourseByNameOrDescriptionShouldReturnAListAllCoursesWithTheNameOrDescriptionGiven" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
       <ExternalSystemSettings>
         <option name="executionName" />
         <option name="externalProjectPath" value="$PROJECT_DIR$" />
@@ -144,7 +182,7 @@
           <list>
             <option value=":test" />
             <option value="--tests" />
-            <option value="&quot;be.kdg.programming5.controllers.mvc.CourseControllerTest.oneCourse&quot;" />
+            <option value="&quot;be.kdg.programming5.repository.CourseRepositoryTest.findCourseByNameOrDescriptionShouldReturnAListAllCoursesWithTheNameOrDescriptionGiven&quot;" />
           </list>
         </option>
         <option name="vmOptions" />
@@ -152,9 +190,10 @@
       <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
       <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
       <DebugAllEnabled>false</DebugAllEnabled>
+      <ForceTestExec>true</ForceTestExec>
       <method v="2" />
     </configuration>
-    <configuration name="CourseControllerTest.showCoursesPage" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+    <configuration name="StudentRepositoryTest" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
       <ExternalSystemSettings>
         <option name="executionName" />
         <option name="externalProjectPath" value="$PROJECT_DIR$" />
@@ -167,7 +206,7 @@
           <list>
             <option value=":test" />
             <option value="--tests" />
-            <option value="&quot;be.kdg.programming5.controllers.mvc.CourseControllerTest.showCoursesPage&quot;" />
+            <option value="&quot;be.kdg.programming5.repository.StudentRepositoryTest&quot;" />
           </list>
         </option>
         <option name="vmOptions" />
@@ -175,9 +214,10 @@
       <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
       <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
       <DebugAllEnabled>false</DebugAllEnabled>
+      <ForceTestExec>true</ForceTestExec>
       <method v="2" />
     </configuration>
-    <configuration name="CoursesControllerTest.updateCourse" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+    <configuration name="StudentRepositoryTest.existsStudentByIdShouldReturnTrueWhenStudentIdExists" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
       <ExternalSystemSettings>
         <option name="executionName" />
         <option name="externalProjectPath" value="$PROJECT_DIR$" />
@@ -190,7 +230,7 @@
           <list>
             <option value=":test" />
             <option value="--tests" />
-            <option value="&quot;be.kdg.programming5.controllers.api.CoursesControllerTest.updateCourse&quot;" />
+            <option value="&quot;be.kdg.programming5.repository.StudentRepositoryTest.existsStudentByIdShouldReturnTrueWhenStudentIdExists&quot;" />
           </list>
         </option>
         <option name="vmOptions" />
@@ -198,9 +238,10 @@
       <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
       <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
       <DebugAllEnabled>false</DebugAllEnabled>
+      <ForceTestExec>true</ForceTestExec>
       <method v="2" />
     </configuration>
-    <configuration name="StudentsCoursesControllerTest" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+    <configuration name="StudentRepositoryUnitTest.findStudentByIdAndGroupAndCoursesShouldReturnStudentsWithNoGroupAndOrNoCoursesIfStudentExists" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
       <ExternalSystemSettings>
         <option name="executionName" />
         <option name="externalProjectPath" value="$PROJECT_DIR$" />
@@ -213,7 +254,7 @@
           <list>
             <option value=":test" />
             <option value="--tests" />
-            <option value="&quot;be.kdg.programming5.controllers.api.StudentsCoursesControllerTest&quot;" />
+            <option value="&quot;be.kdg.programming5.repository.StudentRepositoryUnitTest.findStudentByIdAndGroupAndCoursesShouldReturnStudentsWithNoGroupAndOrNoCoursesIfStudentExists&quot;" />
           </list>
         </option>
         <option name="vmOptions" />
@@ -221,7 +262,15 @@
       <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
       <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
       <DebugAllEnabled>false</DebugAllEnabled>
+      <ForceTestExec>true</ForceTestExec>
       <method v="2" />
+    </configuration>
+    <configuration name="StudentProjectApplication (1)" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="be.kdg.programming5.student_project.main" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="be.kdg.programming5.StudentProjectApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
     </configuration>
     <configuration name="StudentProjectApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <module name="student_project.main" />
@@ -230,13 +279,22 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="Write tests for class CourseServiceImpl" type="com.diffblue.cover.write-tests-run-configuration" factoryName="com.diffblue.cover.write-tests-run-configuration">
+      <module name="be.kdg.programming5.student_project.main" />
+      <settings run-config-name="Write tests for class CourseServiceImpl" include-system-env-vars="true">
+        <jvm-args />
+        <selection-scope>class</selection-scope>
+        <selected-element key="be.kdg.programming5.service.CourseServiceImpl" />
+      </settings>
+      <method v="2" />
+    </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Gradle.StudentsCoursesControllerTest" />
-        <item itemvalue="Gradle.CoursesControllerTest.updateCourse" />
-        <item itemvalue="Gradle.CourseControllerTest" />
-        <item itemvalue="Gradle.CourseControllerTest.oneCourse" />
-        <item itemvalue="Gradle.CourseControllerTest.showCoursesPage" />
+        <item itemvalue="Gradle.CourseRepositoryTest.findCourseByNameOrDescriptionShouldReturnAListAllCoursesWithTheNameOrDescriptionGiven" />
+        <item itemvalue="Gradle.CourseRepositoryTest.findCourseByNameOrDescriptionShouldReturnAListAllCoursesWithTheNameOrDescription" />
+        <item itemvalue="Gradle.StudentRepositoryTest" />
+        <item itemvalue="Gradle.StudentRepositoryTest.existsStudentByIdShouldReturnTrueWhenStudentIdExists" />
+        <item itemvalue="Gradle.StudentRepositoryUnitTest.findStudentByIdAndGroupAndCoursesShouldReturnStudentsWithNoGroupAndOrNoCoursesIfStudentExists" />
       </list>
     </recent_temporary>
   </component>
@@ -248,11 +306,27 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1679668667396</updated>
-      <workItem from="1679668668424" duration="81588000" />
+      <workItem from="1679668668424" duration="82147000" />
+      <workItem from="1679896091646" duration="63000" />
+      <workItem from="1679909068890" duration="8437000" />
+      <workItem from="1680874170348" duration="34000" />
+      <workItem from="1681132777629" duration="1362000" />
+      <workItem from="1681896565770" duration="14000" />
+      <workItem from="1682061960473" duration="17531000" />
+      <workItem from="1682149592662" duration="6817000" />
+      <workItem from="1682165776995" duration="531000" />
+      <workItem from="1682166314104" duration="12677000" />
+      <workItem from="1682200771955" duration="4304000" />
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="UnknownFeatures">
+    <option featureType="com.intellij.fileTypeFactory" implementationName="application.properties" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/student_project$Tests_in__student_project_test_.ic" NAME="Tests in 'student_project.test' Coverage Results" MODIFIED="1682079494224" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" />
   </component>
 </project>

@@ -1,43 +1,44 @@
 package be.kdg.programming5.repository;
 
 
-import static org.junit.jupiter.api.Assertions.assertEquals;
-
 import be.kdg.programming5.domain.Course;
 import org.junit.jupiter.api.*;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc;
 import org.springframework.boot.test.context.SpringBootTest;
-import org.springframework.context.annotation.Profile;
 
-import java.util.ArrayList;
 import java.util.List;
 
-@AutoConfigureMockMvc(addFilters = false)
+import static org.assertj.core.api.AssertionsForClassTypes.assertThat;
+
+
 @SpringBootTest
 @TestInstance(TestInstance.Lifecycle.PER_CLASS)
-@Profile("repository-test")
 class CourseRepositoryTest {
     @Autowired
-    private CourseRepository courseRepository;
-    Course course1;
-    Course course2;
+    private CourseRepository sut;
 
-    @BeforeAll
+    @BeforeEach
     void setup() {
-        course1 = new Course("Programming 5", "This is a description");
-        course2 = new Course("Data 5", "This is a description");
-        List<Course> courses = new ArrayList<>(List.of(course1, course2));
-        courseRepository.saveAll(courses);
+        var course1 = new Course("TestingCourse1", "Testing course for beginners");
+        var course2 = new Course("Catering", "Food is the new found love");
+        sut.saveAll(List.of(course2, course1));
+
     }
 
     @Test
-    void findCourseByName() {
-        var result1 = courseRepository.findCourseByNameOrDescription("Programming 5");
-        result1.forEach(res -> {
-            assertEquals(res.getName(), "Programming 5");
-            assertEquals(res.getDescription(), "This is a description");
-        });
+    void findCourseByNameOrDescriptionShouldReturnAListAllCoursesWithTheNameOrDescriptionGiven() {
+        // Arrange - given
+        var searchValue = "Catering";
+
+        // Act - when
+        var returnedCourses = sut.findCourseByNameOrDescription(searchValue);
+
+        // Assert - then
+        assertThat(returnedCourses.size()).isEqualTo(1);
+        assertThat(returnedCourses.get(0).getDescription()).isEqualTo("Food is the new found love");
+
+
 
     }
+
 }

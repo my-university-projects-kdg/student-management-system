@@ -49,7 +49,7 @@ public class CourseServiceImpl implements CourseService {
      * @return the course with the specified ID
      */
     @Override
-    @Transactional()
+//    @Transactional()
     public Course getCourseById(Long courseId) {
         return courseRepository.findCourseByIdAndStudents(courseId);
     }
@@ -86,7 +86,7 @@ public class CourseServiceImpl implements CourseService {
      * @return a list of courses that match the search value
      */
     @Override
-    @Transactional()
+//    @Transactional()
     public List<Course> searchCourseByNameOrDescription(String value) {
         return courseRepository.findCourseByNameOrDescription(value);
     }
@@ -99,8 +99,8 @@ public class CourseServiceImpl implements CourseService {
     @Override
     @Transactional
     public void deleteCourseById(Long courseId) {
-        courseRepository.deleteCourseWithoutStudents(courseId);
-        courseRepository.deleteCourseById(courseId);
+        courseRepository.removeStudentsFromCourse(courseId);
+        courseRepository.deleteCourse(courseId);
     }
 
     /**

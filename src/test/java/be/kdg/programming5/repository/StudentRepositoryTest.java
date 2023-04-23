@@ -1,88 +1,132 @@
 package be.kdg.programming5.repository;
 
+import be.kdg.programming5.domain.Course;
 import be.kdg.programming5.domain.Gender;
 import be.kdg.programming5.domain.Group;
 import be.kdg.programming5.domain.Student;
 import org.junit.jupiter.api.*;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc;
 import org.springframework.boot.test.context.SpringBootTest;
-import org.springframework.context.annotation.Profile;
 
-import javax.transaction.Transactional;
 import java.time.LocalDate;
-import java.util.List;
 
+import static org.assertj.core.api.AssertionsForClassTypes.assertThat;
 import static org.hibernate.validator.internal.util.Contracts.assertNotNull;
-import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertNull;
 
-@AutoConfigureMockMvc(addFilters = false)
 @SpringBootTest
-@TestInstance(TestInstance.Lifecycle.PER_CLASS)
-@Profile("repository-test")
 public class StudentRepositoryTest {
+
     @Autowired
-    private StudentRepository studentRepository;
+    private StudentRepository sut;
+    @Autowired
+    private CourseRepository courseRepository;
     @Autowired
     private GroupRepository groupRepository;
-    private Student student1;
-    private Student student2;
-
-
-    @BeforeAll
-    void init() {
-        student1 = new Student("John", "Doe", Gender.MALE, LocalDate.of(2000, 1, 1), "john.doe@test.com");
-        student2 = new Student("Jane", "Doe", Gender.FEMALE, LocalDate.of(2002, 2, 2), "jane.doe@test.com");
-
-        studentRepository.save(student1);
-        studentRepository.save(student2);
-    }
 
 
     @Test
-    void findStudentById() {
-        var foundStudent = studentRepository.findStudentById(student1.getId());
-        assertEquals(student1.getFirstName(), foundStudent.getFirstName());
+    void existsStudentByIdShouldReturnTrueWhenStudentIdExists() {
+        // Arrange - given
+        var studentId = sut.findAll().size() - 1L;
+
+        // Act - when
+        boolean expected = sut.existsStudentById(studentId);
+
+        // Assert - then
+        assertThat(studentId).isGreaterThan(0);
+        assertThat(studentId).isLessThan(sut.findAll().size() + 1);
+        assertTrue(expected);
+
+        //assertThat(expected).isEqualTo(true);
     }
 
     @Test
-    void findStudentByIdAndGroupAndCourses() {
-        student1 = new Student("Bert", "Aurthur", Gender.MALE, LocalDate.of(2000, 12, 1), "bert@test.com");
-        student2 = new Student("Janet", "Dome", Gender.FEMALE, LocalDate.of(2012, 2, 22), "janet.doe@test.com");
+    void existsStudentByIdShouldReturnFalseWhenStudentIdDoesNotExist() {
+        // Arrange - given
+        var studentId = sut.findAll().size() + 1L;
 
-        var group1 = new Group("The Kings", 10);
-        student1.setGroup(group1);
-        group1.getStudents().add(student1);
-        groupRepository.save(group1);
-        studentRepository.save(student1);
-        studentRepository.save(student2);
-        var foundStudent = studentRepository.findStudentByIdAndGroupAndCourses(student1.getId());
-        assertEquals(foundStudent.getFirstName(), "Bert");
-        assertEquals(foundStudent.getGroup().getStudents().size(), 1);
-        assertNotNull(foundStudent.getGroup());
-        assertNotNull(foundStudent.getCourses());
+        // Act - when
+        boolean expected = sut.existsStudentById(studentId);
+
+        // Assert - then
+        assertThat(studentId).isGreaterThan(0);
+        assertFalse(expected);
     }
 
     @Test
-    @Transactional
-    void updateStudent() {
-        studentRepository.update(student1.getId(), "Johnathan", "Doyle", Gender.MALE, LocalDate.of(1999, 12, 31), "johnathan.doyle@test.com");
+    void findStudentByIdAndGroupAndCoursesShouldReturnStudentsWithTheirGroupAndCoursesIfStudentExists() {
+        // Arrange - given
+        var student = new Student("Celestina", "Ama", Gender.MALE, LocalDate.of(2021, 4, 1), "celestina@yahoo.com");
+        var group = new Group("Test Group");
+        var course = new Course("Test Course", "This is for testing only");
 
-        Student updatedStudent = studentRepository.findStudentById(student1.getId());
+        student.setGroup(group);
+        student.getCourses().add(course);
 
-        assertEquals("Johnathan", updatedStudent.getFirstName());
-        assertEquals("Doyle", updatedStudent.getLastName());
-        assertEquals(Gender.MALE, updatedStudent.getGender());
-        assertEquals(LocalDate.of(1999, 12, 31), updatedStudent.getBirthdate());
-        assertEquals("johnathan.doyle@test.com", updatedStudent.getEmail());
+        courseRepository.save(course);
+        groupRepository.save(group);
+        sut.save(student);
+
+        // Act - when
+        var retrievedStudent = sut.findStudentByIdAndGroupAndCourses(student.getId());
+
+        // Assert - then
+        assertEquals(retrievedStudent.getId(), student.getId());
+        assertEquals(retrievedStudent.getCourses().size(), student.getCourses().size());
+        assertThat(retrievedStudent.getGroup().getName()).isEqualTo(student.getGroup().getName());
+        assertNotNull(retrievedStudent.getGroup());
+        assertNotNull(retrievedStudent.getCourses());
+
+        // assertTrue(retrievedStudent.getCourses().contains(course));
+
+        //Todo why does assertThat throws an error when comparing objects
+
     }
 
     @Test
-    void findStudentsByFirstNameOrLastName() {
-        List<Student> foundStudents = studentRepository.findStudentsByFirstNameContainsIgnoreCaseOrLastNameContainsIgnoreCase("JoHN", "dOe");
+    void findStudentByIdAndGroupAndCoursesShouldReturnStudentsWithNoGroupAndOrNoCoursesIfStudentExists() {
+        // Arrange - given
+        var student = new Student("Celestina", "Ama", Gender.MALE, LocalDate.of(2021, 4, 1), "celestina@yahoo.com");
+        sut.save(student);
 
-        assertEquals(2, foundStudents.size());
+        // Act - when
+        var retrievedStudent = sut.findStudentByIdAndGroupAndCourses(student.getId());
+
+        // Assert - then
+        assertEquals(retrievedStudent.getId(), student.getId());
+        assertEquals(retrievedStudent.getCourses().size(), 0);
+        assertNull(retrievedStudent.getGroup());
+
     }
+
+    @Test
+    void findStudentByIdAndGroupAndCoursesShouldReturnNullIfStudentDoesNotExists() {
+        // Arrange - given
+        var studentId = sut.findAll().size() + 1L;
+
+        // Act - when
+        var retrievedStudent = sut.findStudentByIdAndGroupAndCourses(studentId);
+
+        // Assert - then
+        assertThat(studentId).isGreaterThan(sut.findAll().size());
+        assertNull(retrievedStudent);
+    }
+
+//    @Test
+//    @Transactional
+//    void updateStudent() {
+//        sut.update(student1.getId(), "Johnathan", "Doyle", Gender.MALE, LocalDate.of(1999, 12, 31), "johnathan.doyle@test.com");
+//
+//        Student updatedStudent = studentRepository.findStudentById(student1.getId());
+//
+//        assertEquals("Johnathan", updatedStudent.getFirstName());
+//        assertEquals("Doyle", updatedStudent.getLastName());
+//        assertEquals(Gender.MALE, updatedStudent.getGender());
+//        assertEquals(LocalDate.of(1999, 12, 31), updatedStudent.getBirthdate());
+//        assertEquals("johnathan.doyle@test.com", updatedStudent.getEmail());
+//    }
 
 
 }

@@ -185,4 +185,8 @@ public class Student implements Serializable {
 //    }
 
 
+    @Override
+    public int hashCode() {
+        return super.hashCode();
+    }
 }

@@ -16,10 +16,6 @@ import java.util.List;
 public interface StudentRepository extends JpaRepository<Student, Long> {
 
 
-
-//    @Query(value = "select s from students s where s.lastName like('%?%')or s.firstname like('%?%')", nativeQuery = true)
-//    Student findStudentByName(String word);
-
     Student findStudentById(Long studentId);
 
     @Query("SELECT s FROM Student s LEFT JOIN FETCH s.group LEFT JOIN FETCH s.courses WHERE s.id = :studentId")
@@ -31,7 +27,7 @@ public interface StudentRepository extends JpaRepository<Student, Long> {
     @Query("update Student u set u.firstName = ?2, u.lastName = ?3 ,u.gender = ?4, u.birthdate = ?5 ,u.email = ?6 where u.id = ?1")
     void update(Long id, String firstName, String lastName, Gender gender, LocalDate dob, String email);
 
-    Boolean existsStudentById(Long studentId);
+    boolean existsStudentById(Long studentId);
 
 
     @Modifying
