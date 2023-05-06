@@ -74,7 +74,7 @@ public class CourseServiceImpl implements CourseService {
      */
     @Override
     public Course addCourse(String name, String description) {
-        Course course = new Course(name, description);
+        var course = new Course(name, description);
         courseRepository.save(course);
         return course;
     }

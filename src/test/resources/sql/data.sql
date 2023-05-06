@@ -28,8 +28,7 @@ VALUES ('Web Development', 'Introduction to HTML/CSS/JavaScript/PHP'),
        ('Cloud Computing', 'Introduction to AWS/Azure/GCP/DevOps'),
        ('Cybersecurity', 'Introduction to Penetration Testing/Ethical Hacking'),
        ('Data Visualization', 'Introduction to Tableau/Power BI/D3.js'),
-       ('Mobile App Development with Flutter', 'Build cross-platform mobile apps with Flutter'),
-       ('Catering', 'Build cross-platform mobile apps with Flutter');
+       ('Mobile App Development with Flutter', 'Build cross-platform mobile apps with Flutter');
 
 
 INSERT INTO students_courses (STUDENT_ID, COURSE_ID)

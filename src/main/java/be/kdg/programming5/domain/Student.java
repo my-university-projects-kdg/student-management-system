@@ -108,14 +108,14 @@ public class Student implements Serializable {
      * @param birthdate The birthdate of the student.
      * @param email     The email address of the student.
      */
-    public Student(Long id, String firstName, String lastName, Gender gender, LocalDate birthdate, String email) {
-        this.id = id;
-        this.firstName = firstName;
-        this.lastName = lastName;
-        this.gender = gender;
-        this.birthdate = birthdate;
-        this.email = email;
-    }
+//    public Student(Long id, String firstName, String lastName, Gender gender, LocalDate birthdate, String email) {
+//        this.id = id;
+//        this.firstName = firstName;
+//        this.lastName = lastName;
+//        this.gender = gender;
+//        this.birthdate = birthdate;
+//        this.email = email;
+//    }
 
     /**
      * Creates a new instance of the Student class.

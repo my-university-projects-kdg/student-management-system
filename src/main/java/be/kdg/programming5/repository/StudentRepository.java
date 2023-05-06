@@ -18,6 +18,8 @@ public interface StudentRepository extends JpaRepository<Student, Long> {
 
     Student findStudentById(Long studentId);
 
+    Student findStudentByEmailIgnoreCase(String email);
+
     @Query("SELECT s FROM Student s LEFT JOIN FETCH s.group LEFT JOIN FETCH s.courses WHERE s.id = :studentId")
     Student findStudentByIdAndGroupAndCourses(Long studentId);
 

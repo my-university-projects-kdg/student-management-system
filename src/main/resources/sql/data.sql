@@ -4,9 +4,9 @@ VALUES ('Team 1', 3),
        ('Team 3', 4),
        ('Team 4', 6);
 
-
 INSERT INTO users (username, password, role)
-VALUES ('john_doe', '$2a$10$..7NCrdDDSuf.LWNFKeF.OFp/zTkoysz1eQ5CXlYQfAp53x0ozwtq', 'STUDENT'),
+VALUES
+    ('john_doe', '$2a$10$..7NCrdDDSuf.LWNFKeF.OFp/zTkoysz1eQ5CXlYQfAp53x0ozwtq', 'STUDENT'),
        ('jane_doe', '$2a$10$TKY5y89wW/e9FHpg94q9puSbo5AiHjuojAHYLeNRNZYBnjFoe2n3S', 'STUDENT'),
        ('bob_smith', '$2a$10$ppkZ.7sOMaRekOniDKUvre6DxdvA3gsPE9NY12w/sP8zRkQ/5N38.', 'STUDENT'),
        ('alice_johnson', '$2a$10$wri3v77kBYzqPmLfXlogHu0JH1QwmgyEp.ZBAOdoD3Jo4pVOS6a.O', 'STUDENT'),

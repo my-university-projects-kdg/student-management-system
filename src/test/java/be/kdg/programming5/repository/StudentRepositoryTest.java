@@ -113,20 +113,4 @@ public class StudentRepositoryTest {
         assertThat(studentId).isGreaterThan(sut.findAll().size());
         assertNull(retrievedStudent);
     }
-
-//    @Test
-//    @Transactional
-//    void updateStudent() {
-//        sut.update(student1.getId(), "Johnathan", "Doyle", Gender.MALE, LocalDate.of(1999, 12, 31), "johnathan.doyle@test.com");
-//
-//        Student updatedStudent = studentRepository.findStudentById(student1.getId());
-//
-//        assertEquals("Johnathan", updatedStudent.getFirstName());
-//        assertEquals("Doyle", updatedStudent.getLastName());
-//        assertEquals(Gender.MALE, updatedStudent.getGender());
-//        assertEquals(LocalDate.of(1999, 12, 31), updatedStudent.getBirthdate());
-//        assertEquals("johnathan.doyle@test.com", updatedStudent.getEmail());
-//    }
-
-
 }

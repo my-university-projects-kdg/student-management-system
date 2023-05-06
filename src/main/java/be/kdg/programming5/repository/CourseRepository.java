@@ -31,11 +31,12 @@ public interface CourseRepository extends JpaRepository<Course, Long> {
     @Query(value = "DELETE FROM students_courses sc WHERE sc.course_id = :courseId", nativeQuery = true)
     void removeStudentsFromCourse(@Param("courseId") Long courseId);
 
+
     @Modifying
     @Query(value = "DELETE FROM courses WHERE id = :courseId", nativeQuery = true)
     void deleteCourse(@Param("courseId") Long courseId);
 
-    Boolean existsCourseById(Long courseId);
+    boolean existsCourseById(Long courseId);
 
 }
 
