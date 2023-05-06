@@ -39,7 +39,6 @@ public class StudentRepositoryTest {
         assertThat(studentId).isLessThan(sut.findAll().size() + 1);
         assertTrue(expected);
 
-        //assertThat(expected).isEqualTo(true);
     }
 
     @Test
@@ -78,10 +77,6 @@ public class StudentRepositoryTest {
         assertThat(retrievedStudent.getGroup().getName()).isEqualTo(student.getGroup().getName());
         assertNotNull(retrievedStudent.getGroup());
         assertNotNull(retrievedStudent.getCourses());
-
-        // assertTrue(retrievedStudent.getCourses().contains(course));
-
-        //Todo why does assertThat throws an error when comparing objects
 
     }
 

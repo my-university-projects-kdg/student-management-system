@@ -38,6 +38,8 @@ public interface CourseRepository extends JpaRepository<Course, Long> {
 
     boolean existsCourseById(Long courseId);
 
+    boolean existsCourseByName(String name);
+
 }
 
 

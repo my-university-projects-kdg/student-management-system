@@ -83,26 +83,26 @@ class CourseRepositoryTest {
     }
 
 
-//    @Test
-//    void removeStudentsFromCourseShouldRemoveAllStudentsFromACourseIfTheCourseExists() {
-//        //TODO error with transaction with needs to fixed
-//
-//        // Arrange - given
-//        var course = sut.findCourseByName("TestingCourse1");
-//        var numberOfStudentEnrolledBefore = course.getStudents().size();
-//
-//        // Act - when
-//        sut.removeStudentsFromCourse(course.getId());
-//
-//        // Assert - then
-//        assertNotNull(course);
-//        assertNotNull(course.getStudents());
-//        assertThat(numberOfStudentEnrolledBefore).isGreaterThanOrEqualTo(1);
-//
-//        var updatedCourse = sut.findCourseByName("TestingCourse1");
-//
-//        assertNotNull(updatedCourse);
-//        assertNull(updatedCourse.getStudents());
-//
-//    }
+    @Test
+    @Disabled  //TODO error with transaction with needs to fixed
+    void removeStudentsFromCourseShouldRemoveAllStudentsFromACourseIfTheCourseExists() {
+
+        // Arrange - given
+        var course = sut.findCourseByName("TestingCourse1");
+        var numberOfStudentEnrolledBefore = course.getStudents().size();
+
+        // Act - when
+        sut.removeStudentsFromCourse(course.getId());
+
+        // Assert - then
+        assertNotNull(course);
+        assertNotNull(course.getStudents());
+        assertThat(numberOfStudentEnrolledBefore).isGreaterThanOrEqualTo(1);
+
+        var updatedCourse = sut.findCourseByName("TestingCourse1");
+
+        assertNotNull(updatedCourse);
+        assertNull(updatedCourse.getStudents());
+
+    }
 }

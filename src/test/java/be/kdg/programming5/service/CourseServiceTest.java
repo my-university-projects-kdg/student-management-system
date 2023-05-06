@@ -2,6 +2,7 @@ package be.kdg.programming5.service;
 
 import be.kdg.programming5.domain.Course;
 import be.kdg.programming5.domain.Student;
+import be.kdg.programming5.exception.CourseAlreadyExistsException;
 import be.kdg.programming5.repository.CourseRepository;
 import be.kdg.programming5.repository.StudentRepository;
 import org.junit.jupiter.api.BeforeAll;
@@ -61,9 +62,9 @@ class CourseServiceTest {
         var courseName = "TestingCourseForService";
         var courseDescription = "Enroll now for 30% discount";
 
-        // Act - when
+        // Act - when and assert
         assertThatThrownBy(() -> sut.addCourse(courseName, courseDescription))
-                .isInstanceOf(DataIntegrityViolationException.class);
+                .isInstanceOf(CourseAlreadyExistsException.class);
 
         // Assert - then
         var retrieveNewCourse = sut.getCourseByName(courseName);
