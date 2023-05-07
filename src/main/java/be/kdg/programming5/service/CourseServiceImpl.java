@@ -1,7 +1,7 @@
 package be.kdg.programming5.service;
 
 import be.kdg.programming5.domain.Course;
-import be.kdg.programming5.exception.CourseAlreadyExistsException;
+import be.kdg.programming5.exception.CourseNameAlreadyExistsException;
 import be.kdg.programming5.repository.CourseRepository;
 import org.springframework.context.annotation.Profile;
 import org.springframework.data.domain.Page;
@@ -76,7 +76,7 @@ public class CourseServiceImpl implements CourseService {
     @Override
     public Course addCourse(String name, String description) {
         if (courseRepository.existsCourseByName(name)) {
-            throw new CourseAlreadyExistsException(String.format("Course %s Already Exists", name));
+            throw new CourseNameAlreadyExistsException(String.format("Course %s Already Exists", name));
         }
         var course = new Course(name, description);
         courseRepository.save(course);
@@ -118,6 +118,10 @@ public class CourseServiceImpl implements CourseService {
     @Override
     @Transactional
     public void updateCourse(Long id, String name, String description) {
+        if(courseRepository.existsCourseByName(name)){
+            throw new CourseNameAlreadyExistsException(String.format("Course %s Already Exists", name));
+
+        }
         courseRepository.updateCourse(id, name, description);
 
     }

@@ -2,7 +2,7 @@ package be.kdg.programming5.service;
 
 import be.kdg.programming5.domain.Course;
 import be.kdg.programming5.domain.Student;
-import be.kdg.programming5.exception.CourseAlreadyExistsException;
+import be.kdg.programming5.exception.CourseNameAlreadyExistsException;
 import be.kdg.programming5.repository.CourseRepository;
 import be.kdg.programming5.repository.StudentRepository;
 import org.junit.jupiter.api.BeforeAll;
@@ -10,7 +10,6 @@ import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.TestInstance;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
-import org.springframework.dao.DataIntegrityViolationException;
 
 import static org.assertj.core.api.AssertionsForClassTypes.assertThat;
 import static org.assertj.core.api.AssertionsForClassTypes.assertThatThrownBy;
@@ -64,7 +63,7 @@ class CourseServiceTest {
 
         // Act - when and assert
         assertThatThrownBy(() -> sut.addCourse(courseName, courseDescription))
-                .isInstanceOf(CourseAlreadyExistsException.class);
+                .isInstanceOf(CourseNameAlreadyExistsException.class);
 
         // Assert - then
         var retrieveNewCourse = sut.getCourseByName(courseName);

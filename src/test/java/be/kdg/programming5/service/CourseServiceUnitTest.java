@@ -1,24 +1,20 @@
 package be.kdg.programming5.service;
 
 import be.kdg.programming5.domain.Course;
-import be.kdg.programming5.exception.CourseAlreadyExistsException;
+import be.kdg.programming5.exception.CourseNameAlreadyExistsException;
 import be.kdg.programming5.repository.CourseRepository;
-import org.assertj.core.api.AbstractThrowableAssert;
 import org.junit.jupiter.api.*;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.boot.test.mock.mockito.MockBean;
-import org.springframework.dao.DataIntegrityViolationException;
 
 
 import java.time.LocalDate;
 import java.util.HashSet;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.assertj.core.api.AssertionsForClassTypes.assertThatCode;
 import static org.assertj.core.api.AssertionsForClassTypes.assertThatThrownBy;
 import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import static org.mockito.BDDMockito.given;
 import static org.mockito.Mockito.*;
 import static org.testng.Assert.*;
@@ -113,11 +109,11 @@ class CourseServiceUnitTest {
         var courseName = "Programming 5";
         var courseDescription = "Advanced Java";
         given(courseRepository.findCourseByName(courseName)).willReturn(course);
-        given(courseRepository.existsCourseByName(anyString())).willThrow(CourseAlreadyExistsException.class);
+        given(courseRepository.existsCourseByName(anyString())).willThrow(CourseNameAlreadyExistsException.class);
 
         // Act - when
         assertThatThrownBy(() -> sut.addCourse(courseName, courseDescription))
-                .isInstanceOf(CourseAlreadyExistsException.class);
+                .isInstanceOf(CourseNameAlreadyExistsException.class);
 
 
         //  Assert - then
@@ -131,11 +127,11 @@ class CourseServiceUnitTest {
         // Arrange - given
         var courseName = "Programming 5";
         var courseDescription = "Advanced Java";
-        given(courseRepository.existsCourseByName(anyString())).willThrow(CourseAlreadyExistsException.class);
+        given(courseRepository.existsCourseByName(anyString())).willThrow(CourseNameAlreadyExistsException.class);
 
         // Act - when
         assertThatThrownBy(() -> sut.addCourse(courseName, courseDescription))
-                .isInstanceOf(CourseAlreadyExistsException.class);
+                .isInstanceOf(CourseNameAlreadyExistsException.class);
 
 
         //  Assert - then

@@ -3,6 +3,7 @@ package be.kdg.programming5.controllers.api;
 import be.kdg.programming5.controllers.api.dtos.CourseDto;
 import be.kdg.programming5.controllers.api.dtos.CourseStudentDto;
 import be.kdg.programming5.controllers.api.dtos.NewCourseDto;
+import be.kdg.programming5.exception.CourseNameAlreadyExistsException;
 import be.kdg.programming5.security.AdminOnly;
 import be.kdg.programming5.service.CourseService;
 import lombok.extern.slf4j.Slf4j;
@@ -43,7 +44,6 @@ public class CoursesController {
         this.courseService = courseService;
         this.modelMapper = modelMapper;
     }
-
 
     /**
      * Searches for courses that match a specified search value.
@@ -99,7 +99,7 @@ public class CoursesController {
      */
     @AdminOnly
     @DeleteMapping("{courseId}")
-    public ResponseEntity<Void> deleteCourse(@PathVariable Long courseId) {
+    public ResponseEntity<Void> deleteCourseById(@PathVariable Long courseId) {
         var course = courseService.getCourseById(courseId);
         if (course == null) {
             return new ResponseEntity<>(HttpStatus.NOT_FOUND);
@@ -124,7 +124,6 @@ public class CoursesController {
         return new ResponseEntity<>(modelMapper.map(newCourse, NewCourseDto.class), HttpStatus.CREATED);
     }
 
-
     /**
      * Endpoint to update an existing course.
      *
@@ -141,9 +140,13 @@ public class CoursesController {
         } else {
             existingCourse.setName(updatedCourse.getName());
             existingCourse.setDescription(updatedCourse.getDescription());
-            courseService.updateCourse(existingCourse.getId(), existingCourse.getName(), existingCourse.getDescription());
-            log.info(String.format("Course %s has been updated", existingCourse));
-            return new ResponseEntity<>(modelMapper.map(updatedCourse, CourseDto.class), HttpStatus.OK);
+            try {
+                courseService.updateCourse(existingCourse.getId(), existingCourse.getName(), existingCourse.getDescription());
+                log.info(String.format("Course %s has been updated", existingCourse));
+                return new ResponseEntity<>(modelMapper.map(updatedCourse, CourseDto.class), HttpStatus.OK);
+            } catch (CourseNameAlreadyExistsException c) {
+                return new ResponseEntity<>(HttpStatus.BAD_REQUEST);
+            }
         }
     }
 }
