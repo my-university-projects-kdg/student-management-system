@@ -34,7 +34,7 @@
 * A Student is allowed to join at most one group at a time.
 * A group can have many students
 
-<img src="src/main/resources/static/uml-diagram.png" alt="uml domain model" width="671"/>
+<img src="src/main/resources/static/images/uml-diagram.png" alt="uml domain model" width="671"/>
 
 ## Profiles and How to Run
 
@@ -209,25 +209,27 @@ Response - 403 Forbidden
 <p>This is forbidden between the user accessing the api has no legal access since he is a STUDENT and post request can be
 made by ADMIN
 
-    HTTP/1.1 403
-    X-Content-Type-Options: nosniff
-    X-XSS-Protection: 1; mode=block
-    Cache-Control: no-cache, no-store, max-age=0, must-revalidate
-    Pragma: no-cache
-    Expires: 0
-    X-Frame-Options: DENY
-    Content-Type: application/json
-    Transfer-Encoding: chunked
-    Date: Fri, 24 Mar 2023 23:33:43 GMT
-    Keep-Alive: timeout=60
-    Connection: keep-alive
-    
-    {
-    "timestamp": "2023-03-24T23:33:43.280+00:00",
-    "status": 403,
-    "error": "Forbidden",
-    "path": "/api/courses"
-    }
+```java
+HTTP/1.1 403
+        X-Content-Type-Options:nosniff
+        X-XSS-Protection:1;mode=block
+        Cache-Control:no-cache,no-store,max-age=0,must-revalidate
+        Pragma:no-cache
+        Expires:0
+        X-Frame-Options:DENY
+        Content-Type:application/json
+        Transfer-Encoding:chunked
+        Date:Fri,24Mar 2023 23:33:43GMT
+        Keep-Alive:timeout=60
+        Connection:keep-alive
+
+        {
+        "timestamp":"2023-03-24T23:33:43.280+00:00",
+        "status":403,
+        "error":"Forbidden",
+        "path":"/api/courses"
+        }
+```
 
 ## WEEK 4
 
@@ -249,6 +251,7 @@ Note that the passwords of our users are encrypted  in our database
     bob_smith      bob123         STUDENT
 
 ## WEEK 5 && WEEK 6
+
 ## Testing the Application
 
 - test database postgres
@@ -264,18 +267,31 @@ repository - repository-test
 example <b>
 when running a CourseControllerTest<br>
 the active profile in the application.properties should be<br>
-  spring.profiles.active=spring-data, controller-test
+spring.profiles.active=spring-data, controller-test
 `./gradlew test -D  spring.profiles.active=spring-data, controller-test`
 
-
-spring-data is the profile in the main but since the application.properties in the test/resource folder overrides the one in the main 
+spring-data is the profile in the main but since the application.properties in the test/resource folder overrides the
+one in the main
 you have you to add it to successfully rest all tests
 
+## WEEK 7
 
-Run the following command:
+### code coverage.
+
+<img src="src/main/resources/static/images/Screenshot 2023-05-07 at 12.01.44.png" alt="uml domain model" width="671"/>
+
+### Mocking tests && 'verify' tests
+
+- CoursesControllerUnitTest
+- CourseServiceUnitTest
+
+### Role verification tests
+
+- CoursesControllerUnitTest
+
+On commandline: <br>
 `./gradlew build`  to build the project.<br>
-`./gradlew run`  to run  the project.
-The application will be open on port on `http://localhost:8080`.
 
-
+`./gradlew check`  to run the project. <br>
+Landing page`http://localhost:8081`
 
