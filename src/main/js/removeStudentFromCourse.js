@@ -23,7 +23,7 @@ export function removeStudentFromCourse(event) {
             if (response.status === 204) {
                 studentActiveRow.remove()
             } else {
-                alert("Failed to remove student from course.");
+                alert("Permission Denied");
             }
         });
 }

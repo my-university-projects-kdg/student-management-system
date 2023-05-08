@@ -1,3 +1,5 @@
+import {csrfToken} from "./lib.js";
+
 const searchInput = document.getElementById("searchValue");
 const allRows = document.querySelectorAll("tbody tr");
 
@@ -6,7 +8,8 @@ searchInput.addEventListener("input", () => {
     if (searchTerm && searchTerm.trim().length >= 3) {
         fetch(`/api${window.location.pathname}/search?searchValue=${searchTerm}`, {
             headers: {
-                Accept: "application/json"
+                Accept: "application/json",
+                ...csrfToken
             }
         })
             .then(response => {

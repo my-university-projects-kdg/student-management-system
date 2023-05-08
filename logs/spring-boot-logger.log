@@ -1,665 +1,212 @@
-2023-05-08 01:55:08,854 WARN com.zaxxer.hikari.pool.HikariPool$HouseKeeper [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h4m42s89ms).
-2023-05-08 02:54:34,487 WARN com.zaxxer.hikari.pool.HikariPool$HouseKeeper [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=59m25s632ms).
-2023-05-08 03:27:03,270 WARN com.zaxxer.hikari.pool.HikariPool$HouseKeeper [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=32m28s787ms).
-2023-05-08 03:43:42,649 WARN com.zaxxer.hikari.pool.HikariPool$HouseKeeper [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m39s378ms).
-2023-05-08 04:51:14,998 WARN com.zaxxer.hikari.pool.HikariPool$HouseKeeper [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h6m32s347ms).
-2023-05-08 05:59:19,317 WARN com.zaxxer.hikari.pool.HikariPool$HouseKeeper [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h8m4s318ms).
-2023-05-08 07:08:20,686 WARN com.zaxxer.hikari.pool.HikariPool$HouseKeeper [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h9m1s370ms).
-2023-05-08 08:05:25,044 WARN com.zaxxer.hikari.pool.HikariPool$HouseKeeper [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=57m4s357ms).
-2023-05-08 08:44:57,643 WARN com.zaxxer.hikari.pool.HikariPool$HouseKeeper [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=39m32s599ms).
-2023-05-08 09:09:55,022 WARN com.zaxxer.hikari.pool.HikariPool$HouseKeeper [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=24m57s379ms).
-2023-05-08 09:13:10,185 WARN com.zaxxer.hikari.pool.HikariPool$HouseKeeper [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m15s163ms).
-2023-05-08 11:21:17,780 WARN com.zaxxer.hikari.pool.HikariPool$HouseKeeper [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=23m6s765ms).
-2023-05-08 11:29:54,041 WARN com.zaxxer.hikari.pool.HikariPool$HouseKeeper [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m36s188ms).
-2023-05-08 12:52:19,801 WARN com.zaxxer.hikari.pool.HikariPool$HouseKeeper [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=32m55s334ms).
-2023-05-08 12:54:49,146 WARN com.zaxxer.hikari.pool.HikariPool$HouseKeeper [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m29s346ms).
-2023-05-08 12:57:21,349 WARN com.zaxxer.hikari.pool.HikariPool$HouseKeeper [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m32s202ms).
-2023-05-08 13:15:25,847 WARN com.zaxxer.hikari.pool.HikariPool$HouseKeeper [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=18m4s499ms).
-2023-05-08 13:36:54,477 WARN com.zaxxer.hikari.pool.HikariPool$HouseKeeper [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=21m28s629ms).
-2023-05-08 14:12:19,347 WARN com.zaxxer.hikari.pool.HikariPool$HouseKeeper [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=33m24s837ms).
-2023-05-08 14:24:19,860 WARN com.zaxxer.hikari.pool.HikariPool$HouseKeeper [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=12m526ms).
-2023-05-08 14:31:55,945 WARN com.zaxxer.hikari.pool.HikariPool$HouseKeeper [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m36s28ms).
-2023-05-08 14:54:18,026 WARN com.zaxxer.hikari.pool.HikariPool$HouseKeeper [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m22s18ms).
-2023-05-08 16:01:40,268 WARN com.zaxxer.hikari.pool.HikariPool$HouseKeeper [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h7m22s242ms).
-2023-05-08 16:52:23,778 WARN com.zaxxer.hikari.pool.HikariPool$HouseKeeper [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=50m43s510ms).
-2023-05-08 17:51:08,022 WARN com.zaxxer.hikari.pool.HikariPool$HouseKeeper [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=58m44s244ms).
-2023-05-08 18:22:03,332 WARN com.zaxxer.hikari.pool.HikariPool$HouseKeeper [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=30m55s310ms).
-2023-05-08 18:29:42,986 WARN com.zaxxer.hikari.pool.HikariPool$HouseKeeper [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=7m39s654ms).
-2023-05-08 18:36:38,324 WARN com.zaxxer.hikari.pool.HikariPool$HouseKeeper [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=55s289ms).
-2023-05-08 18:45:13,333 WARN com.zaxxer.hikari.pool.HikariPool$HouseKeeper [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=4m34s991ms).
-2023-05-08 19:38:00,096 WARN com.zaxxer.hikari.pool.HikariPool$HouseKeeper [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=51m16s737ms).
-2023-05-08 19:49:34,522 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [SpringApplicationShutdownHook] Closing JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 19:49:34,534 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown initiated...
-2023-05-08 19:49:34,541 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown completed.
-2023-05-08 19:49:46,317 INFO org.hibernate.validator.internal.util.Version [background-preinit] HV000001: Hibernate Validator 6.2.5.Final
-2023-05-08 19:49:46,318 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.6 on RANSFORDs-MacBook-Pro.local with PID 64323 (/Users/nanaoseijnr/Be/kdg/programming5/student_project/build/classes/java/main started by nanaoseijnr in /Users/nanaoseijnr/Be/kdg/programming5/student_project)
-2023-05-08 19:49:46,318 INFO org.springframework.boot.SpringApplication [main] The following 1 profile is active: "spring-data"
-2023-05-08 19:49:46,648 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2023-05-08 19:49:46,691 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 39 ms. Found 5 JPA repository interfaces.
-2023-05-08 19:49:46,849 INFO org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker [main] Bean 'methodSecurityConfig' of type [be.kdg.programming5.config.MethodSecurityConfig$$EnhancerBySpringCGLIB$$cdceaa75] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-2023-05-08 19:49:46,996 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8081 (http)
-2023-05-08 19:49:47,000 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
-2023-05-08 19:49:47,000 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
-2023-05-08 19:49:47,001 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
-2023-05-08 19:49:47,045 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
-2023-05-08 19:49:47,045 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 709 ms
-2023-05-08 19:49:47,124 INFO org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
-2023-05-08 19:49:47,150 INFO org.hibernate.Version [main] HHH000412: Hibernate ORM core version 5.6.11.Final
-2023-05-08 19:49:47,233 INFO org.hibernate.annotations.common.reflection.java.JavaReflectionManager [main] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
-2023-05-08 19:49:47,282 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
-2023-05-08 19:49:47,415 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
-2023-05-08 19:49:47,425 INFO org.hibernate.dialect.Dialect [main] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL82Dialect
-2023-05-08 19:49:47,879 INFO org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
-2023-05-08 19:49:47,883 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 19:49:48,569 INFO org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@6413eeb7, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@956cf3d, org.springframework.security.web.context.SecurityContextPersistenceFilter@24bba1b7, org.springframework.security.web.header.HeaderWriterFilter@400d1c30, org.springframework.web.filter.CorsFilter@712213ed, org.springframework.security.web.csrf.CsrfFilter@64f49b3, org.springframework.security.web.authentication.logout.LogoutFilter@1e34840f, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@49482761, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@7054c068, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@36e358de, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@2bed5828, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@58189132, org.springframework.security.web.session.SessionManagementFilter@50aa9a91, org.springframework.security.web.access.ExceptionTranslationFilter@1a1e38ab, org.springframework.security.web.access.intercept.AuthorizationFilter@47fbf95e]
-2023-05-08 19:49:48,751 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
-2023-05-08 19:49:48,761 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 8081 (http) with context path ''
-2023-05-08 19:49:48,766 INFO org.springframework.boot.StartupInfoLogger [main] Started StudentProjectApplication in 2.633 seconds (JVM running for 2.987)
-2023-05-08 19:51:11,803 INFO org.apache.juli.logging.DirectJDKLog [http-nio-8081-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
-2023-05-08 19:51:11,804 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8081-exec-1] Initializing Servlet 'dispatcherServlet'
-2023-05-08 19:51:11,807 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8081-exec-1] Completed initialization in 3 ms
-2023-05-08 20:06:41,839 WARN com.zaxxer.hikari.pool.HikariPool$HouseKeeper [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=8m54s252ms).
-2023-05-08 20:16:30,031 WARN com.zaxxer.hikari.pool.HikariPool$HouseKeeper [HikariPool-1 housekeeper] HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=4m48s131ms).
-2023-05-08 20:17:19,523 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [SpringApplicationShutdownHook] Closing JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 20:17:19,529 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown initiated...
-2023-05-08 20:17:19,532 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown completed.
-2023-05-08 20:17:23,982 INFO org.hibernate.validator.internal.util.Version [background-preinit] HV000001: Hibernate Validator 6.2.5.Final
-2023-05-08 20:17:23,984 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.6 on RANSFORDs-MacBook-Pro.local with PID 65628 (/Users/nanaoseijnr/Be/kdg/programming5/student_project/build/classes/java/main started by nanaoseijnr in /Users/nanaoseijnr/Be/kdg/programming5/student_project)
-2023-05-08 20:17:23,985 INFO org.springframework.boot.SpringApplication [main] The following 1 profile is active: "spring-data"
-2023-05-08 20:17:24,298 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2023-05-08 20:17:24,334 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 32 ms. Found 5 JPA repository interfaces.
-2023-05-08 20:17:24,480 INFO org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker [main] Bean 'methodSecurityConfig' of type [be.kdg.programming5.config.MethodSecurityConfig$$EnhancerBySpringCGLIB$$b2797b6c] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-2023-05-08 20:17:24,612 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8081 (http)
-2023-05-08 20:17:24,617 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
-2023-05-08 20:17:24,617 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
-2023-05-08 20:17:24,617 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
-2023-05-08 20:17:24,659 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
-2023-05-08 20:17:24,659 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 656 ms
-2023-05-08 20:17:24,733 INFO org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
-2023-05-08 20:17:24,758 INFO org.hibernate.Version [main] HHH000412: Hibernate ORM core version 5.6.11.Final
-2023-05-08 20:17:24,829 INFO org.hibernate.annotations.common.reflection.java.JavaReflectionManager [main] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
-2023-05-08 20:17:24,872 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
-2023-05-08 20:17:24,977 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
-2023-05-08 20:17:24,986 INFO org.hibernate.dialect.Dialect [main] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL82Dialect
-2023-05-08 20:17:25,362 INFO org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
-2023-05-08 20:17:25,366 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 20:17:26,019 INFO org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@115924ba, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@1728d307, org.springframework.security.web.context.SecurityContextPersistenceFilter@8d52313, org.springframework.security.web.header.HeaderWriterFilter@3083e6ef, org.springframework.web.filter.CorsFilter@252d2ac0, org.springframework.security.web.csrf.CsrfFilter@4687c184, org.springframework.security.web.authentication.logout.LogoutFilter@24bba1b7, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@296949c8, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@549404e7, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@23e3a27f, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@70869678, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@3f0b5619, org.springframework.security.web.session.SessionManagementFilter@782ed745, org.springframework.security.web.access.ExceptionTranslationFilter@56887c8f, org.springframework.security.web.access.intercept.AuthorizationFilter@231c521e]
-2023-05-08 20:17:26,196 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
-2023-05-08 20:17:26,206 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 8081 (http) with context path ''
-2023-05-08 20:17:26,211 INFO org.springframework.boot.StartupInfoLogger [main] Started StudentProjectApplication in 2.408 seconds (JVM running for 2.671)
-2023-05-08 20:17:43,505 INFO org.apache.juli.logging.DirectJDKLog [http-nio-8081-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
-2023-05-08 20:17:43,505 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8081-exec-1] Initializing Servlet 'dispatcherServlet'
-2023-05-08 20:17:43,506 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8081-exec-1] Completed initialization in 1 ms
-2023-05-08 20:18:18,514 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [SpringApplicationShutdownHook] Closing JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 20:18:18,516 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown initiated...
-2023-05-08 20:18:18,517 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown completed.
-2023-05-08 20:18:22,862 INFO org.hibernate.validator.internal.util.Version [background-preinit] HV000001: Hibernate Validator 6.2.5.Final
-2023-05-08 20:18:22,864 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.6 on RANSFORDs-MacBook-Pro.local with PID 65776 (/Users/nanaoseijnr/Be/kdg/programming5/student_project/build/classes/java/main started by nanaoseijnr in /Users/nanaoseijnr/Be/kdg/programming5/student_project)
-2023-05-08 20:18:22,864 INFO org.springframework.boot.SpringApplication [main] The following 1 profile is active: "spring-data"
-2023-05-08 20:18:23,144 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2023-05-08 20:18:23,178 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 30 ms. Found 5 JPA repository interfaces.
-2023-05-08 20:18:23,317 INFO org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker [main] Bean 'methodSecurityConfig' of type [be.kdg.programming5.config.MethodSecurityConfig$$EnhancerBySpringCGLIB$$adacc10e] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-2023-05-08 20:18:23,451 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8081 (http)
-2023-05-08 20:18:23,455 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
-2023-05-08 20:18:23,456 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
-2023-05-08 20:18:23,456 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
-2023-05-08 20:18:23,502 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
-2023-05-08 20:18:23,502 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 621 ms
-2023-05-08 20:18:23,579 INFO org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
-2023-05-08 20:18:23,602 INFO org.hibernate.Version [main] HHH000412: Hibernate ORM core version 5.6.11.Final
-2023-05-08 20:18:23,675 INFO org.hibernate.annotations.common.reflection.java.JavaReflectionManager [main] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
-2023-05-08 20:18:23,717 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
-2023-05-08 20:18:23,821 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
-2023-05-08 20:18:23,830 INFO org.hibernate.dialect.Dialect [main] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL82Dialect
-2023-05-08 20:18:24,226 INFO org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
-2023-05-08 20:18:24,231 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 20:18:24,969 INFO org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@215f8d7, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@69d2c460, org.springframework.security.web.context.SecurityContextPersistenceFilter@50aa9a91, org.springframework.security.web.header.HeaderWriterFilter@2c9aeec6, org.springframework.web.filter.CorsFilter@34a99d8, org.springframework.security.web.csrf.CsrfFilter@775a5a67, org.springframework.security.web.authentication.logout.LogoutFilter@294a12b5, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@325236f5, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@19542115, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@4efa7d2f, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@24bba1b7, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@3e984100, org.springframework.security.web.session.SessionManagementFilter@5bfdabf3, org.springframework.security.web.access.ExceptionTranslationFilter@7ef7faa9, org.springframework.security.web.access.intercept.AuthorizationFilter@206e5183]
-2023-05-08 20:18:25,144 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
-2023-05-08 20:18:25,153 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 8081 (http) with context path ''
-2023-05-08 20:18:25,158 INFO org.springframework.boot.StartupInfoLogger [main] Started StudentProjectApplication in 2.468 seconds (JVM running for 2.677)
-2023-05-08 20:18:33,837 INFO org.apache.juli.logging.DirectJDKLog [http-nio-8081-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
-2023-05-08 20:18:33,837 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8081-exec-1] Initializing Servlet 'dispatcherServlet'
-2023-05-08 20:18:33,838 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8081-exec-1] Completed initialization in 1 ms
-2023-05-08 20:25:58,802 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [SpringApplicationShutdownHook] Closing JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 20:25:58,805 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown initiated...
-2023-05-08 20:25:58,806 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown completed.
-2023-05-08 20:27:23,709 INFO org.hibernate.validator.internal.util.Version [background-preinit] HV000001: Hibernate Validator 6.2.5.Final
-2023-05-08 20:27:23,710 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.6 on RANSFORDs-MacBook-Pro.local with PID 66621 (/Users/nanaoseijnr/Be/kdg/programming5/student_project/build/classes/java/main started by nanaoseijnr in /Users/nanaoseijnr/Be/kdg/programming5/student_project)
-2023-05-08 20:27:23,710 INFO org.springframework.boot.SpringApplication [main] The following 1 profile is active: "spring-data"
-2023-05-08 20:27:24,007 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2023-05-08 20:27:24,041 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 28 ms. Found 5 JPA repository interfaces.
-2023-05-08 20:27:24,178 INFO org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker [main] Bean 'methodSecurityConfig' of type [be.kdg.programming5.config.MethodSecurityConfig$$EnhancerBySpringCGLIB$$ab20b90b] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-2023-05-08 20:27:24,308 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8081 (http)
-2023-05-08 20:27:24,312 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
-2023-05-08 20:27:24,312 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
-2023-05-08 20:27:24,312 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
-2023-05-08 20:27:24,352 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
-2023-05-08 20:27:24,352 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 622 ms
-2023-05-08 20:27:24,427 INFO org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
-2023-05-08 20:27:24,451 INFO org.hibernate.Version [main] HHH000412: Hibernate ORM core version 5.6.11.Final
-2023-05-08 20:27:24,522 INFO org.hibernate.annotations.common.reflection.java.JavaReflectionManager [main] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
-2023-05-08 20:27:24,565 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
-2023-05-08 20:27:24,668 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
-2023-05-08 20:27:24,678 INFO org.hibernate.dialect.Dialect [main] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL82Dialect
-2023-05-08 20:27:25,064 INFO org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
-2023-05-08 20:27:25,069 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 20:27:25,737 INFO org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@47ab3688, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@47fbf95e, org.springframework.security.web.context.SecurityContextPersistenceFilter@36e358de, org.springframework.security.web.header.HeaderWriterFilter@50aa9a91, org.springframework.web.filter.CorsFilter@49482761, org.springframework.security.web.csrf.CsrfFilter@70869678, org.springframework.security.web.authentication.logout.LogoutFilter@52fed5b7, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@623ed5ed, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@6dd1f239, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@52a2e2fb, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@7c0035dd, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@6ac0fd1d, org.springframework.security.web.session.SessionManagementFilter@4efa7d2f, org.springframework.security.web.access.ExceptionTranslationFilter@400d1c30, org.springframework.security.web.access.intercept.AuthorizationFilter@47d7e4b6]
-2023-05-08 20:27:25,924 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
-2023-05-08 20:27:25,933 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 8081 (http) with context path ''
-2023-05-08 20:27:25,938 INFO org.springframework.boot.StartupInfoLogger [main] Started StudentProjectApplication in 2.401 seconds (JVM running for 2.611)
-2023-05-08 20:33:48,322 INFO org.apache.juli.logging.DirectJDKLog [http-nio-8081-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
-2023-05-08 20:33:48,322 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8081-exec-1] Initializing Servlet 'dispatcherServlet'
-2023-05-08 20:33:48,327 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8081-exec-1] Completed initialization in 5 ms
-2023-05-08 20:38:12,151 INFO org.hibernate.validator.internal.util.Version [background-preinit] HV000001: Hibernate Validator 6.2.5.Final
-2023-05-08 20:38:12,153 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.6 on RANSFORDs-MacBook-Pro.local with PID 67543 (/Users/nanaoseijnr/Be/kdg/programming5/student_project/build/classes/java/main started by nanaoseijnr in /Users/nanaoseijnr/Be/kdg/programming5/student_project)
-2023-05-08 20:38:12,153 INFO org.springframework.boot.SpringApplication [main] The following 1 profile is active: "spring-data"
-2023-05-08 20:38:12,424 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2023-05-08 20:38:12,450 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 23 ms. Found 5 JPA repository interfaces.
-2023-05-08 20:38:12,596 INFO org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker [main] Bean 'methodSecurityConfig' of type [be.kdg.programming5.config.MethodSecurityConfig$$EnhancerBySpringCGLIB$$6ee0700e] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-2023-05-08 20:38:12,728 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8081 (http)
-2023-05-08 20:38:12,733 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
-2023-05-08 20:38:12,733 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
-2023-05-08 20:38:12,733 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
-2023-05-08 20:38:12,770 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
-2023-05-08 20:38:12,770 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 600 ms
-2023-05-08 20:38:12,838 INFO org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
-2023-05-08 20:38:12,859 INFO org.hibernate.Version [main] HHH000412: Hibernate ORM core version 5.6.11.Final
-2023-05-08 20:38:12,921 INFO org.hibernate.annotations.common.reflection.java.JavaReflectionManager [main] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
-2023-05-08 20:38:12,962 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
-2023-05-08 20:38:13,066 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
-2023-05-08 20:38:13,074 INFO org.hibernate.dialect.Dialect [main] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL82Dialect
-2023-05-08 20:38:13,424 INFO org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
-2023-05-08 20:38:13,428 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 20:38:14,049 INFO org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@64acf8d2, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@112a50a1, org.springframework.security.web.context.SecurityContextPersistenceFilter@76ee7301, org.springframework.security.web.header.HeaderWriterFilter@27b7e663, org.springframework.web.filter.CorsFilter@6258f9d1, org.springframework.security.web.csrf.CsrfFilter@49770ef9, org.springframework.security.web.authentication.logout.LogoutFilter@7772ec28, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@1c879f07, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@c79915a, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@68feca3a, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@ad585fb, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@3f31892e, org.springframework.security.web.session.SessionManagementFilter@703eead0, org.springframework.security.web.access.ExceptionTranslationFilter@29b0c169, org.springframework.security.web.access.intercept.AuthorizationFilter@4280b20b]
-2023-05-08 20:38:14,215 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
-2023-05-08 20:38:14,218 WARN org.springframework.context.support.AbstractApplicationContext [main] Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'; nested exception is org.springframework.boot.web.server.PortInUseException: Port 8081 is already in use
-2023-05-08 20:38:14,219 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [main] Closing JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 20:38:14,220 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Shutdown initiated...
-2023-05-08 20:38:14,222 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Shutdown completed.
-2023-05-08 20:38:14,222 INFO org.apache.juli.logging.DirectJDKLog [main] Pausing ProtocolHandler ["http-nio-8081"]
-2023-05-08 20:38:14,222 INFO org.apache.juli.logging.DirectJDKLog [main] Stopping service [Tomcat]
-2023-05-08 20:38:14,224 INFO org.apache.juli.logging.DirectJDKLog [main] Stopping ProtocolHandler ["http-nio-8081"]
-2023-05-08 20:38:14,224 INFO org.apache.juli.logging.DirectJDKLog [main] Destroying ProtocolHandler ["http-nio-8081"]
-2023-05-08 20:38:14,228 INFO org.springframework.boot.autoconfigure.logging.ConditionEvaluationReportLoggingListener [main] 
-
-Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
-2023-05-08 20:38:14,236 ERROR org.springframework.boot.diagnostics.LoggingFailureAnalysisReporter [main] 
-
-***************************
-APPLICATION FAILED TO START
-***************************
-
-Description:
-
-Web server failed to start. Port 8081 was already in use.
-
-Action:
-
-Identify and stop the process that's listening on port 8081 or configure this application to listen on another port.
-
-2023-05-08 20:40:30,267 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [SpringApplicationShutdownHook] Closing JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 20:40:30,269 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown initiated...
-2023-05-08 20:40:30,271 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown completed.
-2023-05-08 20:40:37,814 INFO org.hibernate.validator.internal.util.Version [background-preinit] HV000001: Hibernate Validator 6.2.5.Final
-2023-05-08 20:40:37,816 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.6 on RANSFORDs-MacBook-Pro.local with PID 67709 (/Users/nanaoseijnr/Be/kdg/programming5/student_project/build/classes/java/main started by nanaoseijnr in /Users/nanaoseijnr/Be/kdg/programming5/student_project)
-2023-05-08 20:40:37,817 INFO org.springframework.boot.SpringApplication [main] The following 1 profile is active: "spring-data"
-2023-05-08 20:40:38,096 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2023-05-08 20:40:38,123 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 24 ms. Found 5 JPA repository interfaces.
-2023-05-08 20:40:38,265 INFO org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker [main] Bean 'methodSecurityConfig' of type [be.kdg.programming5.config.MethodSecurityConfig$$EnhancerBySpringCGLIB$$6ee0700e] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-2023-05-08 20:40:38,397 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8081 (http)
-2023-05-08 20:40:38,401 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
-2023-05-08 20:40:38,402 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
-2023-05-08 20:40:38,402 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
-2023-05-08 20:40:38,445 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
-2023-05-08 20:40:38,445 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 611 ms
-2023-05-08 20:40:38,513 INFO org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
-2023-05-08 20:40:38,535 INFO org.hibernate.Version [main] HHH000412: Hibernate ORM core version 5.6.11.Final
-2023-05-08 20:40:38,602 INFO org.hibernate.annotations.common.reflection.java.JavaReflectionManager [main] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
-2023-05-08 20:40:38,645 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
-2023-05-08 20:40:38,738 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
-2023-05-08 20:40:38,747 INFO org.hibernate.dialect.Dialect [main] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL82Dialect
-2023-05-08 20:40:39,086 INFO org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
-2023-05-08 20:40:39,090 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 20:40:39,718 INFO org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@54fffa5a, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@407d2a01, org.springframework.security.web.context.SecurityContextPersistenceFilter@75df4b1d, org.springframework.security.web.header.HeaderWriterFilter@6b170692, org.springframework.web.filter.CorsFilter@461b38ca, org.springframework.security.web.csrf.CsrfFilter@7df23848, org.springframework.security.web.authentication.logout.LogoutFilter@e08d871, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@2c7aba7c, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@912a644, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@430db481, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@15aaf7b1, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@1387bd84, org.springframework.security.web.session.SessionManagementFilter@76980c75, org.springframework.security.web.access.ExceptionTranslationFilter@fa689db, org.springframework.security.web.access.intercept.AuthorizationFilter@4d0d568f]
-2023-05-08 20:40:39,876 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
-2023-05-08 20:40:39,884 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 8081 (http) with context path ''
-2023-05-08 20:40:39,889 INFO org.springframework.boot.StartupInfoLogger [main] Started StudentProjectApplication in 2.26 seconds (JVM running for 2.396)
-2023-05-08 20:41:34,552 INFO org.apache.juli.logging.DirectJDKLog [http-nio-8081-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
-2023-05-08 20:41:34,553 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8081-exec-1] Initializing Servlet 'dispatcherServlet'
-2023-05-08 20:41:34,556 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8081-exec-1] Completed initialization in 3 ms
-2023-05-08 20:42:13,893 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [SpringApplicationShutdownHook] Closing JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 20:42:13,897 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown initiated...
-2023-05-08 20:42:13,899 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown completed.
-2023-05-08 20:44:08,099 INFO org.hibernate.validator.internal.util.Version [background-preinit] HV000001: Hibernate Validator 6.2.5.Final
-2023-05-08 20:44:08,100 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.6 on RANSFORDs-MacBook-Pro.local with PID 68150 (/Users/nanaoseijnr/Be/kdg/programming5/student_project/build/classes/java/main started by nanaoseijnr in /Users/nanaoseijnr/Be/kdg/programming5/student_project)
-2023-05-08 20:44:08,100 INFO org.springframework.boot.SpringApplication [main] The following 1 profile is active: "spring-data"
-2023-05-08 20:44:08,438 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2023-05-08 20:44:08,478 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 35 ms. Found 5 JPA repository interfaces.
-2023-05-08 20:44:08,644 INFO org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker [main] Bean 'methodSecurityConfig' of type [be.kdg.programming5.config.MethodSecurityConfig$$EnhancerBySpringCGLIB$$d12af94f] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-2023-05-08 20:44:08,784 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8081 (http)
-2023-05-08 20:44:08,790 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
-2023-05-08 20:44:08,790 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
-2023-05-08 20:44:08,790 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
-2023-05-08 20:44:08,838 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
-2023-05-08 20:44:08,838 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 718 ms
-2023-05-08 20:44:08,922 INFO org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
-2023-05-08 20:44:08,948 INFO org.hibernate.Version [main] HHH000412: Hibernate ORM core version 5.6.11.Final
-2023-05-08 20:44:09,030 INFO org.hibernate.annotations.common.reflection.java.JavaReflectionManager [main] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
-2023-05-08 20:44:09,077 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
-2023-05-08 20:44:09,195 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
-2023-05-08 20:44:09,205 INFO org.hibernate.dialect.Dialect [main] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL82Dialect
-2023-05-08 20:44:09,577 INFO org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
-2023-05-08 20:44:09,582 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 20:44:10,269 INFO org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@36ce9eaf, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@7a79d99c, org.springframework.security.web.context.SecurityContextPersistenceFilter@57abe94d, org.springframework.security.web.header.HeaderWriterFilter@23e3a27f, org.springframework.web.filter.CorsFilter@1f27f354, org.springframework.security.web.csrf.CsrfFilter@18c26588, org.springframework.security.web.authentication.logout.LogoutFilter@1164990a, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@1728d307, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@4a490518, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@5d957cf0, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@1a48a582, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@6dc7b7f, org.springframework.security.web.session.SessionManagementFilter@51eafec0, org.springframework.security.web.access.ExceptionTranslationFilter@8d52313, org.springframework.security.web.access.intercept.AuthorizationFilter@115924ba]
-2023-05-08 20:44:10,450 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
-2023-05-08 20:44:10,459 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 8081 (http) with context path ''
-2023-05-08 20:44:10,464 INFO org.springframework.boot.StartupInfoLogger [main] Started StudentProjectApplication in 2.544 seconds (JVM running for 2.791)
-2023-05-08 20:44:14,971 INFO org.apache.juli.logging.DirectJDKLog [http-nio-8081-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
-2023-05-08 20:44:14,971 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8081-exec-1] Initializing Servlet 'dispatcherServlet'
-2023-05-08 20:44:14,972 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8081-exec-1] Completed initialization in 1 ms
-2023-05-08 21:12:45,593 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [SpringApplicationShutdownHook] Closing JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 21:12:45,597 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown initiated...
-2023-05-08 21:12:45,599 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown completed.
-2023-05-08 21:12:55,920 INFO org.hibernate.validator.internal.util.Version [background-preinit] HV000001: Hibernate Validator 6.2.5.Final
-2023-05-08 21:12:55,924 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.6 on RANSFORDs-MacBook-Pro.local with PID 70457 (/Users/nanaoseijnr/Be/kdg/programming5/student_project/build/classes/java/main started by nanaoseijnr in /Users/nanaoseijnr/Be/kdg/programming5/student_project)
-2023-05-08 21:12:55,924 INFO org.springframework.boot.SpringApplication [main] The following 1 profile is active: "spring-data"
-2023-05-08 21:12:56,372 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2023-05-08 21:12:56,437 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 54 ms. Found 5 JPA repository interfaces.
-2023-05-08 21:12:56,645 INFO org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker [main] Bean 'methodSecurityConfig' of type [be.kdg.programming5.config.MethodSecurityConfig$$EnhancerBySpringCGLIB$$d12af94f] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-2023-05-08 21:12:56,789 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8081 (http)
-2023-05-08 21:12:56,794 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:12:56,795 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
-2023-05-08 21:12:56,795 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
-2023-05-08 21:12:56,845 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
-2023-05-08 21:12:56,845 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 901 ms
-2023-05-08 21:12:56,920 INFO org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
-2023-05-08 21:12:56,956 INFO org.hibernate.Version [main] HHH000412: Hibernate ORM core version 5.6.11.Final
-2023-05-08 21:12:57,036 INFO org.hibernate.annotations.common.reflection.java.JavaReflectionManager [main] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
-2023-05-08 21:12:57,084 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
-2023-05-08 21:12:57,210 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
-2023-05-08 21:12:57,220 INFO org.hibernate.dialect.Dialect [main] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL82Dialect
-2023-05-08 21:12:57,627 INFO org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
-2023-05-08 21:12:57,632 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 21:12:58,287 INFO org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@7a79d99c, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@1f27f354, org.springframework.security.web.context.SecurityContextPersistenceFilter@8d52313, org.springframework.security.web.header.HeaderWriterFilter@3083e6ef, org.springframework.web.filter.CorsFilter@6dc7b7f, org.springframework.security.web.csrf.CsrfFilter@4687c184, org.springframework.security.web.authentication.logout.LogoutFilter@24bba1b7, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@252d2ac0, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@549404e7, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@23e3a27f, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@70869678, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@4425b6ed, org.springframework.security.web.session.SessionManagementFilter@782ed745, org.springframework.security.web.access.ExceptionTranslationFilter@56887c8f, org.springframework.security.web.access.intercept.AuthorizationFilter@1728d307]
-2023-05-08 21:12:58,465 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:12:58,475 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 8081 (http) with context path ''
-2023-05-08 21:12:58,480 INFO org.springframework.boot.StartupInfoLogger [main] Started StudentProjectApplication in 2.835 seconds (JVM running for 3.175)
-2023-05-08 21:13:19,259 INFO org.apache.juli.logging.DirectJDKLog [http-nio-8081-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
-2023-05-08 21:13:19,260 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8081-exec-1] Initializing Servlet 'dispatcherServlet'
-2023-05-08 21:13:19,263 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8081-exec-1] Completed initialization in 3 ms
-2023-05-08 21:24:37,842 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [SpringApplicationShutdownHook] Closing JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 21:24:37,844 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown initiated...
-2023-05-08 21:24:37,846 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown completed.
-2023-05-08 21:24:40,846 INFO org.hibernate.validator.internal.util.Version [background-preinit] HV000001: Hibernate Validator 6.2.5.Final
-2023-05-08 21:24:40,848 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.6 on RANSFORDs-MacBook-Pro.local with PID 71247 (/Users/nanaoseijnr/Be/kdg/programming5/student_project/build/classes/java/main started by nanaoseijnr in /Users/nanaoseijnr/Be/kdg/programming5/student_project)
-2023-05-08 21:24:40,848 INFO org.springframework.boot.SpringApplication [main] The following 1 profile is active: "spring-data"
-2023-05-08 21:24:41,224 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2023-05-08 21:24:41,262 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 34 ms. Found 5 JPA repository interfaces.
-2023-05-08 21:24:41,415 INFO org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker [main] Bean 'methodSecurityConfig' of type [be.kdg.programming5.config.MethodSecurityConfig$$EnhancerBySpringCGLIB$$d12af94f] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-2023-05-08 21:24:41,569 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8081 (http)
-2023-05-08 21:24:41,574 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:24:41,574 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
-2023-05-08 21:24:41,574 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
-2023-05-08 21:24:41,613 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
-2023-05-08 21:24:41,614 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 745 ms
-2023-05-08 21:24:41,685 INFO org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
-2023-05-08 21:24:41,706 INFO org.hibernate.Version [main] HHH000412: Hibernate ORM core version 5.6.11.Final
-2023-05-08 21:24:41,778 INFO org.hibernate.annotations.common.reflection.java.JavaReflectionManager [main] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
-2023-05-08 21:24:41,819 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
-2023-05-08 21:24:41,911 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
-2023-05-08 21:24:41,920 INFO org.hibernate.dialect.Dialect [main] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL82Dialect
-2023-05-08 21:24:42,291 INFO org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
-2023-05-08 21:24:42,295 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 21:24:42,980 INFO org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@3fe3ebb3, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@22a1d77b, org.springframework.security.web.context.SecurityContextPersistenceFilter@26c1f3eb, org.springframework.security.web.header.HeaderWriterFilter@7da6d695, org.springframework.web.filter.CorsFilter@6f30d0eb, org.springframework.security.web.csrf.CsrfFilter@3606eee9, org.springframework.security.web.authentication.logout.LogoutFilter@6dcc7696, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@3f1e18b1, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@7e0941cc, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@16b2d182, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@79f3f34c, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@22fe90df, org.springframework.security.web.session.SessionManagementFilter@6097f225, org.springframework.security.web.access.ExceptionTranslationFilter@c931728, org.springframework.security.web.access.intercept.AuthorizationFilter@689ea211]
-2023-05-08 21:24:43,157 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:24:43,167 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 8081 (http) with context path ''
-2023-05-08 21:24:43,173 INFO org.springframework.boot.StartupInfoLogger [main] Started StudentProjectApplication in 2.498 seconds (JVM running for 2.728)
-2023-05-08 21:24:57,672 INFO org.apache.juli.logging.DirectJDKLog [http-nio-8081-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
-2023-05-08 21:24:57,673 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8081-exec-1] Initializing Servlet 'dispatcherServlet'
-2023-05-08 21:24:57,674 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8081-exec-1] Completed initialization in 1 ms
-2023-05-08 21:26:55,438 INFO org.hibernate.validator.internal.util.Version [background-preinit] HV000001: Hibernate Validator 6.2.5.Final
-2023-05-08 21:26:55,440 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.6 on RANSFORDs-MacBook-Pro.local with PID 71417 (/Users/nanaoseijnr/Be/kdg/programming5/student_project/build/classes/java/main started by nanaoseijnr in /Users/nanaoseijnr/Be/kdg/programming5/student_project)
-2023-05-08 21:26:55,441 INFO org.springframework.boot.SpringApplication [main] The following 1 profile is active: "spring-data"
-2023-05-08 21:26:55,718 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2023-05-08 21:26:55,745 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 23 ms. Found 5 JPA repository interfaces.
-2023-05-08 21:26:55,890 INFO org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker [main] Bean 'methodSecurityConfig' of type [be.kdg.programming5.config.MethodSecurityConfig$$EnhancerBySpringCGLIB$$6ee0700e] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-2023-05-08 21:26:56,020 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8081 (http)
-2023-05-08 21:26:56,025 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:26:56,025 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
-2023-05-08 21:26:56,025 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
-2023-05-08 21:26:56,062 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
-2023-05-08 21:26:56,062 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 604 ms
-2023-05-08 21:26:56,128 INFO org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
-2023-05-08 21:26:56,151 INFO org.hibernate.Version [main] HHH000412: Hibernate ORM core version 5.6.11.Final
-2023-05-08 21:26:56,218 INFO org.hibernate.annotations.common.reflection.java.JavaReflectionManager [main] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
-2023-05-08 21:26:56,261 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
-2023-05-08 21:26:56,365 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
-2023-05-08 21:26:56,374 INFO org.hibernate.dialect.Dialect [main] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL82Dialect
-2023-05-08 21:26:56,738 INFO org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
-2023-05-08 21:26:56,742 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 21:26:57,377 INFO org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@8113ea7, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@1c879f07, org.springframework.security.web.context.SecurityContextPersistenceFilter@539bb233, org.springframework.security.web.header.HeaderWriterFilter@166a5659, org.springframework.web.filter.CorsFilter@78e4fa1, org.springframework.security.web.csrf.CsrfFilter@48da5106, org.springframework.security.web.authentication.logout.LogoutFilter@75a6bd06, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@73c6ae15, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@430db481, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@87f1201, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@796613b7, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@4516c2ef, org.springframework.security.web.session.SessionManagementFilter@49770ef9, org.springframework.security.web.access.ExceptionTranslationFilter@421d7900, org.springframework.security.web.access.intercept.AuthorizationFilter@34114276]
-2023-05-08 21:26:57,541 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:26:57,544 WARN org.springframework.context.support.AbstractApplicationContext [main] Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'; nested exception is org.springframework.boot.web.server.PortInUseException: Port 8081 is already in use
-2023-05-08 21:26:57,545 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [main] Closing JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 21:26:57,546 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Shutdown initiated...
-2023-05-08 21:26:57,548 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Shutdown completed.
-2023-05-08 21:26:57,548 INFO org.apache.juli.logging.DirectJDKLog [main] Pausing ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:26:57,548 INFO org.apache.juli.logging.DirectJDKLog [main] Stopping service [Tomcat]
-2023-05-08 21:26:57,550 INFO org.apache.juli.logging.DirectJDKLog [main] Stopping ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:26:57,550 INFO org.apache.juli.logging.DirectJDKLog [main] Destroying ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:26:57,554 INFO org.springframework.boot.autoconfigure.logging.ConditionEvaluationReportLoggingListener [main] 
-
-Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
-2023-05-08 21:26:57,563 ERROR org.springframework.boot.diagnostics.LoggingFailureAnalysisReporter [main] 
-
-***************************
-APPLICATION FAILED TO START
-***************************
-
-Description:
-
-Web server failed to start. Port 8081 was already in use.
-
-Action:
-
-Identify and stop the process that's listening on port 8081 or configure this application to listen on another port.
-
-2023-05-08 21:27:00,612 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [SpringApplicationShutdownHook] Closing JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 21:27:00,614 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown initiated...
-2023-05-08 21:27:00,616 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown completed.
-2023-05-08 21:27:06,258 INFO org.hibernate.validator.internal.util.Version [background-preinit] HV000001: Hibernate Validator 6.2.5.Final
-2023-05-08 21:27:06,261 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.6 on RANSFORDs-MacBook-Pro.local with PID 71466 (/Users/nanaoseijnr/Be/kdg/programming5/student_project/build/classes/java/main started by nanaoseijnr in /Users/nanaoseijnr/Be/kdg/programming5/student_project)
-2023-05-08 21:27:06,261 INFO org.springframework.boot.SpringApplication [main] The following 1 profile is active: "spring-data"
-2023-05-08 21:27:06,547 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2023-05-08 21:27:06,573 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 23 ms. Found 5 JPA repository interfaces.
-2023-05-08 21:27:06,710 INFO org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker [main] Bean 'methodSecurityConfig' of type [be.kdg.programming5.config.MethodSecurityConfig$$EnhancerBySpringCGLIB$$6ee0700e] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-2023-05-08 21:27:06,838 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8081 (http)
-2023-05-08 21:27:06,843 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:27:06,843 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
-2023-05-08 21:27:06,843 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
-2023-05-08 21:27:06,881 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
-2023-05-08 21:27:06,881 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 601 ms
-2023-05-08 21:27:06,953 INFO org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
-2023-05-08 21:27:06,974 INFO org.hibernate.Version [main] HHH000412: Hibernate ORM core version 5.6.11.Final
-2023-05-08 21:27:07,039 INFO org.hibernate.annotations.common.reflection.java.JavaReflectionManager [main] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
-2023-05-08 21:27:07,080 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
-2023-05-08 21:27:07,169 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
-2023-05-08 21:27:07,177 INFO org.hibernate.dialect.Dialect [main] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL82Dialect
-2023-05-08 21:27:07,528 INFO org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
-2023-05-08 21:27:07,532 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 21:27:08,153 INFO org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@1c879f07, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@78e4fa1, org.springframework.security.web.context.SecurityContextPersistenceFilter@5f2ad3d5, org.springframework.security.web.header.HeaderWriterFilter@78324e97, org.springframework.web.filter.CorsFilter@4516c2ef, org.springframework.security.web.csrf.CsrfFilter@4c6eaa65, org.springframework.security.web.authentication.logout.LogoutFilter@3fb0d9de, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@5923210, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@8dc3019, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@674fd531, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@7f53b345, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@44f338ec, org.springframework.security.web.session.SessionManagementFilter@29b0c169, org.springframework.security.web.access.ExceptionTranslationFilter@236f3885, org.springframework.security.web.access.intercept.AuthorizationFilter@73c6ae15]
-2023-05-08 21:27:08,318 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:27:08,328 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 8081 (http) with context path ''
-2023-05-08 21:27:08,333 INFO org.springframework.boot.StartupInfoLogger [main] Started StudentProjectApplication in 2.259 seconds (JVM running for 2.395)
-2023-05-08 21:28:34,925 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [SpringApplicationShutdownHook] Closing JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 21:28:34,929 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown initiated...
-2023-05-08 21:28:34,936 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown completed.
-2023-05-08 21:29:02,769 INFO org.hibernate.validator.internal.util.Version [background-preinit] HV000001: Hibernate Validator 6.2.5.Final
-2023-05-08 21:29:02,771 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 19.0.2 on RANSFORDs-MacBook-Pro.local with PID 71606 (/Users/nanaoseijnr/Be/kdg/programming5/student_project/build/classes/java/main started by nanaoseijnr in /Users/nanaoseijnr/Be/kdg/programming5/student_project)
-2023-05-08 21:29:02,771 INFO org.springframework.boot.SpringApplication [main] The following 1 profile is active: "spring-data"
-2023-05-08 21:29:03,043 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2023-05-08 21:29:03,068 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 22 ms. Found 5 JPA repository interfaces.
-2023-05-08 21:29:03,200 INFO org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker [main] Bean 'methodSecurityConfig' of type [be.kdg.programming5.config.MethodSecurityConfig$$EnhancerBySpringCGLIB$$767af872] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-2023-05-08 21:29:03,330 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8081 (http)
-2023-05-08 21:29:03,335 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:29:03,335 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
-2023-05-08 21:29:03,335 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
-2023-05-08 21:29:03,376 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
-2023-05-08 21:29:03,376 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 588 ms
-2023-05-08 21:29:03,441 INFO org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
-2023-05-08 21:29:03,462 INFO org.hibernate.Version [main] HHH000412: Hibernate ORM core version 5.6.11.Final
-2023-05-08 21:29:03,518 INFO org.hibernate.annotations.common.reflection.java.JavaReflectionManager [main] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
-2023-05-08 21:29:03,557 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
-2023-05-08 21:29:03,663 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
-2023-05-08 21:29:03,671 INFO org.hibernate.dialect.Dialect [main] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL82Dialect
-2023-05-08 21:29:04,016 INFO org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
-2023-05-08 21:29:04,020 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 21:29:04,602 INFO org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@75559cd9, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@39a09c0, org.springframework.security.web.context.SecurityContextPersistenceFilter@7f584d0c, org.springframework.security.web.header.HeaderWriterFilter@2681185e, org.springframework.web.filter.CorsFilter@3dbf3bc, org.springframework.security.web.csrf.CsrfFilter@76eee0b1, org.springframework.security.web.authentication.logout.LogoutFilter@9fd3b61, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@21f0cc97, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@77648321, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@15fd3088, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@f13e0a2, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@626ff077, org.springframework.security.web.session.SessionManagementFilter@3a012678, org.springframework.security.web.access.ExceptionTranslationFilter@774189d0, org.springframework.security.web.access.intercept.AuthorizationFilter@8a7cd7c]
-2023-05-08 21:29:04,761 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:29:04,769 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 8081 (http) with context path ''
-2023-05-08 21:29:04,774 INFO org.springframework.boot.StartupInfoLogger [main] Started StudentProjectApplication in 2.177 seconds (JVM running for 2.317)
-2023-05-08 21:44:29,417 INFO org.hibernate.validator.internal.util.Version [background-preinit] HV000001: Hibernate Validator 6.2.5.Final
-2023-05-08 21:44:29,419 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.6 on RANSFORDs-MacBook-Pro.local with PID 72622 (/Users/nanaoseijnr/Be/kdg/programming5/student_project/build/classes/java/main started by nanaoseijnr in /Users/nanaoseijnr/Be/kdg/programming5/student_project)
-2023-05-08 21:44:29,419 INFO org.springframework.boot.SpringApplication [main] The following 1 profile is active: "spring-data"
-2023-05-08 21:44:29,700 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2023-05-08 21:44:29,728 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 24 ms. Found 5 JPA repository interfaces.
-2023-05-08 21:44:29,873 INFO org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker [main] Bean 'methodSecurityConfig' of type [be.kdg.programming5.config.MethodSecurityConfig$$EnhancerBySpringCGLIB$$655e76e9] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-2023-05-08 21:44:30,110 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8081 (http)
-2023-05-08 21:44:30,115 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:44:30,115 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
-2023-05-08 21:44:30,116 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
-2023-05-08 21:44:30,156 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
-2023-05-08 21:44:30,156 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 718 ms
-2023-05-08 21:44:30,227 INFO org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
-2023-05-08 21:44:30,252 INFO org.hibernate.Version [main] HHH000412: Hibernate ORM core version 5.6.11.Final
-2023-05-08 21:44:30,317 INFO org.hibernate.annotations.common.reflection.java.JavaReflectionManager [main] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
-2023-05-08 21:44:30,359 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
-2023-05-08 21:44:30,483 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
-2023-05-08 21:44:30,492 INFO org.hibernate.dialect.Dialect [main] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL82Dialect
-2023-05-08 21:44:30,864 INFO org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
-2023-05-08 21:44:30,868 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 21:44:31,520 INFO org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@32153bbe, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@4806fbf7, org.springframework.security.web.context.SecurityContextPersistenceFilter@4c6eaa65, org.springframework.security.web.header.HeaderWriterFilter@1afabf06, org.springframework.web.filter.CorsFilter@4280b20b, org.springframework.security.web.csrf.CsrfFilter@31cddb11, org.springframework.security.web.authentication.logout.LogoutFilter@703eead0, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@893081e, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@75a6bd06, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@6a261998, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@70f3bf00, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@50e4d8cd, org.springframework.security.web.session.SessionManagementFilter@443b6765, org.springframework.security.web.access.ExceptionTranslationFilter@45964b9e, org.springframework.security.web.access.intercept.AuthorizationFilter@6a358906]
-2023-05-08 21:44:31,692 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:44:31,695 WARN org.springframework.context.support.AbstractApplicationContext [main] Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'; nested exception is org.springframework.boot.web.server.PortInUseException: Port 8081 is already in use
-2023-05-08 21:44:31,696 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [main] Closing JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 21:44:31,697 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Shutdown initiated...
-2023-05-08 21:44:31,699 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Shutdown completed.
-2023-05-08 21:44:31,700 INFO org.apache.juli.logging.DirectJDKLog [main] Pausing ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:44:31,700 INFO org.apache.juli.logging.DirectJDKLog [main] Stopping service [Tomcat]
-2023-05-08 21:44:31,701 INFO org.apache.juli.logging.DirectJDKLog [main] Stopping ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:44:31,702 INFO org.apache.juli.logging.DirectJDKLog [main] Destroying ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:44:31,705 INFO org.springframework.boot.autoconfigure.logging.ConditionEvaluationReportLoggingListener [main] 
-
-Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
-2023-05-08 21:44:31,714 ERROR org.springframework.boot.diagnostics.LoggingFailureAnalysisReporter [main] 
-
-***************************
-APPLICATION FAILED TO START
-***************************
-
-Description:
-
-Web server failed to start. Port 8081 was already in use.
-
-Action:
-
-Identify and stop the process that's listening on port 8081 or configure this application to listen on another port.
-
-2023-05-08 21:44:58,991 INFO org.hibernate.validator.internal.util.Version [background-preinit] HV000001: Hibernate Validator 6.2.5.Final
-2023-05-08 21:44:58,994 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.6 on RANSFORDs-MacBook-Pro.local with PID 72713 (/Users/nanaoseijnr/Be/kdg/programming5/student_project/build/classes/java/main started by nanaoseijnr in /Users/nanaoseijnr/Be/kdg/programming5/student_project)
-2023-05-08 21:44:58,994 INFO org.springframework.boot.SpringApplication [main] The following 1 profile is active: "spring-data"
-2023-05-08 21:44:59,275 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2023-05-08 21:44:59,303 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 24 ms. Found 5 JPA repository interfaces.
-2023-05-08 21:44:59,444 INFO org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker [main] Bean 'methodSecurityConfig' of type [be.kdg.programming5.config.MethodSecurityConfig$$EnhancerBySpringCGLIB$$c737906f] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-2023-05-08 21:44:59,579 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8081 (http)
-2023-05-08 21:44:59,584 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:44:59,584 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
-2023-05-08 21:44:59,584 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
-2023-05-08 21:44:59,622 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
-2023-05-08 21:44:59,622 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 609 ms
-2023-05-08 21:44:59,690 INFO org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
-2023-05-08 21:44:59,711 INFO org.hibernate.Version [main] HHH000412: Hibernate ORM core version 5.6.11.Final
-2023-05-08 21:44:59,780 INFO org.hibernate.annotations.common.reflection.java.JavaReflectionManager [main] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
-2023-05-08 21:44:59,823 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
-2023-05-08 21:44:59,952 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
-2023-05-08 21:44:59,961 INFO org.hibernate.dialect.Dialect [main] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL82Dialect
-2023-05-08 21:45:00,347 INFO org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
-2023-05-08 21:45:00,351 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 21:45:00,988 INFO org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@57777c23, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@1d4c6e32, org.springframework.security.web.context.SecurityContextPersistenceFilter@78a34c47, org.springframework.security.web.header.HeaderWriterFilter@48da5106, org.springframework.web.filter.CorsFilter@3a5ffea, org.springframework.security.web.csrf.CsrfFilter@1bcf2c64, org.springframework.security.web.authentication.logout.LogoutFilter@15bcecf9, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@6d94a966, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@44df834c, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@43201f84, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@2c51c756, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@1d126f07, org.springframework.security.web.session.SessionManagementFilter@510bd87a, org.springframework.security.web.access.ExceptionTranslationFilter@9fd3b61, org.springframework.security.web.access.intercept.AuthorizationFilter@7505dcab]
-2023-05-08 21:45:01,159 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:45:01,161 WARN org.springframework.context.support.AbstractApplicationContext [main] Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'; nested exception is org.springframework.boot.web.server.PortInUseException: Port 8081 is already in use
-2023-05-08 21:45:01,163 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [main] Closing JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 21:45:01,164 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Shutdown initiated...
-2023-05-08 21:45:01,165 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Shutdown completed.
-2023-05-08 21:45:01,165 INFO org.apache.juli.logging.DirectJDKLog [main] Pausing ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:45:01,166 INFO org.apache.juli.logging.DirectJDKLog [main] Stopping service [Tomcat]
-2023-05-08 21:45:01,167 INFO org.apache.juli.logging.DirectJDKLog [main] Stopping ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:45:01,167 INFO org.apache.juli.logging.DirectJDKLog [main] Destroying ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:45:01,171 INFO org.springframework.boot.autoconfigure.logging.ConditionEvaluationReportLoggingListener [main] 
-
-Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
-2023-05-08 21:45:01,179 ERROR org.springframework.boot.diagnostics.LoggingFailureAnalysisReporter [main] 
-
-***************************
-APPLICATION FAILED TO START
-***************************
-
-Description:
-
-Web server failed to start. Port 8081 was already in use.
-
-Action:
-
-Identify and stop the process that's listening on port 8081 or configure this application to listen on another port.
-
-2023-05-08 21:47:24,277 INFO org.hibernate.validator.internal.util.Version [background-preinit] HV000001: Hibernate Validator 6.2.5.Final
-2023-05-08 21:47:24,280 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.6 on RANSFORDs-MacBook-Pro.local with PID 72921 (/Users/nanaoseijnr/Be/kdg/programming5/student_project/build/classes/java/main started by nanaoseijnr in /Users/nanaoseijnr/Be/kdg/programming5/student_project)
-2023-05-08 21:47:24,280 INFO org.springframework.boot.SpringApplication [main] The following 1 profile is active: "spring-data"
-2023-05-08 21:47:24,584 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2023-05-08 21:47:24,622 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 35 ms. Found 5 JPA repository interfaces.
-2023-05-08 21:47:24,771 INFO org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker [main] Bean 'methodSecurityConfig' of type [be.kdg.programming5.config.MethodSecurityConfig$$EnhancerBySpringCGLIB$$cdceaa75] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-2023-05-08 21:47:24,909 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8081 (http)
-2023-05-08 21:47:24,914 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:47:24,914 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
-2023-05-08 21:47:24,914 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
-2023-05-08 21:47:24,959 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
-2023-05-08 21:47:24,959 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 661 ms
-2023-05-08 21:47:25,034 INFO org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
-2023-05-08 21:47:25,059 INFO org.hibernate.Version [main] HHH000412: Hibernate ORM core version 5.6.11.Final
-2023-05-08 21:47:25,141 INFO org.hibernate.annotations.common.reflection.java.JavaReflectionManager [main] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
-2023-05-08 21:47:25,182 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
-2023-05-08 21:47:25,304 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
-2023-05-08 21:47:25,314 INFO org.hibernate.dialect.Dialect [main] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL82Dialect
-2023-05-08 21:47:25,683 INFO org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
-2023-05-08 21:47:25,687 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 21:47:26,350 INFO org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@68ea1eb5, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@2e096ac0, org.springframework.security.web.context.SecurityContextPersistenceFilter@6b286640, org.springframework.security.web.header.HeaderWriterFilter@2041c9a3, org.springframework.web.filter.CorsFilter@d7c00de, org.springframework.security.web.csrf.CsrfFilter@57abe94d, org.springframework.security.web.authentication.logout.LogoutFilter@5507584d, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@7dc963be, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@68c47cf9, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@628aea61, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@3606eee9, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@11fa11b2, org.springframework.security.web.session.SessionManagementFilter@32ae11c9, org.springframework.security.web.access.ExceptionTranslationFilter@4efa7d2f, org.springframework.security.web.access.intercept.AuthorizationFilter@1c15a6aa]
-2023-05-08 21:47:26,528 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:47:26,531 WARN org.springframework.context.support.AbstractApplicationContext [main] Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'; nested exception is org.springframework.boot.web.server.PortInUseException: Port 8081 is already in use
-2023-05-08 21:47:26,533 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [main] Closing JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 21:47:26,534 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Shutdown initiated...
-2023-05-08 21:47:26,535 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Shutdown completed.
-2023-05-08 21:47:26,536 INFO org.apache.juli.logging.DirectJDKLog [main] Pausing ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:47:26,536 INFO org.apache.juli.logging.DirectJDKLog [main] Stopping service [Tomcat]
-2023-05-08 21:47:26,538 INFO org.apache.juli.logging.DirectJDKLog [main] Stopping ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:47:26,538 INFO org.apache.juli.logging.DirectJDKLog [main] Destroying ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:47:26,542 INFO org.springframework.boot.autoconfigure.logging.ConditionEvaluationReportLoggingListener [main] 
-
-Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
-2023-05-08 21:47:26,550 ERROR org.springframework.boot.diagnostics.LoggingFailureAnalysisReporter [main] 
-
-***************************
-APPLICATION FAILED TO START
-***************************
-
-Description:
-
-Web server failed to start. Port 8081 was already in use.
-
-Action:
-
-Identify and stop the process that's listening on port 8081 or configure this application to listen on another port.
-
-2023-05-08 21:48:01,064 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [SpringApplicationShutdownHook] Closing JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 21:48:01,069 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown initiated...
-2023-05-08 21:48:01,072 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown completed.
-2023-05-08 21:48:15,095 INFO org.hibernate.validator.internal.util.Version [background-preinit] HV000001: Hibernate Validator 6.2.5.Final
-2023-05-08 21:48:15,097 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.6 on RANSFORDs-MacBook-Pro.local with PID 73027 (/Users/nanaoseijnr/Be/kdg/programming5/student_project/build/classes/java/main started by nanaoseijnr in /Users/nanaoseijnr/Be/kdg/programming5/student_project)
-2023-05-08 21:48:15,097 INFO org.springframework.boot.SpringApplication [main] The following 1 profile is active: "spring-data"
-2023-05-08 21:48:15,405 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2023-05-08 21:48:15,441 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 32 ms. Found 5 JPA repository interfaces.
-2023-05-08 21:48:15,587 INFO org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker [main] Bean 'methodSecurityConfig' of type [be.kdg.programming5.config.MethodSecurityConfig$$EnhancerBySpringCGLIB$$cdceaa75] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-2023-05-08 21:48:15,717 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8081 (http)
-2023-05-08 21:48:15,722 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:48:15,722 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
-2023-05-08 21:48:15,722 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
-2023-05-08 21:48:15,763 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
-2023-05-08 21:48:15,763 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 646 ms
-2023-05-08 21:48:15,838 INFO org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
-2023-05-08 21:48:15,861 INFO org.hibernate.Version [main] HHH000412: Hibernate ORM core version 5.6.11.Final
-2023-05-08 21:48:15,937 INFO org.hibernate.annotations.common.reflection.java.JavaReflectionManager [main] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
-2023-05-08 21:48:15,982 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
-2023-05-08 21:48:16,086 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
-2023-05-08 21:48:16,095 INFO org.hibernate.dialect.Dialect [main] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL82Dialect
-2023-05-08 21:48:16,450 INFO org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
-2023-05-08 21:48:16,455 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 21:48:17,115 INFO org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@956cf3d, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@712213ed, org.springframework.security.web.context.SecurityContextPersistenceFilter@2041c9a3, org.springframework.security.web.header.HeaderWriterFilter@3b9a2629, org.springframework.web.filter.CorsFilter@58189132, org.springframework.security.web.csrf.CsrfFilter@23e3a27f, org.springframework.security.web.authentication.logout.LogoutFilter@7054c068, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@6ac0fd1d, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@c931728, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@346a2799, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@17344d7, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@2305aad0, org.springframework.security.web.session.SessionManagementFilter@663e1144, org.springframework.security.web.access.ExceptionTranslationFilter@5bfdabf3, org.springframework.security.web.access.intercept.AuthorizationFilter@49482761]
-2023-05-08 21:48:17,288 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:48:17,298 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 8081 (http) with context path ''
-2023-05-08 21:48:17,303 INFO org.springframework.boot.StartupInfoLogger [main] Started StudentProjectApplication in 2.391 seconds (JVM running for 2.631)
-2023-05-08 21:48:22,384 INFO org.apache.juli.logging.DirectJDKLog [http-nio-8081-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
-2023-05-08 21:48:22,385 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8081-exec-1] Initializing Servlet 'dispatcherServlet'
-2023-05-08 21:48:22,386 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8081-exec-1] Completed initialization in 1 ms
-2023-05-08 21:50:21,114 INFO org.hibernate.validator.internal.util.Version [background-preinit] HV000001: Hibernate Validator 6.2.5.Final
-2023-05-08 21:50:21,116 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.6 on RANSFORDs-MacBook-Pro.local with PID 73187 (/Users/nanaoseijnr/Be/kdg/programming5/student_project/build/classes/java/main started by nanaoseijnr in /Users/nanaoseijnr/Be/kdg/programming5/student_project)
-2023-05-08 21:50:21,116 INFO org.springframework.boot.SpringApplication [main] The following 1 profile is active: "spring-data"
-2023-05-08 21:50:21,403 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2023-05-08 21:50:21,429 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 23 ms. Found 5 JPA repository interfaces.
-2023-05-08 21:50:21,568 INFO org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker [main] Bean 'methodSecurityConfig' of type [be.kdg.programming5.config.MethodSecurityConfig$$EnhancerBySpringCGLIB$$ca0151ee] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-2023-05-08 21:50:21,701 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8081 (http)
-2023-05-08 21:50:21,706 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:50:21,707 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
-2023-05-08 21:50:21,707 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
-2023-05-08 21:50:21,747 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
-2023-05-08 21:50:21,747 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 614 ms
-2023-05-08 21:50:21,817 INFO org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
-2023-05-08 21:50:21,838 INFO org.hibernate.Version [main] HHH000412: Hibernate ORM core version 5.6.11.Final
-2023-05-08 21:50:21,903 INFO org.hibernate.annotations.common.reflection.java.JavaReflectionManager [main] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
-2023-05-08 21:50:21,943 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
-2023-05-08 21:50:22,049 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
-2023-05-08 21:50:22,058 INFO org.hibernate.dialect.Dialect [main] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL82Dialect
-2023-05-08 21:50:22,413 INFO org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
-2023-05-08 21:50:22,417 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 21:50:23,044 INFO org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@4d071e4b, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@2b441609, org.springframework.security.web.context.SecurityContextPersistenceFilter@22ea6051, org.springframework.security.web.header.HeaderWriterFilter@6a261998, org.springframework.web.filter.CorsFilter@22f7bf36, org.springframework.security.web.csrf.CsrfFilter@2c51c756, org.springframework.security.web.authentication.logout.LogoutFilter@fa689db, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@7fb46c10, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@43120a77, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@21b2579d, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@87f1201, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@4a3404fa, org.springframework.security.web.session.SessionManagementFilter@49770ef9, org.springframework.security.web.access.ExceptionTranslationFilter@4c6eaa65, org.springframework.security.web.access.intercept.AuthorizationFilter@3cd89c72]
-2023-05-08 21:50:23,206 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:50:23,209 WARN org.springframework.context.support.AbstractApplicationContext [main] Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'; nested exception is org.springframework.boot.web.server.PortInUseException: Port 8081 is already in use
-2023-05-08 21:50:23,210 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [main] Closing JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 21:50:23,211 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Shutdown initiated...
-2023-05-08 21:50:23,212 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Shutdown completed.
-2023-05-08 21:50:23,213 INFO org.apache.juli.logging.DirectJDKLog [main] Pausing ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:50:23,213 INFO org.apache.juli.logging.DirectJDKLog [main] Stopping service [Tomcat]
-2023-05-08 21:50:23,214 INFO org.apache.juli.logging.DirectJDKLog [main] Stopping ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:50:23,214 INFO org.apache.juli.logging.DirectJDKLog [main] Destroying ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:50:23,218 INFO org.springframework.boot.autoconfigure.logging.ConditionEvaluationReportLoggingListener [main] 
-
-Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
-2023-05-08 21:50:23,228 ERROR org.springframework.boot.diagnostics.LoggingFailureAnalysisReporter [main] 
-
-***************************
-APPLICATION FAILED TO START
-***************************
-
-Description:
-
-Web server failed to start. Port 8081 was already in use.
-
-Action:
-
-Identify and stop the process that's listening on port 8081 or configure this application to listen on another port.
-
-2023-05-08 21:50:25,264 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [SpringApplicationShutdownHook] Closing JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 21:50:25,266 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown initiated...
-2023-05-08 21:50:25,268 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown completed.
-2023-05-08 21:50:30,593 INFO org.hibernate.validator.internal.util.Version [background-preinit] HV000001: Hibernate Validator 6.2.5.Final
-2023-05-08 21:50:30,595 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.6 on RANSFORDs-MacBook-Pro.local with PID 73221 (/Users/nanaoseijnr/Be/kdg/programming5/student_project/build/classes/java/main started by nanaoseijnr in /Users/nanaoseijnr/Be/kdg/programming5/student_project)
-2023-05-08 21:50:30,595 INFO org.springframework.boot.SpringApplication [main] The following 1 profile is active: "spring-data"
-2023-05-08 21:50:30,875 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2023-05-08 21:50:30,901 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 23 ms. Found 5 JPA repository interfaces.
-2023-05-08 21:50:31,040 INFO org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker [main] Bean 'methodSecurityConfig' of type [be.kdg.programming5.config.MethodSecurityConfig$$EnhancerBySpringCGLIB$$c737906f] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-2023-05-08 21:50:31,170 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8081 (http)
-2023-05-08 21:50:31,174 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:50:31,175 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
-2023-05-08 21:50:31,175 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
-2023-05-08 21:50:31,214 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
-2023-05-08 21:50:31,214 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 600 ms
-2023-05-08 21:50:31,283 INFO org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
-2023-05-08 21:50:31,304 INFO org.hibernate.Version [main] HHH000412: Hibernate ORM core version 5.6.11.Final
-2023-05-08 21:50:31,370 INFO org.hibernate.annotations.common.reflection.java.JavaReflectionManager [main] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
-2023-05-08 21:50:31,410 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
-2023-05-08 21:50:31,502 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
-2023-05-08 21:50:31,511 INFO org.hibernate.dialect.Dialect [main] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL82Dialect
-2023-05-08 21:50:31,866 INFO org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
-2023-05-08 21:50:31,870 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
-2023-05-08 21:50:32,499 INFO org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@50d91a0f, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@3ace65df, org.springframework.security.web.context.SecurityContextPersistenceFilter@1bcf2c64, org.springframework.security.web.header.HeaderWriterFilter@f13e0a2, org.springframework.web.filter.CorsFilter@52b6561b, org.springframework.security.web.csrf.CsrfFilter@152d2a58, org.springframework.security.web.authentication.logout.LogoutFilter@77648321, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@4b808427, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@58fbfefb, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@4fe3f9ef, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@2c86b0ea, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@7505dcab, org.springframework.security.web.session.SessionManagementFilter@32f45e15, org.springframework.security.web.access.ExceptionTranslationFilter@4c599679, org.springframework.security.web.access.intercept.AuthorizationFilter@3a225534]
-2023-05-08 21:50:32,656 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
-2023-05-08 21:50:32,665 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 8081 (http) with context path ''
-2023-05-08 21:50:32,669 INFO org.springframework.boot.StartupInfoLogger [main] Started StudentProjectApplication in 2.26 seconds (JVM running for 2.389)
+2023-05-09 00:00:08,417 INFO org.apache.juli.logging.DirectJDKLog [http-nio-8081-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-05-09 00:00:08,420 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8081-exec-1] Initializing Servlet 'dispatcherServlet'
+2023-05-09 00:00:08,434 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8081-exec-1] Completed initialization in 14 ms
+2023-05-09 00:03:22,410 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [SpringApplicationShutdownHook] Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-05-09 00:03:22,434 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown initiated...
+2023-05-09 00:03:22,438 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown completed.
+2023-05-09 00:03:27,433 INFO org.hibernate.validator.internal.util.Version [background-preinit] HV000001: Hibernate Validator 6.2.5.Final
+2023-05-09 00:03:27,436 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.6 on RANSFORDs-MacBook-Pro.local with PID 82744 (/Users/nanaoseijnr/Be/kdg/programming5/student_project/build/classes/java/main started by nanaoseijnr in /Users/nanaoseijnr/Be/kdg/programming5/student_project)
+2023-05-09 00:03:27,436 INFO org.springframework.boot.SpringApplication [main] The following 1 profile is active: "spring-data"
+2023-05-09 00:03:27,764 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-05-09 00:03:27,797 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 29 ms. Found 5 JPA repository interfaces.
+2023-05-09 00:03:27,948 INFO org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker [main] Bean 'methodSecurityConfig' of type [be.kdg.programming5.config.MethodSecurityConfig$$EnhancerBySpringCGLIB$$6ee0700e] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2023-05-09 00:03:28,095 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8081 (http)
+2023-05-09 00:03:28,101 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2023-05-09 00:03:28,101 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
+2023-05-09 00:03:28,101 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
+2023-05-09 00:03:28,144 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2023-05-09 00:03:28,144 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 688 ms
+2023-05-09 00:03:28,224 INFO org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
+2023-05-09 00:03:28,250 INFO org.hibernate.Version [main] HHH000412: Hibernate ORM core version 5.6.11.Final
+2023-05-09 00:03:28,319 INFO org.hibernate.annotations.common.reflection.java.JavaReflectionManager [main] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2023-05-09 00:03:28,371 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
+2023-05-09 00:03:28,495 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
+2023-05-09 00:03:28,504 INFO org.hibernate.dialect.Dialect [main] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL82Dialect
+2023-05-09 00:03:28,909 INFO org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2023-05-09 00:03:28,913 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-05-09 00:03:29,564 INFO org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@4d071e4b, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@2b441609, org.springframework.security.web.context.SecurityContextPersistenceFilter@76ee7301, org.springframework.security.web.header.HeaderWriterFilter@27b7e663, org.springframework.web.filter.CorsFilter@22f7bf36, org.springframework.security.web.csrf.CsrfFilter@49770ef9, org.springframework.security.web.authentication.logout.LogoutFilter@7772ec28, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@7fb46c10, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@c79915a, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@68feca3a, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@ad585fb, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@4a3404fa, org.springframework.security.web.session.SessionManagementFilter@703eead0, org.springframework.security.web.access.ExceptionTranslationFilter@29b0c169, org.springframework.security.web.access.intercept.AuthorizationFilter@3cd89c72]
+2023-05-09 00:03:29,741 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2023-05-09 00:03:29,751 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 8081 (http) with context path ''
+2023-05-09 00:03:29,756 INFO org.springframework.boot.StartupInfoLogger [main] Started StudentProjectApplication in 2.534 seconds (JVM running for 2.707)
+2023-05-09 00:03:36,079 INFO org.apache.juli.logging.DirectJDKLog [http-nio-8081-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-05-09 00:03:36,080 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8081-exec-1] Initializing Servlet 'dispatcherServlet'
+2023-05-09 00:03:36,081 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8081-exec-1] Completed initialization in 1 ms
+2023-05-09 00:04:47,044 WARN org.springframework.web.servlet.handler.AbstractHandlerExceptionResolver [http-nio-8081-exec-7] Resolved [org.springframework.web.bind.MissingServletRequestParameterException: Required request parameter 'courseId' for method parameter type long is not present]
+2023-05-09 00:07:20,207 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [SpringApplicationShutdownHook] Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-05-09 00:07:20,213 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown initiated...
+2023-05-09 00:07:20,216 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown completed.
+2023-05-09 00:07:24,329 INFO org.hibernate.validator.internal.util.Version [background-preinit] HV000001: Hibernate Validator 6.2.5.Final
+2023-05-09 00:07:24,331 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.6 on RANSFORDs-MacBook-Pro.local with PID 83012 (/Users/nanaoseijnr/Be/kdg/programming5/student_project/build/classes/java/main started by nanaoseijnr in /Users/nanaoseijnr/Be/kdg/programming5/student_project)
+2023-05-09 00:07:24,332 INFO org.springframework.boot.SpringApplication [main] The following 1 profile is active: "spring-data"
+2023-05-09 00:07:24,614 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-05-09 00:07:24,643 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 25 ms. Found 5 JPA repository interfaces.
+2023-05-09 00:07:24,788 INFO org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker [main] Bean 'methodSecurityConfig' of type [be.kdg.programming5.config.MethodSecurityConfig$$EnhancerBySpringCGLIB$$6ee0700e] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2023-05-09 00:07:24,929 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8081 (http)
+2023-05-09 00:07:24,933 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2023-05-09 00:07:24,933 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
+2023-05-09 00:07:24,933 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
+2023-05-09 00:07:24,970 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2023-05-09 00:07:24,970 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 619 ms
+2023-05-09 00:07:25,039 INFO org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
+2023-05-09 00:07:25,064 INFO org.hibernate.Version [main] HHH000412: Hibernate ORM core version 5.6.11.Final
+2023-05-09 00:07:25,131 INFO org.hibernate.annotations.common.reflection.java.JavaReflectionManager [main] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2023-05-09 00:07:25,177 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
+2023-05-09 00:07:25,268 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
+2023-05-09 00:07:25,276 INFO org.hibernate.dialect.Dialect [main] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL82Dialect
+2023-05-09 00:07:25,648 INFO org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2023-05-09 00:07:25,653 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-05-09 00:07:26,350 INFO org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@136cad3e, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@13e5b262, org.springframework.security.web.context.SecurityContextPersistenceFilter@53f1fcc2, org.springframework.security.web.header.HeaderWriterFilter@33060020, org.springframework.web.filter.CorsFilter@6500e886, org.springframework.security.web.csrf.CsrfFilter@510bd87a, org.springframework.security.web.authentication.logout.LogoutFilter@674fd531, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@16f62062, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@76980c75, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@70f3bf00, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@49770ef9, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@220e1b7b, org.springframework.security.web.session.SessionManagementFilter@a72925, org.springframework.security.web.access.ExceptionTranslationFilter@166a5659, org.springframework.security.web.access.intercept.AuthorizationFilter@3eb641a8]
+2023-05-09 00:07:26,512 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2023-05-09 00:07:26,521 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 8081 (http) with context path ''
+2023-05-09 00:07:26,525 INFO org.springframework.boot.StartupInfoLogger [main] Started StudentProjectApplication in 2.385 seconds (JVM running for 2.515)
+2023-05-09 00:07:28,650 INFO org.apache.juli.logging.DirectJDKLog [http-nio-8081-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-05-09 00:07:28,650 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8081-exec-1] Initializing Servlet 'dispatcherServlet'
+2023-05-09 00:07:28,651 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8081-exec-1] Completed initialization in 1 ms
+2023-05-09 00:13:20,300 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [SpringApplicationShutdownHook] Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-05-09 00:13:20,303 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown initiated...
+2023-05-09 00:13:20,305 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown completed.
+2023-05-09 00:13:24,347 INFO org.hibernate.validator.internal.util.Version [background-preinit] HV000001: Hibernate Validator 6.2.5.Final
+2023-05-09 00:13:24,349 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.6 on RANSFORDs-MacBook-Pro.local with PID 83415 (/Users/nanaoseijnr/Be/kdg/programming5/student_project/build/classes/java/main started by nanaoseijnr in /Users/nanaoseijnr/Be/kdg/programming5/student_project)
+2023-05-09 00:13:24,349 INFO org.springframework.boot.SpringApplication [main] The following 1 profile is active: "spring-data"
+2023-05-09 00:13:24,629 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-05-09 00:13:24,659 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 25 ms. Found 5 JPA repository interfaces.
+2023-05-09 00:13:24,806 INFO org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker [main] Bean 'methodSecurityConfig' of type [be.kdg.programming5.config.MethodSecurityConfig$$EnhancerBySpringCGLIB$$c737906f] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2023-05-09 00:13:24,942 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8081 (http)
+2023-05-09 00:13:24,947 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2023-05-09 00:13:24,948 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
+2023-05-09 00:13:24,948 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
+2023-05-09 00:13:24,988 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2023-05-09 00:13:24,988 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 622 ms
+2023-05-09 00:13:25,059 INFO org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
+2023-05-09 00:13:25,084 INFO org.hibernate.Version [main] HHH000412: Hibernate ORM core version 5.6.11.Final
+2023-05-09 00:13:25,152 INFO org.hibernate.annotations.common.reflection.java.JavaReflectionManager [main] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2023-05-09 00:13:25,197 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
+2023-05-09 00:13:25,312 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
+2023-05-09 00:13:25,320 INFO org.hibernate.dialect.Dialect [main] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL82Dialect
+2023-05-09 00:13:25,685 INFO org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2023-05-09 00:13:25,689 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-05-09 00:13:26,352 INFO org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@519e67e, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@7402bfe7, org.springframework.security.web.context.SecurityContextPersistenceFilter@78a34c47, org.springframework.security.web.header.HeaderWriterFilter@48da5106, org.springframework.web.filter.CorsFilter@1d5958d3, org.springframework.security.web.csrf.CsrfFilter@1bcf2c64, org.springframework.security.web.authentication.logout.LogoutFilter@15bcecf9, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@6277a496, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@44df834c, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@43201f84, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@2c51c756, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@6a6e410c, org.springframework.security.web.session.SessionManagementFilter@510bd87a, org.springframework.security.web.access.ExceptionTranslationFilter@9fd3b61, org.springframework.security.web.access.intercept.AuthorizationFilter@3dbb7bb]
+2023-05-09 00:13:26,524 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2023-05-09 00:13:26,534 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 8081 (http) with context path ''
+2023-05-09 00:13:26,539 INFO org.springframework.boot.StartupInfoLogger [main] Started StudentProjectApplication in 2.38 seconds (JVM running for 2.523)
+2023-05-09 00:13:35,369 INFO org.apache.juli.logging.DirectJDKLog [http-nio-8081-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-05-09 00:13:35,369 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8081-exec-1] Initializing Servlet 'dispatcherServlet'
+2023-05-09 00:13:35,370 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8081-exec-1] Completed initialization in 1 ms
+2023-05-09 00:14:22,428 INFO be.kdg.programming5.controllers.mvc.GroupController [http-nio-8081-exec-3] controller is running viewAllStudents!
+2023-05-09 00:22:24,210 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [SpringApplicationShutdownHook] Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-05-09 00:22:24,213 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown initiated...
+2023-05-09 00:22:24,214 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown completed.
+2023-05-09 00:22:28,865 INFO org.hibernate.validator.internal.util.Version [background-preinit] HV000001: Hibernate Validator 6.2.5.Final
+2023-05-09 00:22:28,868 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.6 on RANSFORDs-MacBook-Pro.local with PID 84038 (/Users/nanaoseijnr/Be/kdg/programming5/student_project/build/classes/java/main started by nanaoseijnr in /Users/nanaoseijnr/Be/kdg/programming5/student_project)
+2023-05-09 00:22:28,868 INFO org.springframework.boot.SpringApplication [main] The following 1 profile is active: "spring-data"
+2023-05-09 00:22:29,156 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-05-09 00:22:29,185 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 26 ms. Found 5 JPA repository interfaces.
+2023-05-09 00:22:29,329 INFO org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker [main] Bean 'methodSecurityConfig' of type [be.kdg.programming5.config.MethodSecurityConfig$$EnhancerBySpringCGLIB$$6ee0700e] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2023-05-09 00:22:29,470 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8081 (http)
+2023-05-09 00:22:29,475 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2023-05-09 00:22:29,475 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
+2023-05-09 00:22:29,475 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
+2023-05-09 00:22:29,515 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2023-05-09 00:22:29,516 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 629 ms
+2023-05-09 00:22:29,597 INFO org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
+2023-05-09 00:22:29,620 INFO org.hibernate.Version [main] HHH000412: Hibernate ORM core version 5.6.11.Final
+2023-05-09 00:22:29,693 INFO org.hibernate.annotations.common.reflection.java.JavaReflectionManager [main] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2023-05-09 00:22:29,737 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
+2023-05-09 00:22:29,864 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
+2023-05-09 00:22:29,873 INFO org.hibernate.dialect.Dialect [main] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL82Dialect
+2023-05-09 00:22:30,244 INFO org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2023-05-09 00:22:30,249 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-05-09 00:22:30,894 INFO org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@4c438f66, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@13087c75, org.springframework.security.web.context.SecurityContextPersistenceFilter@be9cc86, org.springframework.security.web.header.HeaderWriterFilter@8ad6d29, org.springframework.web.filter.CorsFilter@da4c5cb, org.springframework.security.web.csrf.CsrfFilter@ad585fb, org.springframework.security.web.authentication.logout.LogoutFilter@64a4739, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@2b5a04b0, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@6ba0dcba, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@8dc3019, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@34ab398b, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@1fa24e7, org.springframework.security.web.session.SessionManagementFilter@4e35a219, org.springframework.security.web.access.ExceptionTranslationFilter@6130a6f5, org.springframework.security.web.access.intercept.AuthorizationFilter@34cb1310]
+2023-05-09 00:22:31,058 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2023-05-09 00:22:31,066 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 8081 (http) with context path ''
+2023-05-09 00:22:31,071 INFO org.springframework.boot.StartupInfoLogger [main] Started StudentProjectApplication in 2.4 seconds (JVM running for 2.585)
+2023-05-09 00:22:34,041 INFO org.apache.juli.logging.DirectJDKLog [http-nio-8081-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-05-09 00:22:34,042 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8081-exec-1] Initializing Servlet 'dispatcherServlet'
+2023-05-09 00:22:34,043 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8081-exec-1] Completed initialization in 1 ms
+2023-05-09 00:24:19,008 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [SpringApplicationShutdownHook] Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-05-09 00:24:19,012 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown initiated...
+2023-05-09 00:24:19,015 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown completed.
+2023-05-09 00:24:23,064 INFO org.hibernate.validator.internal.util.Version [background-preinit] HV000001: Hibernate Validator 6.2.5.Final
+2023-05-09 00:24:23,066 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.6 on RANSFORDs-MacBook-Pro.local with PID 84203 (/Users/nanaoseijnr/Be/kdg/programming5/student_project/build/classes/java/main started by nanaoseijnr in /Users/nanaoseijnr/Be/kdg/programming5/student_project)
+2023-05-09 00:24:23,066 INFO org.springframework.boot.SpringApplication [main] The following 1 profile is active: "spring-data"
+2023-05-09 00:24:23,360 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-05-09 00:24:23,390 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 26 ms. Found 5 JPA repository interfaces.
+2023-05-09 00:24:23,544 INFO org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker [main] Bean 'methodSecurityConfig' of type [be.kdg.programming5.config.MethodSecurityConfig$$EnhancerBySpringCGLIB$$15bfd6d4] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2023-05-09 00:24:23,680 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8081 (http)
+2023-05-09 00:24:23,685 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2023-05-09 00:24:23,685 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
+2023-05-09 00:24:23,685 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
+2023-05-09 00:24:23,727 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2023-05-09 00:24:23,727 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 642 ms
+2023-05-09 00:24:23,801 INFO org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
+2023-05-09 00:24:23,826 INFO org.hibernate.Version [main] HHH000412: Hibernate ORM core version 5.6.11.Final
+2023-05-09 00:24:23,898 INFO org.hibernate.annotations.common.reflection.java.JavaReflectionManager [main] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2023-05-09 00:24:23,942 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
+2023-05-09 00:24:24,033 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
+2023-05-09 00:24:24,042 INFO org.hibernate.dialect.Dialect [main] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL82Dialect
+2023-05-09 00:24:24,408 INFO org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2023-05-09 00:24:24,412 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-05-09 00:24:25,051 INFO org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@5923210, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@70dd79f7, org.springframework.security.web.context.SecurityContextPersistenceFilter@1b120d48, org.springframework.security.web.header.HeaderWriterFilter@796613b7, org.springframework.web.filter.CorsFilter@4ee19768, org.springframework.security.web.csrf.CsrfFilter@32e7df65, org.springframework.security.web.authentication.logout.LogoutFilter@430db481, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@50e4d8cd, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@3fb0d9de, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@14ee143a, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@78324e97, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@8113ea7, org.springframework.security.web.session.SessionManagementFilter@44df834c, org.springframework.security.web.access.ExceptionTranslationFilter@539bb233, org.springframework.security.web.access.intercept.AuthorizationFilter@4280b20b]
+2023-05-09 00:24:25,235 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2023-05-09 00:24:25,245 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 8081 (http) with context path ''
+2023-05-09 00:24:25,249 INFO org.springframework.boot.StartupInfoLogger [main] Started StudentProjectApplication in 2.375 seconds (JVM running for 2.511)
+2023-05-09 00:24:26,759 INFO org.apache.juli.logging.DirectJDKLog [http-nio-8081-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-05-09 00:24:26,760 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8081-exec-1] Initializing Servlet 'dispatcherServlet'
+2023-05-09 00:24:26,761 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8081-exec-1] Completed initialization in 1 ms
+2023-05-09 01:06:27,016 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [SpringApplicationShutdownHook] Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-05-09 01:06:27,026 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown initiated...
+2023-05-09 01:06:27,028 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown completed.
+2023-05-09 01:06:31,157 INFO org.hibernate.validator.internal.util.Version [background-preinit] HV000001: Hibernate Validator 6.2.5.Final
+2023-05-09 01:06:31,160 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.6 on RANSFORDs-MacBook-Pro.local with PID 86957 (/Users/nanaoseijnr/Be/kdg/programming5/student_project/build/classes/java/main started by nanaoseijnr in /Users/nanaoseijnr/Be/kdg/programming5/student_project)
+2023-05-09 01:06:31,160 INFO org.springframework.boot.SpringApplication [main] The following 1 profile is active: "spring-data"
+2023-05-09 01:06:31,483 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-05-09 01:06:31,516 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 28 ms. Found 5 JPA repository interfaces.
+2023-05-09 01:06:31,666 INFO org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker [main] Bean 'methodSecurityConfig' of type [be.kdg.programming5.config.MethodSecurityConfig$$EnhancerBySpringCGLIB$$6ee0700e] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2023-05-09 01:06:31,817 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8081 (http)
+2023-05-09 01:06:31,823 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2023-05-09 01:06:31,823 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
+2023-05-09 01:06:31,823 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
+2023-05-09 01:06:31,873 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2023-05-09 01:06:31,874 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 694 ms
+2023-05-09 01:06:31,955 INFO org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
+2023-05-09 01:06:31,984 INFO org.hibernate.Version [main] HHH000412: Hibernate ORM core version 5.6.11.Final
+2023-05-09 01:06:32,063 INFO org.hibernate.annotations.common.reflection.java.JavaReflectionManager [main] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2023-05-09 01:06:32,111 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
+2023-05-09 01:06:32,207 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
+2023-05-09 01:06:32,216 INFO org.hibernate.dialect.Dialect [main] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL82Dialect
+2023-05-09 01:06:32,602 INFO org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2023-05-09 01:06:32,606 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-05-09 01:06:33,268 INFO org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@6a6e410c, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@200e6029, org.springframework.security.web.context.SecurityContextPersistenceFilter@33060020, org.springframework.security.web.header.HeaderWriterFilter@32e7df65, org.springframework.web.filter.CorsFilter@41120e48, org.springframework.security.web.csrf.CsrfFilter@72c175f1, org.springframework.security.web.authentication.logout.LogoutFilter@29b0c169, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@5a95aaae, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@71817f66, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@a72925, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@4feaa4b8, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@165a5979, org.springframework.security.web.session.SessionManagementFilter@45964b9e, org.springframework.security.web.access.ExceptionTranslationFilter@58fbfefb, org.springframework.security.web.access.intercept.AuthorizationFilter@42db3ff]
+2023-05-09 01:06:33,424 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2023-05-09 01:06:33,433 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 8081 (http) with context path ''
+2023-05-09 01:06:33,438 INFO org.springframework.boot.StartupInfoLogger [main] Started StudentProjectApplication in 2.484 seconds (JVM running for 2.656)
+2023-05-09 01:09:49,362 INFO org.apache.juli.logging.DirectJDKLog [http-nio-8081-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-05-09 01:09:49,362 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8081-exec-1] Initializing Servlet 'dispatcherServlet'
+2023-05-09 01:09:49,371 INFO org.springframework.web.servlet.FrameworkServlet [http-nio-8081-exec-1] Completed initialization in 9 ms
+2023-05-09 01:36:00,748 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [SpringApplicationShutdownHook] Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-05-09 01:36:00,751 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown initiated...
+2023-05-09 01:36:00,752 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown completed.
+2023-05-09 01:36:05,257 INFO org.hibernate.validator.internal.util.Version [background-preinit] HV000001: Hibernate Validator 6.2.5.Final
+2023-05-09 01:36:05,259 INFO org.springframework.boot.StartupInfoLogger [main] Starting StudentProjectApplication using Java 17.0.6 on RANSFORDs-MacBook-Pro.local with PID 89107 (/Users/nanaoseijnr/Be/kdg/programming5/student_project/build/classes/java/main started by nanaoseijnr in /Users/nanaoseijnr/Be/kdg/programming5/student_project)
+2023-05-09 01:36:05,260 INFO org.springframework.boot.SpringApplication [main] The following 1 profile is active: "spring-data"
+2023-05-09 01:36:05,559 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2023-05-09 01:36:05,588 INFO org.springframework.data.repository.config.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 25 ms. Found 5 JPA repository interfaces.
+2023-05-09 01:36:05,745 INFO org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker [main] Bean 'methodSecurityConfig' of type [be.kdg.programming5.config.MethodSecurityConfig$$EnhancerBySpringCGLIB$$6ee0700e] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2023-05-09 01:36:05,890 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat initialized with port(s): 8081 (http)
+2023-05-09 01:36:05,896 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8081"]
+2023-05-09 01:36:05,896 INFO org.apache.juli.logging.DirectJDKLog [main] Starting service [Tomcat]
+2023-05-09 01:36:05,896 INFO org.apache.juli.logging.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/9.0.65]
+2023-05-09 01:36:05,939 INFO org.apache.juli.logging.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2023-05-09 01:36:05,939 INFO org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 660 ms
+2023-05-09 01:36:06,016 INFO org.hibernate.jpa.internal.util.LogHelper [main] HHH000204: Processing PersistenceUnitInfo [name: default]
+2023-05-09 01:36:06,041 INFO org.hibernate.Version [main] HHH000412: Hibernate ORM core version 5.6.11.Final
+2023-05-09 01:36:06,109 INFO org.hibernate.annotations.common.reflection.java.JavaReflectionManager [main] HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2023-05-09 01:36:06,159 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Starting...
+2023-05-09 01:36:06,267 INFO com.zaxxer.hikari.HikariDataSource [main] HikariPool-1 - Start completed.
+2023-05-09 01:36:06,276 INFO org.hibernate.dialect.Dialect [main] HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL82Dialect
+2023-05-09 01:36:06,647 INFO org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator [main] HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2023-05-09 01:36:06,651 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [main] Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-05-09 01:36:07,306 INFO org.springframework.security.web.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@136cad3e, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@13e5b262, org.springframework.security.web.context.SecurityContextPersistenceFilter@53f1fcc2, org.springframework.security.web.header.HeaderWriterFilter@33060020, org.springframework.web.filter.CorsFilter@6500e886, org.springframework.security.web.csrf.CsrfFilter@510bd87a, org.springframework.security.web.authentication.logout.LogoutFilter@674fd531, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@16f62062, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@76980c75, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@70f3bf00, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@49770ef9, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@220e1b7b, org.springframework.security.web.session.SessionManagementFilter@a72925, org.springframework.security.web.access.ExceptionTranslationFilter@166a5659, org.springframework.security.web.access.intercept.AuthorizationFilter@3eb641a8]
+2023-05-09 01:36:07,468 INFO org.apache.juli.logging.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8081"]
+2023-05-09 01:36:07,477 INFO org.springframework.boot.web.embedded.tomcat.TomcatWebServer [main] Tomcat started on port(s): 8081 (http) with context path ''
+2023-05-09 01:36:07,482 INFO org.springframework.boot.StartupInfoLogger [main] Started StudentProjectApplication in 2.431 seconds (JVM running for 2.605)

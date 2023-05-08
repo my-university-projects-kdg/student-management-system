@@ -22,7 +22,7 @@ public class WebSecurityConfig {
                 .authenticationEntryPoint(httpStatusEntryPoint())
                 .and()
                 .csrf()
-                .ignoringAntMatchers("/courses")
+                .ignoringAntMatchers("/api/courses" ,"/api/courses/search") //this is being ignored to test the client
                 .csrfTokenRepository(CookieCsrfTokenRepository.withHttpOnlyFalse())
                 .and()
                 .cors()
@@ -30,9 +30,9 @@ public class WebSecurityConfig {
                 .authorizeHttpRequests(
                         auths ->
                                 auths
-                                        .antMatchers("/register", ",/css/**", "/js/**", "/webjars/**").permitAll()
-                                        .antMatchers("/", "/courses", "/groups", "/register")
-                                        .permitAll()
+                                        .antMatchers("/register", "/css/**", "/js/**", "/webjars/**").permitAll()
+                                        .antMatchers("/", "/courses", "/groups", "/register").permitAll()
+                                        .antMatchers("/api/courses" ,"api/course/search").permitAll() //this is being permitted to test the client
                                         .anyRequest()
                                         .authenticated())
                 .formLogin()
@@ -54,7 +54,7 @@ public class WebSecurityConfig {
             @Override
             public void addCorsMappings(CorsRegistry registry) {
                 registry.addMapping("/api/**")
-                        .allowedOrigins("http://localhost:9000");
+                        .allowedOrigins("http://localhost:8080");
             }
         };
     }

@@ -15,6 +15,7 @@
 
     <thymeleaf sec:authorize="isAuthenticated()" th:fragment="meta_script" th:remove="tag">
         <script type="module" th:src="@{/js/bundle-delete_object.js}" defer></script>
+        <script type="module" th:src="@{/js/bundle-search_objects.js}" defer></script>
     </thymeleaf>
 
 </head>

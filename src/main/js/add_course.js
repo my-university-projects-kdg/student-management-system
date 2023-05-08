@@ -2,7 +2,7 @@
  * @type {HTMLFormElement}
  */
 import {csrfToken, countdown, responseStatus} from "./lib.js";
-import {getCsrfObject} from "./csrf.js";
+import {getCsrfObject} from "./modules/csrf.js";
 
 
 const form = document.getElementById("addCourseForm");
