@@ -1,4 +1,4 @@
-import {csrfToken} from "../lib.js";
+import {csrfToken} from "./lib.js";
 
 const disEnrolledStudentBtn = document.querySelector('#dis-enroll')
 const leaveGroupBtn = document.querySelector('#leave-group')

@@ -3,17 +3,14 @@
 <head>
     <title>History</title>
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
-    <link type="text/css" rel="stylesheet" th:href="@{css/bootstrap.min.css}"/>
+
     <meta charset="UTF-8">
-    <link rel="stylesheet" th:href="@{/css/style.css}">
-    <link rel="stylesheet" th:href="@{/webjars/bootstrap/css/bootstrap.min.css}"/>
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-    <script defer th:src="@{/webjars/bootstrap/js/bootstrap.bundle.min.js}">
-    </script>
+    <thymeleaf th:replace="~{fragments/includes :: meta_script_link}"></thymeleaf>
+    <thymeleaf th:replace="~{fragments/includes :: meta_script}"></thymeleaf>
 </head>
 <body>
 <header>
-    <div th:replace="~{fragments/fragment::my-nav}"></div>
+    <div th:replace="~{fragments/includes::my-nav}"></div>
 </header>
 <div class="container-fluid w-75">
 
@@ -34,6 +31,6 @@
         </tbody>
     </table>
 </div>
-<footer class="blockquote-footer" th:insert="~{fragments/fragment::footer} "></footer>
+<footer class="blockquote-footer" th:insert="~{fragments/includes::footer} "></footer>
 </body>
 </html>

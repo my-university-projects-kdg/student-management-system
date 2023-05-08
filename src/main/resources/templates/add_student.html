@@ -2,15 +2,15 @@
 <html xmlns:th="http://www.thymeleaf.org" lang="">
 <head>
     <title>Add student</title>
-    <thymeleaf th:replace="~{fragments/fragment :: meta_script_link}"></thymeleaf>
-    <script type="module" src="/js/students/add_student.js" defer></script>
-    <script type="module" src="/js/students/student_form_validations.js" defer></script>
+    <thymeleaf th:replace="~{fragments/includes :: meta_script_link}"></thymeleaf>
+    <script type="module" src="/js/bundle-add_student.js" defer></script>
+    <script type="module" src="/js/bundle-student_form_validations.js" defer></script>
 
 </head>
 <body>
 
 
-<div th:replace="~{fragments/fragment::my-nav}"></div>
+<div th:replace="~{fragments/includes::my-nav}"></div>
 <div class="container">
     <section>
         <div class="row d-flex justify-content-center align-items-center">
@@ -112,6 +112,6 @@
         </div>
     </section>
 </div>
-<footer class="blockquote-footer" th:insert="~{fragments/fragment::footer} "></footer>
+<footer class="blockquote-footer" th:insert="~{fragments/includes::footer} "></footer>
 </body>
 </html>

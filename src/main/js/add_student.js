@@ -1,4 +1,4 @@
-import {countdown, csrfToken} from '../lib.js';
+import {countdown, csrfToken} from './lib.js';
 
 const firstname = document.getElementById('firstname')
 const lastname = document.getElementById('lastname')

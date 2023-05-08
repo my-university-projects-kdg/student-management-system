@@ -1,4 +1,4 @@
-import {csrfToken, getCookieValue} from "../lib.js";
+import {csrfToken, getCookieValue} from "./lib.js";
 
 const editButtons = document.querySelectorAll('.edit-button');
 editButtons.forEach(editButton => {

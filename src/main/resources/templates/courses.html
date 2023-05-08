@@ -3,16 +3,16 @@
       xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
 <head>
     <title>Courses</title>
-    <thymeleaf th:replace="~{fragments/fragment :: meta_script_link}"></thymeleaf>
-    <thymeleaf th:replace="~{fragments/fragment :: meta_script}"></thymeleaf>
-    <script type="module" src="/js/course/courses.js" defer></script>
-    <script type="module" src="/js/course/edit_course.js" defer></script>
-    <script type="module" src="/js/course/removeStudentFromCourse.js" defer></script>
+    <thymeleaf th:replace="~{fragments/includes :: meta_script_link}"></thymeleaf>
+    <thymeleaf th:replace="~{fragments/includes :: meta_script}"></thymeleaf>
+    <script type="module" src="/js/bundle-courses.js" defer></script>
+    <script type="module" src="/js/bundle-edit_course.js" defer></script>
+    <script type="module" src="/js/bundle-removeStudentFromCourse.js" defer></script>
 </head>
 <body>
 
 <header>
-    <div th:replace="~{fragments/fragment::my-nav}"></div>
+    <div th:replace="~{fragments/includes::my-nav}"></div>
 </header>
 <main>
     <div class="container">
@@ -101,6 +101,6 @@
         </div>
     </div>
 </main>
-<footer class="blockquote-footer" th:insert="~{fragments/fragment::footer} "></footer>
+<footer class="blockquote-footer" th:insert="~{fragments/includes::footer} "></footer>
 </body>
 </html>

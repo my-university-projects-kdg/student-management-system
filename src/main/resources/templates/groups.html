@@ -3,13 +3,13 @@
       xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
 <head>
     <title>Groups</title>
-    <thymeleaf th:replace="~{fragments/fragment :: meta_script_link}"></thymeleaf>
-    <thymeleaf th:replace="~{fragments/fragment :: meta_script}"></thymeleaf>
+    <thymeleaf th:replace="~{fragments/includes :: meta_script_link}"></thymeleaf>
+    <thymeleaf th:replace="~{fragments/includes :: meta_script}"></thymeleaf>
 </head>
 <body>
 
 <header>
-    <div th:replace="~{fragments/fragment::my-nav}"></div>
+    <div th:replace="~{fragments/includes::my-nav}"></div>
 
 
 </header>
@@ -77,7 +77,7 @@
             </div>
         </div>
     </div>
-<footer class="blockquote-footer" th:insert="~{fragments/fragment::footer} "></footer>
+<footer class="blockquote-footer" th:insert="~{fragments/includes::footer} "></footer>
 
 
 </body>

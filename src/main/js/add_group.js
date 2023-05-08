@@ -1,7 +1,7 @@
 /**
  * @type {HTMLFormElement}
  */
-import {csrfToken, responseStatus} from "../lib.js";
+import {csrfToken, responseStatus} from "./lib.js";
 
 const form = document.getElementById("addGroupForm");
 const groupNameInput = document.getElementById("group_name");

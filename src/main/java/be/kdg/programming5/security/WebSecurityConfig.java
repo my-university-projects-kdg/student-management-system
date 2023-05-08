@@ -22,6 +22,7 @@ public class WebSecurityConfig {
                 .authenticationEntryPoint(httpStatusEntryPoint())
                 .and()
                 .csrf()
+                .ignoringAntMatchers("/courses")
                 .csrfTokenRepository(CookieCsrfTokenRepository.withHttpOnlyFalse())
                 .and()
                 .cors()

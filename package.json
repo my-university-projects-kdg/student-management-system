@@ -1,0 +1,36 @@
+{
+  "name": "student_project",
+  "author": "Ransford Addai",
+  "license": "MIT",
+  "version": "0.1.0",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://gitlab.com/kdg-ti/programming-5/projects-22-23/ransford.addai/programming-5.git"
+  },
+  "dependencies": {
+    "@popperjs/core": "^2.11.7",
+    "bootstrap": "^5.2.3"
+  },
+  "devDependencies": {
+    "css-loader": "^6.7.3",
+    "eslint": "^8.39.0",
+    "eslint-config-airbnb-base": "^15.0.0",
+    "eslint-plugin-import": "^2.27.5",
+    "mini-css-extract-plugin": "^2.7.5",
+    "sass": "^1.62.1",
+    "sass-loader": "^13.2.2",
+    "webpack": "^5.80.0",
+    "webpack-cli": "^5.0.2",
+    "bootstrap-icons": "^1.10.5"
+  },
+  "scripts": {
+    "build": "webpack"
+  },
+  "description": "*This is a progressing project made for Admins and Admin Trainees to control and manage students*",
+  "bugs": {
+    "url": "https://gitlab.com/kdg-ti/programming-5/projects-22-23/ransford.addai/programming-5/issues"
+  },
+  "homepage": "https://gitlab.com/kdg-ti/programming-5/projects-22-23/ransford.addai/programming-5#readme",
+  "main": "webpack.config.js"
+}

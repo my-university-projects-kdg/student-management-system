@@ -4,15 +4,15 @@
 
 <head>
     <title>Students</title>
-    <thymeleaf th:replace="~{fragments/fragment :: meta_script_link}"></thymeleaf>
-    <thymeleaf th:replace="~{fragments/fragment :: meta_script}"></thymeleaf>
-    <script type="module" src="/js/students/addStudentsToCourse.js" defer></script>
+    <thymeleaf th:replace="~{fragments/includes :: meta_script_link}"></thymeleaf>
+    <thymeleaf th:replace="~{fragments/includes :: meta_script}"></thymeleaf>
+    <script type="module" src="/js/bundle-addStudentsToCourse.js" defer></script>
 
 </head>
 <body>
 
 <header>
-    <div th:replace="~{fragments/fragment::my-nav}"></div>
+    <div th:replace="~{fragments/includes::my-nav}"></div>
 </header>
 <main>
     <div class="container">
@@ -74,6 +74,6 @@
         </div>
     </div>
 </main>
-<footer class="blockquote-footer" th:insert="~{fragments/fragment::footer} "></footer>
+<footer class="blockquote-footer" th:insert="~{fragments/includes::footer} "></footer>
 </body>
 </html>

@@ -4,13 +4,10 @@
     <meta charset="ISO-8859-1">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Add new Student</title>
-    <link rel="stylesheet" href="/css/style.css">
-    <link rel="stylesheet" th:href="@{/webjars/bootstrap/css/bootstrap.min.css}"/>
-    <script defer th:src="@{/webjars/bootstrap/js/bootstrap.bundle.min.js}">
-    </script>
-
+    <thymeleaf th:replace="~{fragments/includes :: meta_script_link}"></thymeleaf>
+    <thymeleaf th:replace="~{fragments/includes :: meta_script}"></thymeleaf>
 <body>
-<div th:replace="~{fragments/fragment::my-nav}"></div>
+<div th:replace="~{fragments/includes::my-nav}"></div>
 
 <div class="container ">
 
@@ -161,6 +158,6 @@
 </div>
 
 
-<footer class="blockquote-footer" th:insert="~{fragments/fragment::footer} "></footer>
+<footer class="blockquote-footer" th:insert="~{fragments/includes::footer} "></footer>
 </body>
 </html>

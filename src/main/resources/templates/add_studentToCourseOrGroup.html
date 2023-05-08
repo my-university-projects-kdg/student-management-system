@@ -6,12 +6,12 @@
 
 <head>
     <title>Enroll Course</title>
-    <thymeleaf th:replace="~{fragments/fragment :: meta_script_link}"></thymeleaf>
-    <script type="module" src="/js/students/removeStudentFromGroupOrCourse.js" defer></script>
+    <thymeleaf th:replace="~{fragments/includes :: meta_script_link}"></thymeleaf>
+    <script type="module" src="/js/bundle-removeStudentFromGroupOrCourse.js" defer></script>
 
 </head>
 <body>
-<div th:replace="~{fragments/fragment::my-nav}"></div>
+<div th:replace="~{fragments/includes::my-nav}"></div>
 
 <div class="container">
 
@@ -112,6 +112,6 @@
 
     </div>
 </div>
-<footer class="blockquote-footer" th:insert="~{fragments/fragment::footer} "></footer>
+<footer class="blockquote-footer" th:insert="~{fragments/includes::footer} "></footer>
 </body>
 </html>

@@ -4,14 +4,14 @@
       lang="en">
 <head>
     <title>Add Course</title>
-    <thymeleaf th:replace="~{fragments/fragment :: meta_script_link}"></thymeleaf>
-    <script type="module" src="/js/course/add_course.js" defer></script>
+    <thymeleaf th:replace="~{fragments/includes :: meta_script_link}"></thymeleaf>
+    <script type="module" src="/js/bundle-add_course.js" defer></script>
 
 </head>
 <body>
 
 <header>
-    <div th:replace="~{fragments/fragment::my-nav}"></div>
+    <div th:replace="~{fragments/includes::my-nav}"></div>
 </header>
 <main>
 
@@ -45,6 +45,6 @@
     </div>
 
 </main>
-<footer class="blockquote-footer" th:insert="~{fragments/fragment::footer} "></footer>
+<footer class="blockquote-footer" th:insert="~{fragments/includes::footer} "></footer>
 </body>
 </html>

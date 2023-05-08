@@ -1,7 +1,8 @@
 /**
  * @type {HTMLFormElement}
  */
-import {csrfToken, countdown, responseStatus} from "../lib.js";
+import {csrfToken, countdown, responseStatus} from "./lib.js";
+import {getCsrfObject} from "./csrf.js";
 
 
 const form = document.getElementById("addCourseForm");
@@ -19,7 +20,8 @@ function submitForm() {
             method: "POST", headers: {
                 'Accept': 'application/json',
                 'Content-Type': 'application/json',
-                'X-XSRF-TOKEN': csrfToken
+                // 'X-XSRF-TOKEN': csrfToken
+                ...getCsrfObject()
             },
             body: JSON.stringify({
                 "name": courseNameInput.value,
