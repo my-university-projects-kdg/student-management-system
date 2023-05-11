@@ -1,4 +1,4 @@
-import {csrfToken, getCookieValue} from "./lib.js";
+import {csrfToken} from "./modules/csrf.js";
 
 const editButtons = document.querySelectorAll('.edit-button');
 editButtons.forEach(editButton => {
@@ -43,7 +43,7 @@ function handleEditClick(event) {
             headers: {
                 'Accept': 'application/json',
                 'Content-Type': 'application/json',
-                'X-XSRF-TOKEN': csrfToken
+                ...csrfToken
 
             },
             body: JSON.stringify({"name": nameCell.textContent, "description": descriptionCell.textContent})

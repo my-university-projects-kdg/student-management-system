@@ -1,8 +1,9 @@
 /**
  * @type {HTMLFormElement}
  */
-import {csrfToken, countdown, responseStatus} from "./lib.js";
-import {getCsrfObject} from "./modules/csrf.js";
+import {countdown, responseStatus} from "./lib.js";
+import {csrfToken} from "./modules/csrf.js";
+import {handleRequest} from "./modules/handle_request.js";
 
 
 const form = document.getElementById("addCourseForm");
@@ -10,7 +11,17 @@ const courseNameInput = document.getElementById("courseName");
 const courseDescriptionInput = document.getElementById("courseDescription");
 const submitButton = document.querySelector("#addCourseForm >div > button");
 const successMessage = document.getElementById("successMessage");
+
+const data = {
+    "name": courseNameInput.value,
+    "description": courseDescriptionInput.value
+}
+const url = `/api/courses`
+const method = "POST"
+
+
 submitButton.addEventListener("click", submitForm);
+
 
 function submitForm() {
     const formIsValid = form.checkValidity();
@@ -20,8 +31,7 @@ function submitForm() {
             method: "POST", headers: {
                 'Accept': 'application/json',
                 'Content-Type': 'application/json',
-                // 'X-XSRF-TOKEN': csrfToken
-                ...getCsrfObject()
+                ...csrfToken()
             },
             body: JSON.stringify({
                 "name": courseNameInput.value,
@@ -34,4 +44,3 @@ function submitForm() {
         });
     }
 }
-

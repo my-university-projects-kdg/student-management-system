@@ -1,3 +1,5 @@
+import {csrfToken} from "./modules/csrf.js";
+
 export const deleteButtons = document.querySelectorAll('.delete-button');
 
 for (const deleteButton of deleteButtons) {
@@ -11,7 +13,8 @@ export function deleteClicked(event) {
     const id = +tableRowId.substring(tableRowId.indexOf('_') + 1);
 
     fetch(`/api${window.location.pathname}/${id}`, {
-        method: 'DELETE'
+        method: 'DELETE',
+        ...csrfToken
     })
         .then(handleDeletionResponse)
 }

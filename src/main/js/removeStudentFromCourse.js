@@ -1,3 +1,5 @@
+import {csrfToken} from "./modules/csrf.js";
+
 export const handleDisEnrolledBtnClicked = () => {
     const dis_enrollButtons = document.querySelectorAll("#dis-enroll");
     dis_enrollButtons.forEach(btn => {
@@ -15,7 +17,8 @@ export function removeStudentFromCourse(event) {
     fetch(`/api/courses/${courseId}/students/${studentId}`, {
         method: "DELETE",
         headers: {
-            Accept: "application/json"
+            Accept: "application/json",
+                ...csrfToken()
         }
     })
         .then(response => {

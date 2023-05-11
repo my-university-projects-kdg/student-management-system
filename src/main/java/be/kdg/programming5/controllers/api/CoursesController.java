@@ -58,7 +58,6 @@ public class CoursesController {
         if (courses.isEmpty()) {
             return new ResponseEntity<>(HttpStatus.NO_CONTENT);
         } else {
-            System.out.println(courses);
             return new ResponseEntity<>(courses.stream().map(course -> new CourseDto(course.getId(),
                             course.getName(), course.getDescription(), course.getRegistrationDate(),
                             course.getStudents().stream().map(student ->
@@ -150,3 +149,5 @@ public class CoursesController {
         }
     }
 }
+
+

@@ -1,4 +1,4 @@
-import {csrfToken} from "./lib.js";
+import {csrfToken} from "./modules/csrf.js";
 
 const disEnrolledStudentBtn = document.querySelector('#dis-enroll')
 const leaveGroupBtn = document.querySelector('#leave-group')
@@ -28,7 +28,8 @@ const removeStudentGroupOrCourse = (studentId, courseIdOrGroupId, isCourse) => {
     fetch(url, {
         method: "DELETE",
         headers: {
-            Accept: "application/json"
+            Accept: "application/json",
+            ...csrfToken()
         }
     })
         .then(response => {
@@ -77,7 +78,7 @@ const updateStudentGroup = (studentId) => {
     fetch(`/api/students/${studentId}/group`, {
         headers: {
             'Accept': "application/json",
-            'X-XSRF-TOKEN': csrfToken
+            ...csrfToken
         }
     })
         .then(response => {

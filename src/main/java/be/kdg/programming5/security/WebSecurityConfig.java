@@ -22,7 +22,7 @@ public class WebSecurityConfig {
                 .authenticationEntryPoint(httpStatusEntryPoint())
                 .and()
                 .csrf()
-                .ignoringAntMatchers("/api/courses" ,"/api/courses/search") //this is being ignored to test the client
+                .ignoringAntMatchers("/api/courses/add") //this is being ignored to test the client
                 .csrfTokenRepository(CookieCsrfTokenRepository.withHttpOnlyFalse())
                 .and()
                 .cors()
@@ -30,11 +30,12 @@ public class WebSecurityConfig {
                 .authorizeHttpRequests(
                         auths ->
                                 auths
-                                        .antMatchers("/register", "/css/**", "/js/**", "/webjars/**").permitAll()
+                                        .antMatchers("/register", "/css/**", "/js/**", "/webjars/**" ,"#").permitAll()
                                         .antMatchers("/", "/courses", "/groups", "/register").permitAll()
-                                        .antMatchers("/api/courses" ,"api/course/search").permitAll() //this is being permitted to test the client
+                                        .antMatchers("/api/courses/add", "/api/courses/search").permitAll()//this is being permitted to test the client
                                         .anyRequest()
-                                        .authenticated())
+                                        .authenticated()
+                )
                 .formLogin()
                 .loginPage("/login")
                 .permitAll()

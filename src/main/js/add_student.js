@@ -1,4 +1,4 @@
-import {countdown, csrfToken} from './lib.js';
+import {csrfToken} from "./modules/csrf.js";
 
 const firstname = document.getElementById('firstname')
 const lastname = document.getElementById('lastname')
@@ -15,7 +15,6 @@ submit_button.addEventListener('click', submitForm);
 const gender = document.getElementById('gender')
 
 
-
 function submitForm() {
     const formIsValid = form.checkValidity();
     form.classList.add('was-validated');
@@ -26,7 +25,7 @@ function submitForm() {
             headers: {
                 'Accept': 'application/json',
                 'Content-Type': 'application/json',
-                'X-XSRF-TOKEN': csrfToken
+                ...csrfToken
             },
             body: JSON.stringify({
                 'firstName': firstname.value,

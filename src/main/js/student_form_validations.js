@@ -1,7 +1,5 @@
 // Select all form inputs
 const formInputs = document.querySelectorAll('input, select');
-
-// Loop through each input
 formInputs.forEach(input => {
     // Add event listener for input blur
     input.addEventListener('blur', () => {

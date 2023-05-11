@@ -1,4 +1,5 @@
 import {handleDisEnrolledBtnClicked} from "./removeStudentFromCourse.js";
+import {csrfToken} from "./modules/csrf.js";
 
 const allRows = document.querySelectorAll("#coursesTable tbody tr");
 const studentPerCourseAside = document.querySelector("aside");
@@ -31,7 +32,8 @@ function fetchStudentsPerCourse(rowId) {
 
     fetch(`/api/courses/${courseId}`, {
         headers: {
-            Accept: "application/json"
+            Accept: "application/json",
+            ...csrfToken
         }
     })
         .then(handleCourseResponse)

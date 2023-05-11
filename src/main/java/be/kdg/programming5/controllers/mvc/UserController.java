@@ -68,6 +68,6 @@ public class UserController {
             request.login(registrationViewModel.getUsername(), registrationViewModel.getPassword());
             return "redirect:/";
         }
-        return "register" ;
+        return "register";
     }
 }

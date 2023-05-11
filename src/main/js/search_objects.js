@@ -1,4 +1,4 @@
-import {csrfToken} from "./lib.js";
+import {csrfToken} from "./modules/csrf.js";
 
 const searchInput = document.getElementById("searchValue");
 const allRows = document.querySelectorAll("tbody tr");
@@ -9,7 +9,7 @@ searchInput.addEventListener("input", () => {
         fetch(`/api${window.location.pathname}/search?searchValue=${searchTerm}`, {
             headers: {
                 Accept: "application/json",
-                ...csrfToken
+                ...csrfToken()
             }
         })
             .then(response => {
