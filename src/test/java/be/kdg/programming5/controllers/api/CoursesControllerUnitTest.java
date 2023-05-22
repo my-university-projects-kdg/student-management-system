@@ -26,52 +26,52 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 class CoursesControllerUnitTest {
 
     @MockBean
-    private CourseService sut;
+    private CourseService courseService;
     @Autowired
     private MockMvc mockMvc;
 
     @Test
     public void deleteCourseByIdShouldReturnNotFoundForNonExistingCourse() throws Exception {
         // Arrange - given
-        given(sut.getCourseById(anyLong())).willReturn(null);
+        given(courseService.getCourseById(anyLong())).willReturn(null);
 
         // Act - when
         mockMvc.perform(delete("/api/courses/{courseId}", 1L)
                         .with(csrf()))
                 // Assert - then
                 .andExpect(status().isNotFound());
-        verify(sut, times(1)).getCourseById(anyLong());
-        verify(sut, times(0)).deleteCourseById(anyLong());
+        verify(courseService, times(1)).getCourseById(anyLong());
+        verify(courseService, times(0)).deleteCourseById(anyLong());
     }
 
     @Test
     public void deleteCourseByIdShouldReturnNoContentForExistingCourse() throws Exception {
         // Arrange - given
         var course = new Course("Delete Course", "Introduction to deleting course");
-        given(sut.getCourseById(anyLong())).willReturn(course);
+        given(courseService.getCourseById(anyLong())).willReturn(course);
 
         // Act - when
         mockMvc.perform(delete("/api/courses/{courseId}", 1L)
                         .with(csrf()))
                 // Assert - then
                 .andExpect(status().isNoContent());
-        verify(sut, times(1)).getCourseById(anyLong());
-        verify(sut, times(1)).deleteCourseById(anyLong());
+        verify(courseService, times(1)).getCourseById(anyLong());
+        verify(courseService, times(1)).deleteCourseById(anyLong());
     }
     @Test
     @WithMockUser(username = "bob_smith")
     public void deleteCourseByIdShouldFailedWithoutAdminRole() throws Exception {
         // Arrange - given
         var course = new Course("Delete Course", "Introduction to deleting course");
-        given(sut.getCourseById(anyLong())).willReturn(course);
+        given(courseService.getCourseById(anyLong())).willReturn(course);
 
         // Act - when
         mockMvc.perform(delete("/api/courses/{courseId}", 1L)
                         .with(csrf()))
                 // Assert - then
                 .andExpect(status().isForbidden());
-        verify(sut, times(0)).getCourseById(anyLong());
-        verify(sut, times(0)).deleteCourseById(anyLong());
+        verify(courseService, times(0)).getCourseById(anyLong());
+        verify(courseService, times(0)).deleteCourseById(anyLong());
     }
 }
 

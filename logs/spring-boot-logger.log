@@ -1301,3 +1301,6 @@ Caused by: org.postgresql.util.PSQLException: ERROR: relation "students_courses"
 2023-05-11 22:46:52,762 WARN org.hibernate.engine.jdbc.spi.SqlExceptionHelper$StandardWarningHandler [SpringApplicationShutdownHook] table "users" does not exist, skipping
 2023-05-11 22:46:52,762 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-4 - Shutdown initiated...
 2023-05-11 22:46:52,763 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-4 - Shutdown completed.
+2023-05-11 22:51:58,352 INFO org.springframework.orm.jpa.AbstractEntityManagerFactoryBean [SpringApplicationShutdownHook] Closing JPA EntityManagerFactory for persistence unit 'default'
+2023-05-11 22:51:58,364 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown initiated...
+2023-05-11 22:51:58,366 INFO com.zaxxer.hikari.HikariDataSource [SpringApplicationShutdownHook] HikariPool-1 - Shutdown completed.
