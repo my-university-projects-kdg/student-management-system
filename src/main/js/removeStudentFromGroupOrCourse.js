@@ -29,7 +29,7 @@ const removeStudentGroupOrCourse = (studentId, courseIdOrGroupId, isCourse) => {
         method: "DELETE",
         headers: {
             Accept: "application/json",
-            ...csrfToken()
+            ...csrfToken
         }
     })
         .then(response => {
@@ -52,7 +52,7 @@ const updateStudentCourses = (studentId) => {
     fetch(`/api/students/${studentId}/enrolled-courses`, {
         headers: {
             'Accept': "application/json",
-            'X-XSRF-TOKEN': csrfToken
+            ...csrfToken
         }
     })
         .then(response => {

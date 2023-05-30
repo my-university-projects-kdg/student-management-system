@@ -1,2 +1,69 @@
 @use "variables" as *;
 @import "bootstrap/scss/bootstrap";
+
+* {
+  list-style: none;
+}
+
+// Global styles
+body {
+  font-family: $font-family;
+  font-style: normal;
+  font-variant: normal;
+  font-weight: $font-weight-normal;
+}
+
+a {
+  text-decoration: none;
+  color: $primary;
+  transition: color 0.3s ease;
+
+  &:hover {
+    color: darken($primary, 20%);
+  }
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin-bottom: 10px;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+// Specific styles for navigation
+.navbar {
+  background-color: $secondary-color;
+  color: #410101;
+  padding: 10px;
+
+  .navbar-brand {
+    font-size: $font-size;
+    font-weight: $font-weight-normal;
+  }
+
+  .navbar-toggler {
+    border: none;
+    background-color: transparent;
+    color: white;
+
+    &:focus,
+    &:hover {
+      color: darken($primary, 20%);
+    }
+  }
+
+  .nav-link {
+    padding: 5px 10px;
+    color: #2d0303;
+
+    &:hover {
+      color: darken($primary, 20%);
+    }
+  }
+}

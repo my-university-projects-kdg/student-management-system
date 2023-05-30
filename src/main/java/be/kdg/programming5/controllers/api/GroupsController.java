@@ -1,6 +1,5 @@
 package be.kdg.programming5.controllers.api;
 
-import be.kdg.programming5.controllers.api.dtos.CourseDto;
 import be.kdg.programming5.controllers.api.dtos.GroupDto;
 import be.kdg.programming5.controllers.api.dtos.NewGroupDto;
 import be.kdg.programming5.security.AdminOnly;

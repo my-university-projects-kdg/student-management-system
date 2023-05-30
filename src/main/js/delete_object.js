@@ -14,14 +14,16 @@ export function deleteClicked(event) {
 
     fetch(`/api${window.location.pathname}/${id}`, {
         method: 'DELETE',
-        ...csrfToken
+        headers: {
+            'Content-Type': 'application/json',
+            ...csrfToken(),
+        },
     })
         .then(handleDeletionResponse)
 }
 
 
 function handleDeletionResponse(response) {
-    console.log(response.url)
     if (response.status === 204) {
         const objectId = +response.url.substring(response.url.lastIndexOf('/') + 1);
         const tableRow = document.querySelector(`#object_${objectId}`);

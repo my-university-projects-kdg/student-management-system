@@ -9,10 +9,57 @@
 **Email**: ransford.addai@student.kdg.be <br>
 **Course**: Programming 5 <br>
 **Git Repository**: https://gitlab.com/kdg-ti/programming-5/projects-22-23/ransford.addai/programming-5 <br>
-**Landing Page**:http://localhost:8080<br>
+**Landing Page**:http://localhost:8081<br>
 **[javadoc](src/main/resources/static/javadoc/index.html)** documentation
 
+## Postgres Database Setup
 
+In order to successfully set up the database on your system, you need:
+
+* Docker (docker daemon needs to be running)
+
+The application uses a PostgreSQL database that can be set up as a Docker container. Run
+the `Dockerfile` and make sure to map PostgreSQL/container port 5432 to host **port 5434**.
+As you can see in `application.properties`, the Spring Boot application connects to DB port 5433.
+This is because you may be running a real PostgreSQL on your system on port 5432 (as I do).
+
+Once the DB is up and running, you can start the Spring Boot application. No Spring profile
+has been set up.
+
+#### Commands
+
+From the project root, create the docker image. It can be created from the `Dockerfile`:
+
+```shell
+docker build -t "student_project_image:Dockerfile" .
+```
+
+Next, create a container. Here, I'm mapping the container's port 5432 to the host's port
+5456 (since 5432 is already occupied on my machine). I'm giving the container
+the name `student_project_container`:
+
+```shell
+docker create --name student_project_container -p 5456:5432 student_project_image:Dockerfile
+```
+
+start the container :
+
+```shell
+docker  start  student_project_container
+```
+
+Optional: enable auto-start for this container:
+
+```shell
+docker update --restart unless-stopped  student_project_container
+```
+
+stop the container :
+
+```shell
+docker stop student_project_container
+
+```
 
 <br>
 

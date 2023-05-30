@@ -3,6 +3,7 @@ package be.kdg.programming5.security;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.http.HttpStatus;
+import org.springframework.scheduling.annotation.EnableAsync;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
 import org.springframework.security.config.annotation.web.configuration.EnableWebSecurity;
 import org.springframework.security.web.SecurityFilterChain;
@@ -12,6 +13,7 @@ import org.springframework.web.servlet.config.annotation.CorsRegistry;
 import org.springframework.web.servlet.config.annotation.WebMvcConfigurer;
 
 
+@EnableAsync
 @Configuration
 @EnableWebSecurity
 public class WebSecurityConfig {
@@ -30,7 +32,8 @@ public class WebSecurityConfig {
                 .authorizeHttpRequests(
                         auths ->
                                 auths
-                                        .antMatchers("/register", "/css/**", "/js/**", "/webjars/**" ,"#").permitAll()
+                                        .antMatchers("/register", "/css/**", "/js/**", "/webjars/**", "#").permitAll()
+                                        .regexMatchers("/courses_csv").hasRole(ApplicationUserRole.ADMIN.name())
                                         .antMatchers("/", "/courses", "/groups", "/register").permitAll()
                                         .antMatchers("/api/courses/add", "/api/courses/search").permitAll()//this is being permitted to test the client
                                         .anyRequest()
@@ -54,7 +57,7 @@ public class WebSecurityConfig {
         return new WebMvcConfigurer() {
             @Override
             public void addCorsMappings(CorsRegistry registry) {
-                registry.addMapping("/api/**")
+                registry.addMapping("/api/courses/**")
                         .allowedOrigins("http://localhost:8080");
             }
         };

@@ -44,19 +44,22 @@
             <li class="nav-item">
                 <a th:href="@{/}" class="nav-link active ">Home</a></li>
             <li class="nav-item">
-                <a th:href="@{/students}" class="nav-link  " th:utext="#{students}">Students</a></li>
+                <a sec:authorize="hasAnyRole('ROLE_ADMIN')"
+                   th:href="@{/students}" class="nav-link" th:utext="#{students}">Students</a>
+            </li>
             <li class="nav-item">
                 <a th:href="@{/courses}" class="nav-link " th:utext="#{courses}">Courses</a>
             </li>
-            <li class="nav-item">
+            <li sec:authorize="hasAnyRole('ROLE_ADMIN')" class="nav-item">
                 <a th:href="@{/courses/add}" class="nav-link ">Add Course</a>
+            </li>
+            <li sec:authorize="hasAnyRole('ROLE_ADMIN')" class="nav-item">
+                <a th:href="@{/courses-csv}" class="nav-link">Upload Course Csv </a>
             </li>
             <li class="nav-item">
                 <a th:href="@{/groups}" class="nav-link " th:utext="#{groups}">Groups </a>
             </li>
-            <li class="nav-item">
-                <a th:href="@{/history}" class="nav-link " th:utext="#{history}">History</a>
-            </li>
+
         </ul>
     </div>
 
