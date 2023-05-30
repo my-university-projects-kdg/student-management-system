@@ -43,7 +43,7 @@ function handleEditClick(event) {
             headers: {
                 'Accept': 'application/json',
                 'Content-Type': 'application/json',
-                ...csrfToken
+                ...csrfToken()
 
             },
             body: JSON.stringify({"name": nameCell.textContent, "description": descriptionCell.textContent})

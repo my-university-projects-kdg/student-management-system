@@ -2,7 +2,7 @@
  * @type {HTMLFormElement}
  */
 import {csrfToken} from "./modules/csrf.js";
-import {responseStatus} from "./lib.js";
+import {responseStatus} from "./modules/lib.js";
 
 const form = document.getElementById("addGroupForm");
 const groupNameInput = document.getElementById("group_name");
@@ -19,7 +19,7 @@ function submitForm() {
             method: "POST", headers: {
                 'Accept': 'application/json',
                 'Content-Type': 'application/json',
-                ...csrfToken
+                ...csrfToken()
             },
             body: JSON.stringify({
                 'name': groupNameInput.value,

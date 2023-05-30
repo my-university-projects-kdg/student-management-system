@@ -33,7 +33,7 @@ function fetchStudentsPerCourse(rowId) {
     fetch(`/api/courses/${courseId}`, {
         headers: {
             Accept: "application/json",
-            ...csrfToken
+            ...csrfToken()
         }
     })
         .then(handleCourseResponse)

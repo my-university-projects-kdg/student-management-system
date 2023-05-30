@@ -25,7 +25,7 @@ function submitForm() {
             headers: {
                 'Accept': 'application/json',
                 'Content-Type': 'application/json',
-                ...csrfToken
+                ...csrfToken()
             },
             body: JSON.stringify({
                 'firstName': firstname.value,

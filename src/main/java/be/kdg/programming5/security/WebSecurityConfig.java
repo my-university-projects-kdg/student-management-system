@@ -44,6 +44,8 @@ public class WebSecurityConfig {
                 .permitAll()
                 .and()
                 .logout()
+                .invalidateHttpSession(true)
+                .deleteCookies("JSESSIONID")
                 .permitAll();
         return http.build();
     }

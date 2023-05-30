@@ -1,7 +1,7 @@
 /**
  * @type {HTMLFormElement}
  */
-import {countdown, responseStatus} from "./lib.js";
+import {countdown, responseStatus} from "./modules/lib.js";
 import {csrfToken} from "./modules/csrf.js";
 import {handleRequest} from "./modules/handle_request.js";
 

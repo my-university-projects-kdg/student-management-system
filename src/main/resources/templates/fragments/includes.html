@@ -80,7 +80,7 @@
         </div>
         <div class="container-fluid align-items-lg-end">
             <div sec:authorize="isAuthenticated()">
-                <a class="btn  btn-outline-info" th:href="@{/logout}">Logout</a>
+                <a class="btn  btn-outline-info" href="/login?logout">Logout</a>
             </div>
         </div>
     </div>

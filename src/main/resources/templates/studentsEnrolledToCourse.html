@@ -28,7 +28,7 @@
                     </tr>
                     </thead>
                     <tbody>
-                    <tr th:each="student : *{students}">
+                    <tr th:each="student : ${students}">
                         <td><a th:text="${student.firstName}" type="text"
                                th:href="@{/students/student/{id}/profile(id=${student.id})}" class=" table-link"></a>
                         </td>
