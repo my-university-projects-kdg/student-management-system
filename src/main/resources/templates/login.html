@@ -4,64 +4,30 @@
       lang="en">
 <head>
     <meta charset="UTF-8">
-    <title></title>
+    <title>SMS-Login</title>
     <thymeleaf th:replace="~{fragments/includes :: meta_script_link}"></thymeleaf>
     <script defer src="/js/bundle-login.js" type="module"></script>
 </head>
+<div th:replace="~{fragments/includes::my-nav}"></div>
 <body>
-
-<nav class=" dropdown-menu navbar navbar-expand-lg navbar-light bg-light" th:fragment="my-nav">
-    <div class="container-fluid align-items-lg-start text-left">
-        <a class="navbar-brand  card-title" href="/">Students Managements System</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-                aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <ul class="navbar-nav mb-1 me-auto mb-lg-0 collapse navbar-collapse">
-            <li class="nav-item">
-                <a th:href="@{/}" class="nav-link active ">Home</a></li>
-            <li class="nav-item">
-        </ul>
-    </div>
-
-    <div class="container-fluid align-items-lg-end">
-        <div sec:authorize="isAuthenticated()">
-            <h4>Username:<span sec:authentication="name"></span></h4>
-        </div>
-        <div sec:authorize="isAuthenticated()">
-            <a id="navbar-login-btn-desktop" class="btn  btn-outline-info" th:href="@{/logout}">Logout</a>
-        </div>
-    </div>
-</nav>
 
 <section class="align-content-center m-5">
     <div class="container-fluid h-custom ">
         <div class="row d-flex justify-content-center align-items-center  ">
             <div class="col-md-8 col-lg-6 col-xl-4 offset-xl-1">
-                <!--    START OF LOGIN PAGE HTML -->
-                <form th:action="@{/login}" th:method="POST" id="loginForms">
-                    <div class="d-flex flex-row align-items-center justify-content-center justify-content-lg-start">
-                    </div>
-                    <div class="divider d-flex align-items-center my-4">
-                    </div>
-                    <!-- Email input -->
+                <form th:action="@{/login}" th:method="POST" sec:authorize="!isAuthenticated()" id="loginForms">
+                    <div class="errorElement"></div>
                     <div class="form-floating mb-3">
-                        <input name="username" class="form-control form-control-lg" id="floatingUsername"
-                               placeholder="name@example.com">
-                        <label for="floatingUsername">Username</label>
+                        <input name="username" class="form-control form-control-lg" id="username"
+                               placeholder="username">
+                        <label for="username">Username</label>
                     </div>
-
-                    <!-- Password input -->
                     <div class="form-floating mb-3">
                         <input type="password" name="password" class="form-control  form-control-lg"
-                               id="floatingPassword"
-                               placeholder="Password">
-                        <label for="floatingPassword">Password</label>
+                               id="password" placeholder="Password">
+                        <label for="password">Password</label>
                     </div>
                     <div class="d-flex justify-content-between align-items-center">
-
-                        <!-- Checkbox -->
                         <div class="form-check mb-0">
                             <input class="form-check-input me-2" type="checkbox" value="" id="remember_me"/>
                             <label class="form-check-label" for="remember_me">
@@ -70,7 +36,7 @@
                         <a href="#" class="text-body">Forgot password?</a>
                     </div>
                     <div class="text-center text-lg-start mt-4 pt-2">
-                        <button type="submit" class="btn btn-primary btn-lg"
+                        <button id="loginBtn" type="submit" class="btn btn-primary btn-lg"
                                 style="padding-left: 2.5rem; padding-right: 2.5rem;">Login
                         </button>
                         <p id="show_registrationForms" class="small fw-bold mt-2 pt-1 mb-0">Don't have an account? <a
@@ -79,13 +45,7 @@
                         </p>
                     </div>
                 </form>
-
-
-                <!--    END OF LOGIN PAGE HTML -->
-
             </div>
-
-
         </div>
     </div>
 </section>

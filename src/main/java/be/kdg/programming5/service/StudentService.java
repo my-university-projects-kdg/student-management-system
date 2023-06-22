@@ -34,4 +34,8 @@ public interface StudentService {
     List<Student> searchStudents(String name);
 
     Student getStudentWithGroupAndCourses(Long studentId);
+
+    String getDefaultPassword();
+
+    Student getStudentIdByUserId(Long userId);
 }

@@ -1,113 +1,68 @@
-<!DOCTYPE HTML>
-<html xmlns:th="http://www.thymeleaf.org" lang=""
-      xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en" xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
 <head>
-    <title>Home</title>
-    <meta charset="UTF-8"/>
-    <script type="module" th:src="@{/js/bundle-site.js}" defer></script>
-    <link rel="stylesheet" th:href="@{/css/bundle-site.css}">
-
+    <meta charset="utf-8"/>
+    <thymeleaf th:replace="~{fragments/includes :: meta_script_link}"></thymeleaf>
+    <script type="module" th:src="@{/js/bundle-jokes_of_the_day.js}" defer></script>
+    <title>SMS - Home</title>
 </head>
+<div th:replace="~{fragments/includes::my-nav}"></div>
+
 <body>
-<nav class=" dropdown-menu navbar navbar-expand-lg navbar-light bg-light" th:fragment="my-nav">
-    <div class="container-fluid  justify-content-start align-items-lg-center text-left">
-        <a class="navbar-brand  card-title">Students Managements System</a>
-
-
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-                aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-    </div>
-
-    <div class="container-fluid  align-content-center-lg-center text-left ">
-        <div class=" container-fluid align-content-lg-center text-left" sec:authorize="!isAuthenticated()">
-            <span>Have An Account?</span>
-            <a class="btn  btn-outline-primary" th:href="@{/login}"
-               data-uilc-cta="login" data-uilc-onlogin="hide"> Log in</a>
+<main>
+    <div class="container">
+        <div class="row d-flex justify-content-center align-items-center">
+            <div class="card-body p-4 p-md-5">
+                <div class="welcome_message">
+                    <h1 class="display-3">Welcome to School!</h1>
+                    <p class="lead">
+                        We are committed to providing a nurturing environment where students excel academically and
+                        grow
+                        as individuals. Explore our comprehensive curriculum, modern facilities, and innovative
+                        teaching
+                        methods. Join us on this incredible educational journey!
+                    </p>
+                    <hr class="my-4">
+                    <p> Together, let's shape a brighter future for our students.</p>
+                    <p class="lead align-content-sm-end">
+                        <a class="btn btn-primary btn-sm" href="/register" role="button">Enroll Now</a>
+                    </p>
+                </div>
+            </div>
         </div>
-        <div class="container-fluid align-items-lg-center text-left" sec:authorize="!isAuthenticated()">
-            <a class="btn  btn-outline-info" th:href="@{/register}"
-               data-uilc-cta="register" data-uilc-onlogin="hide">Sign up</a>
-        </div>
 
-        <div class="container-fluid align-items-lg-end" sec:authorize="isAuthenticated()">
-            <h4>Username: <span sec:authentication="name"></span></h4>
-        </div>
-        <div class="container-fluid align-items-lg-end">
-            <div sec:authorize="isAuthenticated()">
-                <a class="btn  btn-outline-info" th:href="@{/logout}">Logout</a>
+        <div class="row d-flex justify-content-between align-content-center">
+            <div class="col-4">
+                <div class="jumbotron joke_of_day">
+                    <h6 class="display-6">Joke of the Day</h6>
+                    <p class="lead joke_quote">
+                        How do you know when you've reached your Math Professors voice-mail? A: The message is "The
+                        number you have dialed is imaginary. Please, rotate your phone by 90 degrees and try again..."
+                    </p>
+                    <hr class="my-4">
+                    <p>Enjoy your day with some funny jokes</p>
+                    <p class="lead justify-content-end">
+                        <a class="btn btn-dark btn-sm  joke_btn" role="button">Generator Jokes</a>
+                    </p>
+                </div>
+            </div>
+            <div class="col-8">
+
+                <div class="gallery-container justify-content-center">
+                    <p class="gallery-p ">Best Students of 2021/2022</p>
+                    <img src="http://c1.staticflickr.com/9/8450/8026519634_f33f3724ea_b.jpg" alt=""/>
+                    <img src="http://c2.staticflickr.com/8/7218/7209301894_c99d3a33c2_h.jpg" alt=""/>
+                    <img src="http://c2.staticflickr.com/8/7231/6947093326_df216540ff_b.jpg" alt=""/>
+                    <img src="http://c1.staticflickr.com/9/8788/17367410309_78abb9e5b6_b.jpg" alt=""/>
+                    <img src="http://c2.staticflickr.com/6/5814/20700286354_762c19bd3b_b.jpg" alt=""/>
+                    <img src="http://c2.staticflickr.com/6/5647/21137202535_404bf25729_b.jpg"/>
+                    <img src="http://c2.staticflickr.com/6/5588/14991687545_5c8e1a2e86_b.jpg"/>
+                    <img src="http://c2.staticflickr.com/4/3888/14878097108_5997041006_b.jpg"/>
+                    <img src="http://c2.staticflickr.com/8/7579/15482110477_0b0e9e5421_b.jpg"/>
+                </div>
             </div>
         </div>
     </div>
-
-</nav>
-<main class="container my-5">
-    <h2>
-        <ul class="home-ul">
-            <li class="card mt-5">
-                <div class="card-header">Courses</div>
-                <ul class="card-body">
-                    <li>
-                        <a class="text-decoration-none" th:href="@{/courses}">Courses List</a>
-                    </li>
-                    <li sec:authorize="hasRole('ROLE_ADMIN')">
-                        <a class="text-decoration-none" th:href="@{/courses/add}">Add New Course</a>
-                    </li>
-                    <li sec:authorize="hasRole('ROLE_ADMIN')">
-                        <a class="text-decoration-none" th:href="@{/courses}">Remove Course</a>
-                    </li>
-                    <li sec:authorize="hasRole('ROLE_ADMIN')">
-                        <a class="text-decoration-none" th:href="@{/courses}">Edit Course</a>
-                    </li>
-                    <li sec:authorize="hasRole('ROLE_ADMIN')">
-                        <a class="text-decoration-none" th:href="@{/courses-csv}">Upload Courses (csv)</a>
-                    </li>
-                </ul>
-            </li>
-
-            <li class="card mt-5" sec:authorize="hasRole('ROLE_ADMIN')">
-                <div class="card-header">Students</div>
-                <ul class="card-body">
-                    <li sec:authorize="hasRole('ROLE_ADMIN')">
-                        <a class="text-decoration-none" th:href="@{/students}">Students List</a>
-                    </li>
-                    <li sec:authorize="hasRole('ROLE_ADMIN')">
-                        <a class="text-decoration-none" th:href="@{/students/add}">Enroll New Student</a>
-                    </li>
-                    <li sec:authorize="hasRole('ROLE_ADMIN')">
-                        <a class="text-decoration-none" th:href="@{/students/profile}">Student Profile</a>
-                    </li>
-                    <li sec:authorize="hasRole('ROLE_ADMIN')">
-                        <a class="text-decoration-none" th:href="@{/students/add}">Enroll New Student</a>
-                    </li>
-                </ul>
-            </li>
-
-            <li class="card mt-5">
-                <div class="card-header">Groups</div>
-                <ul class="card-body">
-                    <li>
-                        <a class="text-decoration-none" th:href="@{/groups}">Groups List</a>
-                    </li>
-                    <li sec:authorize="hasRole('ROLE_ADMIN')">
-                        <a class="text-decoration-none" th:href="@{/groups/add}">Create a new group</a>
-                    </li>
-                    <li sec:authorize="hasRole('ROLE_ADMIN')">
-                        <a class="text-decoration-none" th:href="@{/group/add}">Delete a group</a>
-                    </li>
-                    <li sec:authorize="hasRole('ROLE_ADMIN')">
-                        <a class="text-decoration-none" th:href="@{/groups}">Add Student to Group</a>
-                    </li>
-                    <li sec:authorize="hasRole('ROLE_ADMIN')">
-                        <a class="text-decoration-none" th:href="@{/groups}">Remove Student From Group</a>
-                    </li>
-                </ul>
-            </li>
-        </ul>
-    </h2>
-
 </main>
 </body>
 </html>

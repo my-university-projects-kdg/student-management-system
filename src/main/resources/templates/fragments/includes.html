@@ -20,7 +20,6 @@
 
 </head>
 
-<body>
 
 <footer th:fragment="footer" class="text-center  ">
     <div class="text-center ">
@@ -28,64 +27,102 @@
     </div>
 </footer>
 
-
-<nav class=" dropdown-menu navbar navbar-expand-lg navbar-light bg-light" th:fragment="my-nav">
-    <div class="container-fluid align-items-lg-start text-left">
-        <a class="navbar-brand  card-title" href="/">Students Managements System</a>
-
-
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark" th:fragment="my-nav">
+    <div class="container px-5">
+        <img  class="company_logo" alt="company_logo" th:src="@{/images/company_logo.png}"/>
+        <a class="navbar-brand">Student Management System</a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-                aria-label="Toggle navigation">
+                data-bs-target="#navbarSupportedContent"
+                aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
-        <ul class="  navbar-nav mb-1 me-auto mb-lg-0 collapse navbar-collapse" id="navbarSupportedContent"
-            th:fragment="my-ul">
-            <li class="nav-item">
-                <a th:href="@{/}" class="nav-link active ">Home</a></li>
-            <li class="nav-item">
-                <a sec:authorize="hasAnyRole('ROLE_ADMIN')"
-                   th:href="@{/students}" class="nav-link" th:utext="#{students}">Students</a>
-            </li>
-            <li class="nav-item">
-                <a th:href="@{/courses}" class="nav-link " th:utext="#{courses}">Courses</a>
-            </li>
-            <li sec:authorize="hasAnyRole('ROLE_ADMIN')" class="nav-item">
-                <a th:href="@{/courses/add}" class="nav-link ">Add Course</a>
-            </li>
-            <li sec:authorize="hasAnyRole('ROLE_ADMIN')" class="nav-item">
-                <a th:href="@{/courses-csv}" class="nav-link">Upload Course Csv </a>
-            </li>
-            <li class="nav-item">
-                <a th:href="@{/groups}" class="nav-link " th:utext="#{groups}">Groups </a>
-            </li>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                <li class="nav-item dropdown" sec:authorize="hasRole('ROLE_ADMIN')">
+                    <a class="nav-link dropdown-toggle" id="navbarDropdownBlog" role="button"
+                       data-bs-toggle="dropdown" aria-expanded="false">Students
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdownStudents">
+                        <li>
+                            <a class="dropdown-item" th:href="@{/}">Home</a>
+                        </li>
+                        <li><a class="dropdown-item" th:href="@{/students}">Enrolled Students</a></li>
+                        <li>
+                            <a class="dropdown-item" sec:authorize="hasRole('ROLE_ADMIN')"
+                               th:href="@{/students/add}">Enroll new student</a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" sec:authorize="hasRole('ROLE_ADMIN')"
+                               th:href="@{/students/remo}">Dis-enroll student</a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" sec:authorize="hasRole('ROLE_STUDENT')"
+                               th:href="@{/students/profile}">Student
+                                Profile</a>
+                        </li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" id="navbarDropdownCourses" role="button"
+                       data-bs-toggle="dropdown" aria-expanded="false">
+                        Courses
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdownBlog">
+                        <li><a class="dropdown-item" th:href="@{/courses}">List of courses</a></li>
+                        <li>
+                            <a class="dropdown-item" sec:authorize="hasRole('ROLE_ADMIN')"
+                               th:href="@{/courses/add}">Add New Course</a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" sec:authorize="hasRole('ROLE_ADMIN')"
+                               th:href="@{/courses-csv}">Upload a Courses Csv
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" id="navbarDropdownGroups" role="button"
+                       data-bs-toggle="dropdown" aria-expanded="false">
+                        Groups
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdownBlog">
+                        <li><a class="dropdown-item" th:href="@{/groups}">View All Groups</a></li>
+                        <li>
+                            <a class="dropdown-item" sec:authorize="hasRole('ROLE_ADMIN')"
+                               th:href="@{/groups/add}">Add New Group</a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" sec:authorize="hasRole('ROLE_ADMIN')"
+                               th:href="@{/group/add}">Delete a group
+                            </a>
+                        </li>
+                    </ul>
+                </li>
 
-        </ul>
-    </div>
+            </ul>
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                <li class="nav-item" sec:authorize="!isAuthenticated()">
+                    <span>Have An Account?</span>
+                    <a class="btn btn-outline-primary" th:href="@{/login}"
+                       data-uilc-cta="login" data-uilc-onlogin="hide">Log in</a>
+                </li>
+                <li class="nav-item ms-2" sec:authorize="!isAuthenticated()">
+                    <a class="btn btn-outline-info" th:href="@{/register}"
+                       data-uilc-cta="register" data-uilc-onlogin="hide">Sign up</a>
+                </li>
+                <li class="nav-item ms-2" th:each="authority: ${#authentication.authorities}"
+                    sec:authorize="isAuthenticated()">
+                    <h6 th:text="Username"></h6>
+                    <span th:class="${authority.authority == 'ROLE_ADMIN'} ? 'bi bi-person-circle' : 'bi bi-person-check'"></span>
+                    <span th:text="${#authentication.name}"></span>
+                </li>
 
-
-    <div class="container-fluid  align-content-center-lg-center text-left ">
-        <div class=" container-fluid align-content-lg-center text-left" sec:authorize="!isAuthenticated()">
-            <span>Have An Account?</span>
-            <a class="btn  btn-outline-primary" th:href="@{/login}"
-               data-uilc-cta="login" data-uilc-onlogin="hide"> Log in</a>
-        </div>
-        <div class="container-fluid align-items-lg-center text-left" sec:authorize="!isAuthenticated()">
-            <a class="btn  btn-outline-info" th:href="@{/register}"
-               data-uilc-cta="register" data-uilc-onlogin="hide">Sign up</a>
-        </div>
-
-        <div class="container-fluid align-items-lg-end" sec:authorize="isAuthenticated()">
-            <h4>Username: <span sec:authentication="name"></span></h4>
-        </div>
-        <div class="container-fluid align-items-lg-end">
-            <div sec:authorize="isAuthenticated()">
-                <a class="btn  btn-outline-info" href="/login?logout">Logout</a>
-            </div>
+                <form class=" ms-2" sec:authorize="isAuthenticated()" id="logoutForm" th:action="@{/logout}"
+                      method="post">
+                    <button type="submit" class="btn btn-outline-info">Logout</button>
+                </form>
+            </ul>
         </div>
     </div>
 </nav>
-
-
-</body>
 </html>

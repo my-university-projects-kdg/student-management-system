@@ -7,12 +7,10 @@
 
 </head>
 <body>
-<header>
-    <div th:replace="~{fragments/includes::my-nav}"></div>
-</header>
+<div th:replace="~{fragments/includes::my-nav}"></div>
 
-<main class="container">
-    <h1>Course CSV Upload</h1>
+<main class="container ">
+    <h1 class="mt-5">Course CSV Upload</h1>
     <form th:action="@{/courses-csv}" th:method="POST" enctype="multipart/form-data">
         <div class="mb-3">
             <label for="courses_csv" class="form-label">

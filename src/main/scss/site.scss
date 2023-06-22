@@ -1,69 +1,54 @@
-@use "variables" as *;
-@import "bootstrap/scss/bootstrap";
+@import "bootstrap/dist/css/bootstrap.min.css";
+@import "bootstrap-icons/font/bootstrap-icons.css";
+@import "variables";
 
-* {
-  list-style: none;
+*::before,
+*::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
 }
 
-// Global styles
 body {
+  font-size: 1rem;
   font-family: $font-family;
   font-style: normal;
   font-variant: normal;
   font-weight: $font-weight-normal;
+  background-color: var(--dark-color);
+  color: #0e0d0d;
 }
 
-a {
-  text-decoration: none;
-  color: $primary;
-  transition: color 0.3s ease;
-
-  &:hover {
-    color: darken($primary, 20%);
-  }
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--dark-color);
+  padding: 1rem 2rem;
+  color: #FFFFFF;
 }
 
-ul {
-  list-style: none;
-  padding: 0;
+
+.gallery-p {
+  font-family: $font-family;
+  font-style: italic;
+  font-size: 23px;
+  font-weight: 800;
+  margin-left: 1.66%;
+  border-bottom: 2px solid red;
+  //width: 63%;
+  padding-bottom: 10px;
+
+
 }
 
-li {
-  margin-bottom: 10px;
 
-  &:last-child {
-    margin-bottom: 0;
-  }
+.gallery-container > img {
+  width: 15%;
+  float: left;
+  margin: 1%;
 }
 
-// Specific styles for navigation
-.navbar {
-  background-color: $secondary-color;
-  color: #410101;
-  padding: 10px;
-
-  .navbar-brand {
-    font-size: $font-size;
-    font-weight: $font-weight-normal;
-  }
-
-  .navbar-toggler {
-    border: none;
-    background-color: transparent;
-    color: white;
-
-    &:focus,
-    &:hover {
-      color: darken($primary, 20%);
-    }
-  }
-
-  .nav-link {
-    padding: 5px 10px;
-    color: #2d0303;
-
-    &:hover {
-      color: darken($primary, 20%);
-    }
-  }
+.company_logo {
+  width: 35px;
 }

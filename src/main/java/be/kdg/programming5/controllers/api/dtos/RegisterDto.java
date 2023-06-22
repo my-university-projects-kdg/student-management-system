@@ -5,6 +5,8 @@ import lombok.Getter;
 import lombok.Setter;
 import org.springframework.format.annotation.DateTimeFormat;
 
+import javax.persistence.EnumType;
+import javax.persistence.Enumerated;
 import javax.validation.constraints.*;
 import java.time.LocalDate;
 
@@ -19,6 +21,7 @@ public class RegisterDto {
     @NotBlank(message = "last name is mandatory")
     @Size(min = 3, max = 25, message = "length must be between  between {min} and {max}")
     private String lastName;
+    @Enumerated(EnumType.STRING)
     private Gender gender;
     @Email
     @NotBlank(message = "email cannot be empty")

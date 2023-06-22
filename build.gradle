@@ -32,6 +32,7 @@ dependencies {
     implementation "org.modelmapper:modelmapper:3.1.1"
     implementation 'org.webjars:webjars-locator:0.45'
     developmentOnly 'org.springframework.boot:spring-boot-devtools'
+    implementation 'net.datafaker:datafaker:1.9.0'
     implementation 'com.google.code.gson:gson:2.10'
     implementation("com.google.guava:guava:31.1-jre")
     implementation 'org.testng:testng:7.7.0'

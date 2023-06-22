@@ -3,7 +3,6 @@
  */
 import {countdown, responseStatus} from "./modules/lib.js";
 import {csrfToken} from "./modules/csrf.js";
-import {handleRequest} from "./modules/handle_request.js";
 
 
 const form = document.getElementById("addCourseForm");
@@ -39,8 +38,6 @@ function submitForm() {
             })
         }).then(response => {
             responseStatus(response, form, successMessage)
-
-
         });
     }
 }

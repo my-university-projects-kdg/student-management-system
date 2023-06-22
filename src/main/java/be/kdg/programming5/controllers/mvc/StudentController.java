@@ -24,7 +24,7 @@ import org.springframework.web.servlet.ModelAndView;
 @RequestMapping("/students")
 public class StudentController {
 
-    private static final int LIMIT = 5;
+    private static final int LIMIT = 10;
     private final StudentService studentService;
     private final GroupService groupService;
     private final CourseService courseService;
@@ -38,7 +38,7 @@ public class StudentController {
 
 
     @GetMapping()
-    public ModelAndView showCoursesPage(@RequestParam(defaultValue = "0") int pageNumber) {
+    public ModelAndView showStudentsPage(@RequestParam(defaultValue = "0") int pageNumber) {
 
         var mav = new ModelAndView();
         mav.setViewName("students");
@@ -62,10 +62,18 @@ public class StudentController {
         return mav;
     }
 
+    @GetMapping(value = "blog")
+    public ModelAndView showBlog(@RequestParam Long studentId) {
+        var mav = new ModelAndView();
+        mav.setViewName("blog/index");
+        mav.addObject("student", studentService.getStudentById(studentId));
+        return mav;
+    }
+
     @GetMapping("{studentId}")
     public ModelAndView showAddStudentsToCoursesPages(@PathVariable Long studentId) {
         var mav = new ModelAndView();
-        mav.setViewName("add_studentToCourseOrGroup");
+        mav.setViewName("student_group_course");
         mav.addObject("student", studentService.getStudentWithGroupAndCourses(studentId));
         mav.addObject("groups", groupService.getAllGroup());
         mav.addObject("courses", courseService.getAllCourses());

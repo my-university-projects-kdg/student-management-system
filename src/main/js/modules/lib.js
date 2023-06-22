@@ -4,6 +4,10 @@ export const countdown = (element) => {
     }, 5000);
 }
 
+export const showAddCourseOrGroupToStudentPage = (studentId) => {
+    window.location.href = `/students/${studentId}`
+}
+
 
 export let responseStatus = (response, form, errorLabel) => {
     if (response.status === 403) {

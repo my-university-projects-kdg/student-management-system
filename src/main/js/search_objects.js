@@ -15,7 +15,9 @@ searchInput.addEventListener("input", () => {
             .then(response => {
                 if (response.status === 200) {
                     response.json()
-                        .then(() => handleSearchResults(searchTerm))
+                        .then((data) => {
+                            handleSearchResults(searchTerm, data)
+                        })
                 }
             })
     }
@@ -30,5 +32,4 @@ function handleSearchResults(searchTerm) {
         }
     })
 }
-
 

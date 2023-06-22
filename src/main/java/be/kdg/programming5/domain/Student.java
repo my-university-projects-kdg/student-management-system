@@ -101,25 +101,6 @@ public class Student implements Serializable {
     /**
      * Creates a new instance of the Student class.
      *
-     * @param id        The unique identifier of the student.
-     * @param firstName The first name of the student.
-     * @param lastName  The last name of the student.
-     * @param gender    The gender of the student.
-     * @param birthdate The birthdate of the student.
-     * @param email     The email address of the student.
-     */
-//    public Student(Long id, String firstName, String lastName, Gender gender, LocalDate birthdate, String email) {
-//        this.id = id;
-//        this.firstName = firstName;
-//        this.lastName = lastName;
-//        this.gender = gender;
-//        this.birthdate = birthdate;
-//        this.email = email;
-//    }
-
-    /**
-     * Creates a new instance of the Student class.
-     *
      * @param firstName The first name of the student.
      * @param lastName  The last name of the student.
      * @param gender    The gender of the student.
@@ -178,11 +159,11 @@ public class Student implements Serializable {
         courses.forEach(course -> course.addStudent(this));
     }
 
-//    @Override
-//    public String toString() {
-//        return String.format("--Students--\nid - %d\nfirstName - %s\nlastName - %s\ngender - %s\nbirthdate - %s\ngroup - %s\nemail - %s\ncourses - %s\n"
-//                , id, firstName, lastName, gender, birthdate, group, email, (courses != null ? courses : "NOT ENROLLED IN ANY COURSE"));
-//    }
+    @Override
+    public String toString() {
+        return String.format("--Students--\nid - %d\nfirstName - %s\nlastName - %s\ngender - %s\nbirthdate - %s\ngroup - %s\nemail - %s\ncourses - %s\n"
+                , id, firstName, lastName, gender, birthdate, group, email, (courses != null ? courses : "NOT ENROLLED IN ANY COURSE"));
+    }
 
 
     @Override

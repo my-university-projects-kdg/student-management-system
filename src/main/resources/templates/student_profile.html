@@ -9,154 +9,56 @@
 <body>
 <div th:replace="~{fragments/includes::my-nav}"></div>
 
-<div class="container ">
+<!--<div class="container ">-->
 
-    <div class="container-fluid w-75">
-        <div class="container md-3">
-            <section style="background-color: #eee;">
-                <div class="container py-5">
-                    <div class="row">
-                        <div class="col-lg-4">
-                            <div class="card mb-4">
-                                <div class="card-body text-center">
-                                    <img src="/images/user-image.png"
-                                         alt="user-image"
-                                         class="rounded-circle img-fluid" style="width: 78px;"
-                                    >
-                                    <p class="my-1" style="font-weight:bold;">Username</p>
-                                    <br>
-                                    <div class="d-flex justify-content-center mb-4">
-                                        <!--							<button type="button" class="btn btn-danger">Delete Account</button>-->
-                                        <!--							<button type="button" class="btn btn-outline-primary ms-1">Edit Details</button>-->
-                                        <div class="dropdown">
-                                            <button class="btn btn-primary dropdown-toggle" type="button" id="dropdownActions"
-                                                    data-bs-toggle="dropdown" aria-expanded="false"
-                                            >
-                                                Actions
-                                            </button>
-                                            <ul class="dropdown-menu" aria-labelledby="dropdownActions">
-                                                <li><a class="dropdown-item" id="edit-profile" href="#">Edit Profile</a></li>
-                                                <li><a class="dropdown-item" href="#" data-bs-toggle="modal"
-                                                       data-bs-target="#changePassword">Change Password</a></li>
-                                                <li><a class="dropdown-item" href="#" data-bs-toggle="modal"
-                                                       data-bs-target="#deleteAccount" id="delete-account">Delete Account</a>
-                                                </li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                        </div>
-                        <div class="col-lg-8">
-                            <div class="card mb-4">
-                                <div class="card-body">
-                                    <div class="row">
-                                        <div class="col-sm-3">
-                                            <p class="mb-0">First Name</p>
-                                        </div>
-                                        <div class="col-sm-9">
-                                            <p class="input-el mb-0" id="first-name">Johnatan</p>
-                                        </div>
-                                    </div>
-                                    <hr>
-                                    <div class="row">
-                                        <div class="col-sm-3">
-                                            <p class="mb-0" >Surname</p>
-                                        </div>
-                                        <div class="col-sm-9">
-                                            <p class="input-el mb-0" id="surname">Smith</p>
-                                        </div>
-                                    </div>
-                                    <hr>
-                                    <div class="row">
-                                        <div class="col-sm-3">
-                                            <p class="mb-0">Username</p>
-                                        </div>
-                                        <div class="col-sm-9">
-                                            <p class="input-el mb-0" id="username">jonhWick</p>
-                                        </div>
-                                    </div>
-                                    <hr>
-                                    <div class="row">
-                                        <div class="col-sm-3">
-                                            <p class="mb-0">Email</p>
-                                        </div>
-                                        <div class="col-sm-9">
-                                            <p class="mb-0 input-el" id="email">example@example.com</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <h3 class="title my-4"
-                th:text="${ student.lastName +' Profile' }">
-                Profile
-            </h3>
-            <!--        <table class="table-responsive-md table-hover">-->
-            <table class="table table-striped table-hover">
-                <tr>
-                    <th>Student ID</th>
-                    <td th:text="${student.getId()}"></td>
-                </tr>
-                <tr>
-                    <th>First Name</th>
-                    <td th:text="${student.getFirstName()}"></td>
-                </tr>
-                <tr>
-                    <th>Last Name</th>
-                    <td th:text="${student.getLastName()}"></td>
-                </tr>
-                <tr>
-                    <th>Email</th>
-                    <td th:text="${student.getEmail()}"></td>
-                </tr>
-                <tr>
-                    <th>Gender</th>
-                    <td th:text="${student.getGender()}"></td>
-                </tr>
-                <tr>
-                    <th>Birthdate</th>
-                    <td th:text="${student.getBirthdate()}"></td>
-                </tr>
-                <!--                <tr>-->
-                <!--                    <th>Department</th>-->
-                <!--                    <td th:text="${student.getDepartment()()}"></td>-->
-                <!--                </tr>-->
-                <!--                <tr>-->
-                <!--                    <th>Grade</th>-->
-                <!--                    <td th:text="${student.getGrade()}"></td>-->
-                <!--                </tr>-->
-            </table>
-
-            <table class="table table-condensed table-striped justify-content-center">
-                <thead class="table-header">
-                <tr>
-                    <th> Enrolled Courses</th>
-                </tr>
-                </thead>
-                <tbody>
-
-                <tr>
-                    <td>
-                        <ul th:each="course : ${student.courses}">
-                            <li th:text="${course.name}"></li>
-                        </ul>
-                    </td>
-
-                </tr>
-                </tbody>
-
-            </table>
-
-        </div>
-    </div>
-</div>
-
+<!--    <h3 class="title my-4"-->
+<!--        th:text="${ student.lastName +' Profile' }">-->
+<!--        Profile-->
+<!--    </h3>-->
+<!--    &lt;!&ndash;        <table class="table-responsive-md table-hover">&ndash;&gt;-->
+<!--    <table class="table table-striped table-hover">-->
+<!--        <tr>-->
+<!--            <th>Student ID</th>-->
+<!--            <td th:text="${student.getId()}"></td>-->
+<!--        </tr>-->
+<!--        <tr>-->
+<!--            <th>First Name</th>-->
+<!--            <td th:text="${student.getFirstName()}"></td>-->
+<!--        </tr>-->
+<!--        <tr>-->
+<!--            <th>Last Name</th>-->
+<!--            <td th:text="${student.getLastName()}"></td>-->
+<!--        </tr>-->
+<!--        <tr>-->
+<!--            <th>Email</th>-->
+<!--            <td th:text="${student.getEmail()}"></td>-->
+<!--        </tr>-->
+<!--        <tr>-->
+<!--            <th>Gender</th>-->
+<!--            <td th:text="${student.getGender()}"></td>-->
+<!--        </tr>-->
+<!--        <tr>-->
+<!--            <th>Birthdate</th>-->
+<!--            <td th:text="${student.getBirthdate()}"></td>-->
+<!--        </tr>-->
+<!--    </table>-->
+<!--    <table class="table table-condensed table-striped justify-content-center">-->
+<!--        <thead class="table-header">-->
+<!--        <tr>-->
+<!--            <th> Enrolled Courses</th>-->
+<!--        </tr>-->
+<!--        </thead>-->
+<!--        <tbody>-->
+<!--        <tr>-->
+<!--            <td>-->
+<!--                <ul th:each="course : ${student.courses}">-->
+<!--                    <li th:text="${course.name}"></li>-->
+<!--                </ul>-->
+<!--            </td>-->
+<!--        </tr>-->
+<!--        </tbody>-->
+<!--    </table>-->
+<!--</div>-->
 
 <footer class="blockquote-footer" th:insert="~{fragments/includes::footer} "></footer>
 </body>

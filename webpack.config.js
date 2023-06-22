@@ -33,10 +33,10 @@ const config = {
                 use: [MiniCssExtractPlugin.loader, 'css-loader', 'sass-loader']
             },
             {
-                test: /\.(png|svg|jpe?g|gif)$/i, type: 'asset'
+                test: /\.(png|svg|jpg|jpe?g|gif)$/i, type: 'asset'
             },
             {
-                test: /\.(woff2?|eot|ttf|otf)$/i, type: 'asset'
+                test: /\.(woff2?|eot|jpg|ttf|otf)$/i, type: 'asset'
             }
         ]
     },

@@ -24,7 +24,6 @@ public class WebSecurityConfig {
                 .authenticationEntryPoint(httpStatusEntryPoint())
                 .and()
                 .csrf()
-                .ignoringAntMatchers("/api/courses/add") //this is being ignored to test the client
                 .csrfTokenRepository(CookieCsrfTokenRepository.withHttpOnlyFalse())
                 .and()
                 .cors()
@@ -32,7 +31,7 @@ public class WebSecurityConfig {
                 .authorizeHttpRequests(
                         auths ->
                                 auths
-                                        .antMatchers("/register", "/css/**", "/js/**", "/webjars/**", "#").permitAll()
+                                        .antMatchers("/register", "/css/**","/images/**", "/js/**", "/webjars/**", "#").permitAll()
                                         .regexMatchers("/courses_csv").hasRole(ApplicationUserRole.ADMIN.name())
                                         .antMatchers("/", "/courses", "/groups", "/register").permitAll()
                                         .antMatchers("/api/courses/add", "/api/courses/search").permitAll()//this is being permitted to test the client
@@ -41,9 +40,9 @@ public class WebSecurityConfig {
                 )
                 .formLogin()
                 .loginPage("/login")
-                .permitAll()
                 .and()
                 .logout()
+                .logoutSuccessUrl("/login")
                 .invalidateHttpSession(true)
                 .deleteCookies("JSESSIONID")
                 .permitAll();
@@ -59,7 +58,8 @@ public class WebSecurityConfig {
         return new WebMvcConfigurer() {
             @Override
             public void addCorsMappings(CorsRegistry registry) {
-                registry.addMapping("/api/courses/**")
+                registry
+                        .addMapping("/api/courses/**")
                         .allowedOrigins("http://localhost:8080");
             }
         };

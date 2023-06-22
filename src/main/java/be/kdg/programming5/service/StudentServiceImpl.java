@@ -134,7 +134,7 @@ public class StudentServiceImpl implements StudentService {
     @Override
     @Transactional
     public void register(Long userId, String firstName, String lastName, Gender gender, LocalDate birthdate, String email) {
-        studentRepository.register(userId, firstName, lastName, gender, birthdate, email);
+        studentRepository.register(userId, firstName, lastName, gender.name(), birthdate, email);
     }
 
     @Override
@@ -146,4 +146,15 @@ public class StudentServiceImpl implements StudentService {
     public Student getStudentWithGroupAndCourses(Long studentId) {
         return studentRepository.findStudentByIdAndGroupAndCourses(studentId);
     }
+
+    @Override
+    public String getDefaultPassword() {
+        return "student";
+    }
+
+    @Override
+    public Student getStudentIdByUserId(Long userId) {
+        return studentRepository.findStudentByUserId(userId);
+    }
 }
+

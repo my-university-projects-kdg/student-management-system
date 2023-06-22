@@ -48,7 +48,7 @@ const removeStudentGroupOrCourse = (studentId, courseIdOrGroupId, isCourse) => {
 }
 
 
-const updateStudentCourses = (studentId) => {
+export const updateStudentCourses = (studentId) => {
     fetch(`/api/students/${studentId}/enrolled-courses`, {
         headers: {
             'Accept': "application/json",
@@ -63,7 +63,7 @@ const updateStudentCourses = (studentId) => {
         })
 
 }
-const handleStudentCourses = (data) => {
+export const handleStudentCourses = (data) => {
     console.log(data)
     const enrolledCourses = document.querySelector('#enrolled-courses');
     enrolledCourses.innerHTML = '';
@@ -74,7 +74,7 @@ const handleStudentCourses = (data) => {
 }
 updateStudentCourses(studentId);
 
-const updateStudentGroup = (studentId) => {
+export const updateStudentGroup = (studentId) => {
     fetch(`/api/students/${studentId}/group`, {
         headers: {
             'Accept': "application/json",

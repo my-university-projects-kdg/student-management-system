@@ -1,4 +1,5 @@
 import {csrfToken} from "./modules/csrf.js";
+import {countdown, showAddCourseOrGroupToStudentPage} from "./modules/lib.js";
 
 const firstname = document.getElementById('firstname')
 const lastname = document.getElementById('lastname')
@@ -15,7 +16,8 @@ submit_button.addEventListener('click', submitForm);
 const gender = document.getElementById('gender')
 
 
-function submitForm() {
+function submitForm(event) {
+    event.preventDefault()
     const formIsValid = form.checkValidity();
     form.classList.add('was-validated');
 
@@ -33,16 +35,21 @@ function submitForm() {
                 'email': email.value,
                 'birthdate': dob.value,
                 'gender': gender.value,
-                'username': username.value,
-                'password': password.value
+                'username': username.value
             })
+
         }).then(response => {
             if (response.ok) {
-                form.reset();
-                successMessage.innerHTML = "Created"
+
+                successMessage.innerHTML = "New Student Successfully Added"
                 successMessage.style.color = "Green"
                 successMessage.style.display = "block";
                 countdown(successMessage)
+                return response.json()
+                    .then(results => {
+                        // todo show the error on the page
+                        results.id != null ? showAddCourseOrGroupToStudentPage(results.id) : console.log("Student ID is null")
+                    })
             } else {
                 alert('There was a problem submitting the form');
             }

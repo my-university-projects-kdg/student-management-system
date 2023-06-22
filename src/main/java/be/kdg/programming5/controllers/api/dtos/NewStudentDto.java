@@ -3,9 +3,10 @@ package be.kdg.programming5.controllers.api.dtos;
 import be.kdg.programming5.domain.Gender;
 import lombok.Getter;
 import lombok.Setter;
-import org.checkerframework.common.aliasing.qual.Unique;
 import org.springframework.format.annotation.DateTimeFormat;
 
+import javax.persistence.EnumType;
+import javax.persistence.Enumerated;
 import javax.validation.constraints.*;
 import java.time.LocalDate;
 
@@ -14,6 +15,7 @@ import java.time.LocalDate;
 
 public class NewStudentDto {
 
+    private Long id;
     @NotBlank(message = "first name is mandatory")
     @Size(min = 3, max = 25, message = "length must be between  between {min} and {max}")
     private String firstName;
@@ -21,6 +23,7 @@ public class NewStudentDto {
     @NotBlank(message = "last name is mandatory")
     @Size(min = 3, max = 25, message = "length must be between  between {min} and {max}")
     private String lastName;
+    @Enumerated(EnumType.STRING)
     private Gender gender;
 
     @DateTimeFormat(pattern = "yyyy-MM-dd")
@@ -33,13 +36,10 @@ public class NewStudentDto {
     private String email;
     @NotBlank(message = "username cannot be empty")
     private String username;
-    @Size(min = 4, message = "password length must be greater than 4")
-    private String password;
-    @Size(min = 4, message = "password length must be greater than 4")
-    private String confirmPassword;
 
 
-    public NewStudentDto(String firstName, String lastName, Gender gender, LocalDate birthdate, String email) {
+    public NewStudentDto(Long id, String firstName, String lastName, Gender gender, LocalDate birthdate, String email) {
+        this.id = id;
         this.firstName = firstName;
         this.lastName = lastName;
         this.gender = gender;
