@@ -11,7 +11,6 @@ function generateRandomJoke(URL) {
     fetch(URL, {
         method: 'GET', headers: {
             Accept: "application/json",
-            // 'Accept': 'text/plain',
             ...csrfToken()
 
         }

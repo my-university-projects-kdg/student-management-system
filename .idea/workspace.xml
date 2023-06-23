@@ -8,57 +8,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="63504500-8183-4f9c-875c-2ab43582f574" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/repository/StudentGroupRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/js/addStudentToCourseOrGroup.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/static/images/bg3.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/templates/blog/blog.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/templates/blog/index.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/build.gradle" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/logs/spring-boot-logger.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/spring-boot-logger.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/ClientController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/ClientController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/StudentsController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/StudentsController.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/UsersController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/UsersController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/dtos/NewStudentDto.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/dtos/NewStudentDto.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/dtos/RegisterDto.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/dtos/RegisterDto.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/dtos/StudentDto.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/dtos/StudentDto.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/mvc/StudentController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/mvc/StudentController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/mvc/UserController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/mvc/UserController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/domain/Student.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/domain/Student.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/repository/StudentRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/repository/StudentRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/security/CustomUserDetailsService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/security/CustomUserDetailsService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/security/WebSecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/security/WebSecurityConfig.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/service/StudentGroupServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/service/StudentGroupServiceImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/service/StudentService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/service/StudentService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/service/StudentServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/service/StudentServiceImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/js/addStudentsToCourse.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/js/students.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/js/add_course.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/js/add_course.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/js/add_student.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/js/add_student.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/js/courses.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/js/courses.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/js/login.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/js/login.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/js/modules/csrf.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/js/modules/csrf.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/js/modules/handle_request.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/js/modules/lib.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/js/modules/lib.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/js/removeStudentFromCourse.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/js/removeStudentFromGroupOrCourse.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/js/removeStudentFromGroupOrCourse.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/js/search_objects.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/js/search_objects.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/js/site.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/js/site.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/application.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/add_student.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/templates/add_student.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/add_studentToCourseOrGroup.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/templates/student_group_course.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/courses.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/templates/courses.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/courses_csv.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/templates/courses_csv.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/fragments/includes.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/templates/fragments/includes.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/home.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/templates/home.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/login.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/templates/login.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/student_profile.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/templates/student_profile.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/students.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/templates/students.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/scss/_variables.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/scss/_variables.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/js/jokes_of_the_day.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/js/jokes_of_the_day.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/scss/site.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/scss/site.scss" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/students.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/webpack.config.js" beforeDir="false" afterPath="$PROJECT_DIR$/webpack.config.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -341,7 +295,7 @@
       <workItem from="1687249534111" duration="58932000" />
       <workItem from="1687370507436" duration="171000" />
       <workItem from="1687370715315" duration="494000" />
-      <workItem from="1687371409758" duration="13548000" />
+      <workItem from="1687371409758" duration="16328000" />
     </task>
     <servers />
   </component>

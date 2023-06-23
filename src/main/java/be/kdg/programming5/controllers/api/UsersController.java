@@ -16,23 +16,15 @@ import javax.validation.Valid;
 @RequestMapping("/api")
 public class UsersController {
     private final UserService userService;
-    private final Faker faker;
 
     @Autowired
     public UsersController(UserService userService) {
         this.userService = userService;
-        faker = new Faker();
     }
 
     @PostMapping("register")
     public ResponseEntity<User> registerUser(@Valid @RequestBody RegisterDto registrationDto) {
         userService.createNewUser(registrationDto.getFirstName() + registrationDto.getLastName(), registrationDto.getPassword());
         return new ResponseEntity<>(HttpStatus.CREATED);
-    }
-
-    @GetMapping(value = "jokes/random", produces = MediaType.TEXT_PLAIN_VALUE)
-    @ResponseBody
-    public String getRandomJoke() {
-        return faker.chuckNorris().fact();
     }
 }
