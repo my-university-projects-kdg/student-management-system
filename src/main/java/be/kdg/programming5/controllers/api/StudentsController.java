@@ -1,7 +1,8 @@
 package be.kdg.programming5.controllers.api;
 
 import be.kdg.programming5.controllers.api.dtos.*;
-import be.kdg.programming5.security.AdminOnly;
+import be.kdg.programming5.security.permission.AdminOnly;
+import be.kdg.programming5.security.permission.StudentOnly;
 import be.kdg.programming5.service.StudentService;
 import be.kdg.programming5.service.UserService;
 import lombok.extern.slf4j.Slf4j;
@@ -107,6 +108,13 @@ public class StudentsController {
         var student = studentService.getStudentWithGroupAndCourses(studentId);
         var group = new StudentGroupDto(student.getGroup().getId(), student.getGroup().getName(), student.getGroup().getSeats());
         return new ResponseEntity<>(modelMapper.map(group, StudentGroupDto.class), HttpStatus.OK);
+    }
+
+    @GetMapping("{studentId}/profile")
+    @StudentOnly
+    public ResponseEntity<StudentDto> editStudentProfile(@PathVariable Long studentId) {
+
+        studentService.updateStudent();
     }
 
 }

@@ -3,63 +3,132 @@
 <head>
     <meta charset="ISO-8859-1">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Add new Student</title>
+    <title>Profile</title>
     <thymeleaf th:replace="~{fragments/includes :: meta_script_link}"></thymeleaf>
     <thymeleaf th:replace="~{fragments/includes :: meta_script}"></thymeleaf>
+    <script type="module" src="/js/bundle-edit-student.js" defer></script>
+
 <body>
 <div th:replace="~{fragments/includes::my-nav}"></div>
+<div class="container" th:object="${student}">
+    <div class="row d-flex justify-content-between align-content-center">
+        <div class="row my-5">
+            <div class="col-lg-4">
+                <div class="rounded-top text-white d-flex flex-row"
+                     style="background-color: #000; height:200px;">
+                    <div class="ms-4 mt-5 d-flex flex-column" style="width: 150px;">
+                        <img src="/images/terricks-noah-vId1rcPmSz0-unsplash.jpg"
+                             alt="Generic placeholder image" class="img-fluid img-thumbnail mt-4 mb-2"
+                             style="width: 150px; height: 200px;">
+                    </div>
+                    <div class="ms-3" style="margin-top: 130px;">
+                        <h5 class="student_name" th:text="${student.getFirstName() + ' '+student.getLastName()}"></h5>
+                        <p class="student_email" th:text="${student.getEmail()}">New York</p>
+                    </div>
+                </div>
+                <div class="p-4 text-black" style="background-color: #f8f9fa;">
+                    <div class="d-flex justify-content-end text-center py-1">
+                        <div class="px-3">
+                            <p class="mb-1 h5 student_ID" th:text="${student.getId()}">1026</p>
+                            <h5 class="student_ID"> Student ID</h5>
+                        </div>
+                    </div>
+                </div>
+                <button type="button" class=" m-2 btn btn-outline-dark btn-sm edit-student-profile-btn">
+                    Edit profile
+                </button>
+            </div>
+            <div class="col-lg-8 card align-content-center" id="editFormContainer" style="display: none;">
+                <form id="editForm" class="my-2">
+                    <div class="form-group row">
+                        <label for="firstName" class="col-sm-3 col-form-label">First Name</label>
+                        <div class="col-sm-9">
+                            <input type="text"
+                                   th:value="${student.getFirstName()}"
+                                   class="form-control"
+                                   id="firstName"
+                                   required>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="form-group row">
+                        <label for="lastName" class="col-sm-3 col-form-label">Last Name</label>
+                        <div class="col-sm-9">
+                            <input type="text" th:value="${student.getLastName()}" class="form-control" id="lastName"
+                                   required>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="form-group row">
+                        <label for="email" class="col-sm-3 col-form-label">Email</label>
+                        <div class="col-sm-9">
+                            <input type="email" th:value="${student.getEmail()}" class="form-control" id="email" required>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="form-group row">
+                        <label for="gender" class="col-sm-3 col-form-label">Gender</label>
+                        <div class="col-sm-9">
+                            <select th:value="${student.getGender().name()}" class="form-control" id="gender" required>
+                                <option value="male">Male</option>
+                                <option value="female">Female</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button type="button" class="btn btn-primary student-profile-save-btn">Save</button>
+                    <button type="button" class="btn btn-secondary student-profile-cancel-btn">Cancel</button>
+                </form>
+            </div>
+        </div>
 
-<!--<div class="container ">-->
+        <div class="col">
+            <div class="gallery-container justify-content-center">
+                <p class="gallery-p ">Enrolled Courses</p>
+            </div>
+            <div class="d-flex  justify-content-evenly flex-wrap">
+                <div class="card text-center my-5">
+                    <div class="card-header">Featured</div>
+                    <div class="card-body">
+                        <h5 class="card-title">Special title treatment</h5>
+                        <p class="card-text">With supporting text below as a natural lead-in to additional
+                            content.</p>
+                        <a href="#" class="btn btn-primary">dis-enroll</a>
+                    </div>
+                    <div class="card-footer text-muted">2 days ago</div>
+                </div>
+                <div class="card text-center my-5">
+                    <div class="card-header">Featured</div>
+                    <div class="card-body">
+                        <h5 class="card-title">Special title treatment</h5>
+                        <p class="card-text">With supporting text below as a natural lead-in to additional content.</p>
+                        <a href="#" class="btn btn-primary">dis-enroll</a>
+                    </div>
+                    <div class="card-footer text-muted">2 days ago</div>
+                </div>
+                <div class="card text-center my-5">
+                    <div class="card-header">Featured</div>
+                    <div class="card-body">
+                        <h5 class="card-title">Special title treatment</h5>
+                        <p class="card-text">With supporting text below as a natural lead-in to additional
+                            content.</p>
+                        <a href="#" class="btn btn-primary">dis-enroll</a>
+                    </div>
+                    <div class="card-footer text-muted">2 days ago</div>
+                </div>
+                <div class="card text-center my-5">
+                    <div class="card-header">Featured</div>
+                    <div class="card-body">
+                        <h5 class="card-title">Special title treatment</h5>
+                        <p class="card-text">With supporting text below as a natural lead-in to additional
+                            content.</p>
+                        <a href="#" class="btn btn-primary">dis-enroll</a>
+                    </div>
+                    <div class="card-footer text-muted">2 days ago</div>
+                </div>
+            </div>
+        </div>
+    </div>
 
-<!--    <h3 class="title my-4"-->
-<!--        th:text="${ student.lastName +' Profile' }">-->
-<!--        Profile-->
-<!--    </h3>-->
-<!--    &lt;!&ndash;        <table class="table-responsive-md table-hover">&ndash;&gt;-->
-<!--    <table class="table table-striped table-hover">-->
-<!--        <tr>-->
-<!--            <th>Student ID</th>-->
-<!--            <td th:text="${student.getId()}"></td>-->
-<!--        </tr>-->
-<!--        <tr>-->
-<!--            <th>First Name</th>-->
-<!--            <td th:text="${student.getFirstName()}"></td>-->
-<!--        </tr>-->
-<!--        <tr>-->
-<!--            <th>Last Name</th>-->
-<!--            <td th:text="${student.getLastName()}"></td>-->
-<!--        </tr>-->
-<!--        <tr>-->
-<!--            <th>Email</th>-->
-<!--            <td th:text="${student.getEmail()}"></td>-->
-<!--        </tr>-->
-<!--        <tr>-->
-<!--            <th>Gender</th>-->
-<!--            <td th:text="${student.getGender()}"></td>-->
-<!--        </tr>-->
-<!--        <tr>-->
-<!--            <th>Birthdate</th>-->
-<!--            <td th:text="${student.getBirthdate()}"></td>-->
-<!--        </tr>-->
-<!--    </table>-->
-<!--    <table class="table table-condensed table-striped justify-content-center">-->
-<!--        <thead class="table-header">-->
-<!--        <tr>-->
-<!--            <th> Enrolled Courses</th>-->
-<!--        </tr>-->
-<!--        </thead>-->
-<!--        <tbody>-->
-<!--        <tr>-->
-<!--            <td>-->
-<!--                <ul th:each="course : ${student.courses}">-->
-<!--                    <li th:text="${course.name}"></li>-->
-<!--                </ul>-->
-<!--            </td>-->
-<!--        </tr>-->
-<!--        </tbody>-->
-<!--    </table>-->
-<!--</div>-->
-
-<footer class="blockquote-footer" th:insert="~{fragments/includes::footer} "></footer>
+    <footer class="blockquote-footer" th:insert="~{fragments/includes::footer} "></footer>
 </body>
 </html>

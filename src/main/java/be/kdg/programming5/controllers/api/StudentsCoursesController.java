@@ -1,6 +1,6 @@
 package be.kdg.programming5.controllers.api;
 
-import be.kdg.programming5.security.AdminOnly;
+import be.kdg.programming5.security.permission.AdminOnly;
 import be.kdg.programming5.service.StudentCourseService;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

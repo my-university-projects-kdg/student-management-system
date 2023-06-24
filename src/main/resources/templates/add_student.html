@@ -1,5 +1,7 @@
 <!DOCTYPE HTML>
-<html xmlns:th="http://www.thymeleaf.org" lang="">
+<html xmlns:th="http://www.thymeleaf.org" lang=""
+      xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+
 <head>
     <title>Add student</title>
     <thymeleaf th:replace="~{fragments/includes :: meta_script_link}"></thymeleaf>
@@ -11,7 +13,7 @@
 
 
 <div th:replace="~{fragments/includes::my-nav}"></div>
-<div class="container">
+<div class="container" sec:authorize="hasRole('ROLE_ADMIN')">
     <section>
         <div class="row d-flex justify-content-center align-items-center">
             <div class="col-lg-8 col-xl-6">

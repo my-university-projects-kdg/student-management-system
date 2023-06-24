@@ -38,4 +38,5 @@ public interface StudentService {
     String getDefaultPassword();
 
     Student getStudentIdByUserId(Long userId);
+    Student getStudentByUsername(String username);
 }

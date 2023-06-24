@@ -1,19 +1,13 @@
 package be.kdg.programming5.service;
 
-import be.kdg.programming5.domain.Course;
 import be.kdg.programming5.domain.User;
 import be.kdg.programming5.repository.UserRepository;
-import be.kdg.programming5.security.ApplicationUserRole;
-import org.springframework.data.domain.Page;
-import org.springframework.data.domain.PageRequest;
-import org.springframework.data.domain.Pageable;
-import org.springframework.data.domain.Sort;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 
 import java.util.Optional;
 
-import static be.kdg.programming5.security.ApplicationUserRole.STUDENT;
+import static be.kdg.programming5.security.permission.ApplicationUserRole.STUDENT;
 
 @Service
 public class UserServiceImpl implements UserService {

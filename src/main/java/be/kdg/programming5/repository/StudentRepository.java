@@ -37,4 +37,8 @@ public interface StudentRepository extends JpaRepository<Student, Long> {
     void register(Long userId, String firstName, String lastName, String gender, LocalDate birthdate, String email);
 
     Student findStudentByUserId(long userId);
+
+    @Query(value = "SELECT s FROM Student s LEFT JOIN FETCH s.user u WHERE u.username = :username")
+    Student findStudentByUsername(String username);
+
 }

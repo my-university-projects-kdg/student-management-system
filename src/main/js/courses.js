@@ -108,7 +108,7 @@ function processActualCourseData(course) {
                              <td>${student.firstName}</td>
                              <td>${student.lastName}</td>
                                 <td sec:authorize="hasRole('ROLE_ADMIN')">
-                                    <button id="dis-enroll" class="btn btn-outline-dark">Disenroll</button>
+                                    <button  id="dis-enroll" class="btn btn-outline-dark">Disenroll</button>
                                 </td>
                            </tr>`;
                     }

@@ -1,4 +1,4 @@
-package be.kdg.programming5.security;
+package be.kdg.programming5.security.permission;
 
 
 import com.google.common.collect.Sets;
@@ -7,7 +7,7 @@ import org.springframework.security.core.authority.SimpleGrantedAuthority;
 import java.util.Set;
 import java.util.stream.Collectors;
 
-import static be.kdg.programming5.security.ApplicationUserPermission.*;
+import static be.kdg.programming5.security.permission.ApplicationUserPermission.*;
 
 public enum ApplicationUserRole {
     STUDENT(Sets.newHashSet()),

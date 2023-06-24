@@ -1,10 +1,12 @@
 package be.kdg.programming5.controllers.mvc;
 
 import be.kdg.programming5.controllers.mvc.viewmodels.GroupViewModel;
+import be.kdg.programming5.security.permission.AdminOnly;
 import be.kdg.programming5.service.GroupService;
 import be.kdg.programming5.service.SessionHistoryService;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.*;
@@ -26,6 +28,7 @@ public class GroupController {
     }
 
     @GetMapping()
+    @PreAuthorize("hasAnyRole('ADMIN_TRAINEE','ADMIN')")
     public String showGroupList(Model model, HttpServletRequest request) {
         sessionHistoryService.addSessionToHistory(request.getRequestURI());
         model.addAttribute("groups", groupService.getAllGroup());
@@ -35,6 +38,7 @@ public class GroupController {
     }
 
     @GetMapping("add")
+    @AdminOnly
     public ModelAndView newGroup() {
         var mav = new ModelAndView();
         mav.setViewName("add_group");

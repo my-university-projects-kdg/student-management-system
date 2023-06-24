@@ -1,4 +1,4 @@
-package be.kdg.programming5.security;
+package be.kdg.programming5.security.permission;
 
 import org.springframework.security.access.prepost.PreAuthorize;
 
@@ -9,6 +9,6 @@ import java.lang.annotation.Target;
 
 @Retention(RetentionPolicy.RUNTIME)
 @Target(ElementType.METHOD)
-@PreAuthorize("hasRole('ROLE_ADMIN')")
-public @interface AdminOnly {
+@PreAuthorize("hasRole('ROLE_STUDENT')")
+public @interface StudentOnly {
 }

@@ -1,15 +1,21 @@
 package be.kdg.programming5.controllers.mvc;
 
 
+import be.kdg.programming5.security.permission.AdminOnly;
+import be.kdg.programming5.security.permission.AdminTrainer;
+import be.kdg.programming5.security.permission.StudentOnly;
 import be.kdg.programming5.service.CourseService;
 import be.kdg.programming5.service.GroupService;
 import be.kdg.programming5.service.StudentService;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.context.annotation.SessionScope;
 import org.springframework.web.servlet.ModelAndView;
+
+import java.security.Principal;
 
 
 /**
@@ -38,6 +44,7 @@ public class StudentController {
 
 
     @GetMapping()
+    @PreAuthorize("hasAnyRole('ADMIN_TRAINEE','ADMIN')")
     public ModelAndView showStudentsPage(@RequestParam(defaultValue = "0") int pageNumber) {
 
         var mav = new ModelAndView();
@@ -48,29 +55,25 @@ public class StudentController {
     }
 
     @GetMapping(value = "add")
-    public ModelAndView addStation() {
+    @AdminOnly
+    public ModelAndView addStudent() {
         var mav = new ModelAndView();
         mav.setViewName("add_student");
         return mav;
     }
 
     @GetMapping(value = "profile")
-    public ModelAndView showStudentProfile(@RequestParam Long studentId) {
+    @StudentOnly
+    public ModelAndView showStudentProfile(Principal principal) {
+        System.out.println(principal);
         var mav = new ModelAndView();
         mav.setViewName("student_profile");
-        mav.addObject("student", studentService.getStudentById(studentId));
-        return mav;
-    }
-
-    @GetMapping(value = "blog")
-    public ModelAndView showBlog(@RequestParam Long studentId) {
-        var mav = new ModelAndView();
-        mav.setViewName("blog/index");
-        mav.addObject("student", studentService.getStudentById(studentId));
+        mav.addObject("student", studentService.getStudentByUsername(principal.getName()));
         return mav;
     }
 
     @GetMapping("{studentId}")
+    @AdminOnly
     public ModelAndView showAddStudentsToCoursesPages(@PathVariable Long studentId) {
         var mav = new ModelAndView();
         mav.setViewName("student_group_course");
@@ -79,5 +82,6 @@ public class StudentController {
         mav.addObject("courses", courseService.getAllCourses());
         return mav;
     }
+
 }
 

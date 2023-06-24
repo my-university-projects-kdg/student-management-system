@@ -1,4 +1,4 @@
-package be.kdg.programming5.security;
+package be.kdg.programming5.security.config;
 
 import be.kdg.programming5.service.UserService;
 import org.springframework.security.core.userdetails.UserDetails;

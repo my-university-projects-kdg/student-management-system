@@ -1,4 +1,4 @@
-package be.kdg.programming5.security;
+package be.kdg.programming5.security.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
@@ -32,7 +32,7 @@ public class WebSecurityConfig {
                         auths ->
                                 auths
                                         .antMatchers("/register", "/css/**","/images/**", "/js/**", "/webjars/**", "#").permitAll()
-                                        .regexMatchers("/courses_csv").hasRole(ApplicationUserRole.ADMIN.name())
+//                                        .regexMatchers("/courses_csv").hasRole(ApplicationUserRole.ADMIN.name())
                                         .antMatchers("/", "/courses", "/groups", "/register").permitAll()
                                         .antMatchers("/api/courses/add", "/api/courses/search").permitAll()//this is being permitted to test the client
                                         .anyRequest()

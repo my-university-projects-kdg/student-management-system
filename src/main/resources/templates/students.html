@@ -17,7 +17,7 @@
 <main>
     <div class="container">
         <div class="container-fluid mt-5">
-            <div class="  col-8 justify-items-md-center" sec:authorize="hasRole('ROLE_ADMIN')">
+            <div class="  col-8 justify-items-md-center" sec:authorize="hasAnyRole('ROLE_ADMIN','ROLE_ADMIN_TRAINEE')">
                 <h3>Search Students</h3>
                 <label for="searchValue" class="form-label">Enter a part of a student's name </label>
                 <input id="searchValue" class="form-control">

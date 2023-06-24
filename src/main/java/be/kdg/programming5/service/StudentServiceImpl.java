@@ -156,5 +156,10 @@ public class StudentServiceImpl implements StudentService {
     public Student getStudentIdByUserId(Long userId) {
         return studentRepository.findStudentByUserId(userId);
     }
+    @Override
+    public Student getStudentByUsername(String username){
+        return studentRepository.findStudentByUsername(username);
+
+    }
 }
 

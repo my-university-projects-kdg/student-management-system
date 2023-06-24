@@ -10,7 +10,8 @@ import org.springframework.stereotype.Component;
 import java.util.ArrayList;
 import java.util.List;
 
-import static be.kdg.programming5.security.ApplicationUserRole.ADMIN;
+import static be.kdg.programming5.security.permission.ApplicationUserRole.ADMIN;
+import static be.kdg.programming5.security.permission.ApplicationUserRole.ADMIN_TRAINEE;
 
 @Component
 public class Seeder implements CommandLineRunner {
@@ -28,8 +29,7 @@ public class Seeder implements CommandLineRunner {
 
         List<User> admins = new ArrayList<>(List.of(
                 new User("admin", "admin", ADMIN),
-                new User("admin1", "admin12", ADMIN),
-                new User("admin2", "admin23", ADMIN)
+                new User("nojar", "nojar", ADMIN_TRAINEE)
         ));
         admins.forEach(admin -> {
             admin.setPassword(encoder.encode(admin.getPassword()));
