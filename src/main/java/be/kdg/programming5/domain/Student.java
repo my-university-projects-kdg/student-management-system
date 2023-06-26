@@ -18,7 +18,8 @@ import java.util.*;
  * on 07 07/10/2022
  */
 
-@Getter@ToString
+@Getter
+//@ToString
 @AllArgsConstructor
 @Entity(name = "Student")
 @Table(name = "students")

@@ -1,15 +1,20 @@
 package be.kdg.programming5.controllers.api;
 
 import be.kdg.programming5.controllers.api.dtos.*;
-import be.kdg.programming5.security.permission.AdminOnly;
-import be.kdg.programming5.security.permission.StudentOnly;
+import be.kdg.programming5.config.security.permission.AdminOnly;
+import be.kdg.programming5.config.security.permission.ApplicationUserRole;
+import be.kdg.programming5.config.security.permission.StudentOnly;
+import be.kdg.programming5.service.StudentCourseService;
 import be.kdg.programming5.service.StudentService;
 import be.kdg.programming5.service.UserService;
+import be.kdg.programming5.util.notification.CourseRequest;
+import be.kdg.programming5.util.notification.NotificationHandler;
 import lombok.extern.slf4j.Slf4j;
 import org.modelmapper.ModelMapper;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
+import org.springframework.messaging.simp.SimpMessagingTemplate;
 import org.springframework.web.bind.annotation.*;
 
 import javax.validation.Valid;
@@ -21,14 +26,21 @@ import java.util.stream.Collectors;
 @RequestMapping("/api/students")
 public class StudentsController {
     private final StudentService studentService;
+    private final StudentCourseService studentCourseService;
+    private final NotificationHandler notificationHandler;
     private final UserService userService;
     private final ModelMapper modelMapper;
+    private final SimpMessagingTemplate messagingTemplate;
 
     @Autowired
-    public StudentsController(StudentService studentService, UserService userService, ModelMapper modelMapper) {
+    public StudentsController(StudentService studentService, StudentCourseService studentCourseService, NotificationHandler notificationHandler, UserService userService, ModelMapper modelMapper,
+                              SimpMessagingTemplate messagingTemplate) {
         this.studentService = studentService;
+        this.studentCourseService = studentCourseService;
+        this.notificationHandler = notificationHandler;
         this.userService = userService;
         this.modelMapper = modelMapper;
+        this.messagingTemplate = messagingTemplate;
     }
 
     @GetMapping("{studentId}")
@@ -95,7 +107,7 @@ public class StudentsController {
     }
 
     @GetMapping("{studentId}/enrolled-courses")
-    @AdminOnly
+//    @AdminOnly
     public ResponseEntity<List<StudentCoursesDto>> getEnrolledCourses(@PathVariable Long studentId) {
         var student = studentService.getStudentWithGroupAndCourses(studentId);
         var enrolledCourses = student.getCourses();
@@ -110,11 +122,46 @@ public class StudentsController {
         return new ResponseEntity<>(modelMapper.map(group, StudentGroupDto.class), HttpStatus.OK);
     }
 
-    @GetMapping("{studentId}/profile")
+    @PostMapping("{studentId}/profile")
     @StudentOnly
-    public ResponseEntity<StudentDto> editStudentProfile(@PathVariable Long studentId) {
+    public ResponseEntity<StudentDto> editStudentProfile(@PathVariable Long studentId, @RequestBody StudentDto studentDto) {
+        var student = studentService.getStudentById(studentId);
+        if (student != null) {
+            studentService.updateStudent(
+                    studentId, studentDto.getFirstName(),
+                    studentDto.getLastName(), studentDto.getGender(),
+                    studentDto.getBirthdate(), studentDto.getEmail());
+            return new ResponseEntity<>(modelMapper.map(studentDto, StudentDto.class), HttpStatus.OK);
+        } else {
+            return new ResponseEntity<>(HttpStatus.NOT_FOUND);
+        }
+    }
 
-        studentService.updateStudent();
+    @PostMapping("{studentId}/dis-enrollment/request/{courseId}")
+    @StudentOnly
+    public ResponseEntity<Void> courseDis_enrollmentRequest(@PathVariable Long studentId, @PathVariable Long courseId) {
+        var notification = new CourseRequest("I want to dis-enroll", studentId, courseId);
+        var admins = userService.getUserByRole(ApplicationUserRole.ADMIN);
+        admins.forEach(admin -> notificationHandler.sendToSpecificUser(notification, admin));
+        return new ResponseEntity<>(HttpStatus.OK);
+
+    }
+
+
+    @PostMapping("{studentId}/enrollment/accept/{courseId}")
+    @AdminOnly
+    public ResponseEntity<Void> acceptCourseEnrollmentRequest(@PathVariable Long studentId, @PathVariable Long courseId) {
+        if (studentCourseService.existStudent(studentId) && studentCourseService.existCourse(courseId)) {
+            studentCourseService.addStudentToCourse(courseId, studentId);
+
+            // Send notification to the student
+            var notification = new CourseRequest("Your enrollment request has been accepted", studentId, courseId);
+            messagingTemplate.convertAndSendToUser(studentId.toString(), "/topic/student", notification);
+
+            return new ResponseEntity<>(HttpStatus.OK);
+        } else {
+            return new ResponseEntity<>(HttpStatus.NOT_FOUND);
+        }
     }
 
 }

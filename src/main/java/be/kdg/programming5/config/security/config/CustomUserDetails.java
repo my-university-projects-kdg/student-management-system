@@ -1,4 +1,4 @@
-package be.kdg.programming5.security.config;
+package be.kdg.programming5.config.security.config;
 
 import org.springframework.security.core.GrantedAuthority;
 import org.springframework.security.core.userdetails.User;

@@ -1,9 +1,8 @@
 package be.kdg.programming5.controllers.mvc;
 
 
-import be.kdg.programming5.security.permission.AdminOnly;
-import be.kdg.programming5.security.permission.AdminTrainer;
-import be.kdg.programming5.security.permission.StudentOnly;
+import be.kdg.programming5.config.security.permission.AdminOnly;
+import be.kdg.programming5.config.security.permission.StudentOnly;
 import be.kdg.programming5.service.CourseService;
 import be.kdg.programming5.service.GroupService;
 import be.kdg.programming5.service.StudentService;

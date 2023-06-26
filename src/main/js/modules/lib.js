@@ -1,6 +1,7 @@
 export const countdown = (element) => {
     setTimeout(function () {
-        element.style.display = "none";
+        // element.style.display = "none";
+        element.innerHTML = ' '
     }, 5000);
 }
 

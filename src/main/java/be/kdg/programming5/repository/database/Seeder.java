@@ -10,8 +10,8 @@ import org.springframework.stereotype.Component;
 import java.util.ArrayList;
 import java.util.List;
 
-import static be.kdg.programming5.security.permission.ApplicationUserRole.ADMIN;
-import static be.kdg.programming5.security.permission.ApplicationUserRole.ADMIN_TRAINEE;
+import static be.kdg.programming5.config.security.permission.ApplicationUserRole.ADMIN;
+import static be.kdg.programming5.config.security.permission.ApplicationUserRole.ADMIN_TRAINEE;
 
 @Component
 public class Seeder implements CommandLineRunner {

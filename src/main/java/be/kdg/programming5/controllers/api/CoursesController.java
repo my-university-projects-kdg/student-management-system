@@ -4,7 +4,7 @@ import be.kdg.programming5.controllers.api.dtos.CourseDto;
 import be.kdg.programming5.controllers.api.dtos.CourseStudentDto;
 import be.kdg.programming5.controllers.api.dtos.NewCourseDto;
 import be.kdg.programming5.exception.CourseNameAlreadyExistsException;
-import be.kdg.programming5.security.permission.AdminOnly;
+import be.kdg.programming5.config.security.permission.AdminOnly;
 import be.kdg.programming5.service.CourseService;
 import lombok.extern.slf4j.Slf4j;
 import org.modelmapper.ModelMapper;

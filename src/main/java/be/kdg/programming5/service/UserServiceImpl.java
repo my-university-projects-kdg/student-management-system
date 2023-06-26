@@ -2,12 +2,14 @@ package be.kdg.programming5.service;
 
 import be.kdg.programming5.domain.User;
 import be.kdg.programming5.repository.UserRepository;
+import be.kdg.programming5.config.security.permission.ApplicationUserRole;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 
+import java.util.List;
 import java.util.Optional;
 
-import static be.kdg.programming5.security.permission.ApplicationUserRole.STUDENT;
+import static be.kdg.programming5.config.security.permission.ApplicationUserRole.STUDENT;
 
 @Service
 public class UserServiceImpl implements UserService {
@@ -36,9 +38,19 @@ public class UserServiceImpl implements UserService {
 
     @Override
     public User createNewUser(String username, String password) {
-        User user = new User(username, passwordEncoder.encode(password) ,STUDENT);
+        User user = new User(username, passwordEncoder.encode(password), STUDENT);
         return userRepository.save(user);
 
+    }
+
+    @Override
+    public User getUserByStudentId(Long studentId) {
+        return userRepository.findUserByStudentId(studentId);
+    }
+
+    @Override
+    public List<User> getUserByRole(ApplicationUserRole role) {
+        return userRepository.getUserByRoleEquals(role);
     }
 
 }

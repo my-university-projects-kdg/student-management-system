@@ -2,7 +2,7 @@ package be.kdg.programming5.controllers.api;
 
 import be.kdg.programming5.controllers.api.dtos.GroupDto;
 import be.kdg.programming5.controllers.api.dtos.NewGroupDto;
-import be.kdg.programming5.security.permission.AdminOnly;
+import be.kdg.programming5.config.security.permission.AdminOnly;
 import be.kdg.programming5.service.GroupService;
 import lombok.extern.slf4j.Slf4j;
 import org.modelmapper.ModelMapper;

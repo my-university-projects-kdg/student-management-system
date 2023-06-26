@@ -1,4 +1,4 @@
-package be.kdg.programming5.security.permission;
+package be.kdg.programming5.config.security.permission;
 
 public enum ApplicationUserPermission {
     STUDENT_READ("student:read"),

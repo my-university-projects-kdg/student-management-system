@@ -1,4 +1,4 @@
-package be.kdg.programming5.security.permission;
+package be.kdg.programming5.config.security.permission;
 
 import org.springframework.security.access.prepost.PreAuthorize;
 

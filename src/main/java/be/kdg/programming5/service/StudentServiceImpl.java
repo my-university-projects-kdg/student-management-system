@@ -102,7 +102,7 @@ public class StudentServiceImpl implements StudentService {
     @Transactional
     public void updateStudent(Long id, String firstName, String lastName, Gender gender, LocalDate dob, String email) {
         studentRepository.update(id, firstName, lastName, gender, dob, email);
-        new Student(firstName, lastName, gender, dob, email);
+//        new Student(firstName, lastName, gender, dob, email);
     }
 
     /**

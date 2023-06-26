@@ -1,10 +1,9 @@
 package be.kdg.programming5.service;
 
-import be.kdg.programming5.domain.Course;
 import be.kdg.programming5.domain.User;
-import org.springframework.data.domain.Page;
-import org.springframework.data.domain.Sort;
+import be.kdg.programming5.config.security.permission.ApplicationUserRole;
 
+import java.util.List;
 import java.util.Optional;
 
 public interface UserService {
@@ -17,4 +16,7 @@ public interface UserService {
 
     User createNewUser(String username, String password);
 
+    User getUserByStudentId(Long studentId);
+
+    List<User> getUserByRole(ApplicationUserRole role);
 }

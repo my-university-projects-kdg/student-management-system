@@ -1,7 +1,7 @@
 package be.kdg.programming5.controllers.mvc;
 
 import be.kdg.programming5.controllers.mvc.viewmodels.GroupViewModel;
-import be.kdg.programming5.security.permission.AdminOnly;
+import be.kdg.programming5.config.security.permission.AdminOnly;
 import be.kdg.programming5.service.GroupService;
 import be.kdg.programming5.service.SessionHistoryService;
 import lombok.extern.slf4j.Slf4j;
