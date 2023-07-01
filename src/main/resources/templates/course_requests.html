@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="ISO-8859-1">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Profile</title>
+    <thymeleaf th:replace="~{fragments/includes :: meta_script_link}"></thymeleaf>
+    <script type="module" src="/js/bundle-showAllCourseRequest.js" defer></script>
+
+</head>
+<div th:replace="~{fragments/includes::my-nav}"></div>
+<body>
+<div class="container">
+    <div class="row d-flex justify-content-center align-items-center">
+        <div class="card-header justify-content-center mt-5">
+            <h4 >Enroll/Disenroll Requests</h4>
+        </div>
+        <div id="requestsContainer"></div>
+    </div>
+</div>
+</body>
+</html>

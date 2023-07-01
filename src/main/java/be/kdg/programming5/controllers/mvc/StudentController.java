@@ -82,5 +82,12 @@ public class StudentController {
         return mav;
     }
 
+    @GetMapping("course-requests")
+    @AdminOnly
+    public ModelAndView showCourseRequestPage() {
+        var mav = new ModelAndView();
+        mav.setViewName("course_requests");
+        return mav;
+    }
 }
 

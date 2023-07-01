@@ -8,47 +8,16 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="63504500-8183-4f9c-875c-2ab43582f574" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/js/studentProfile.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/build.gradle" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/logs/archived/spring-boot-logger-2023-03-25.0.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/archived/spring-boot-logger-2023-03-25.0.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/logs/archived/spring-boot-logger-2023-03-26.0.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/archived/spring-boot-logger-2023-03-26.0.log" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/logs/spring-boot-logger.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/spring-boot-logger.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/StudentProjectApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/StudentProjectApplication.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/CoursesController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/CoursesController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/GroupsController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/GroupsController.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/StudentsController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/StudentsController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/StudentsCoursesController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/StudentsCoursesController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/StudentsGroupsController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/StudentsGroupsController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/mvc/CourseController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/mvc/CourseController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/mvc/GroupController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/mvc/GroupController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/mvc/StudentController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/mvc/StudentController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/domain/Student.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/domain/Student.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/domain/User.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/domain/User.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/repository/UserRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/repository/UserRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/repository/database/Seeder.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/repository/database/Seeder.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/security/config/CustomUserDetails.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/config/security/config/CustomUserDetails.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/security/config/CustomUserDetailsService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/config/security/config/CustomUserDetailsService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/security/config/PasswordConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/config/security/config/PasswordConfig.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/security/config/WebSecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/config/security/config/WebSecurityConfig.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/security/permission/AdminOnly.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/config/security/permission/AdminOnly.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/security/permission/AdminTrainer.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/config/security/permission/AdminTrainer.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/security/permission/ApplicationUserPermission.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/config/security/permission/ApplicationUserPermission.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/security/permission/ApplicationUserRole.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/config/security/permission/ApplicationUserRole.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/security/permission/StudentOnly.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/config/security/permission/StudentOnly.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/service/StudentServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/service/StudentServiceImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/service/UserService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/service/UserService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/service/UserServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/service/UserServiceImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/js/edit-student.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/js/modules/lib.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/js/modules/lib.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/application.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/static/javadoc/be/kdg/programming5/security/ApplicationSecurityConfig.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/static/javadoc/be/kdg/programming5/security/ApplicationSecurityConfig.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/static/javadoc/be/kdg/programming5/security/ApplicationUserPermission.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/static/javadoc/be/kdg/programming5/security/ApplicationUserPermission.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/static/javadoc/be/kdg/programming5/security/ApplicationUserRole.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/static/javadoc/be/kdg/programming5/security/ApplicationUserRole.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/static/javadoc/be/kdg/programming5/security/CustomUserDetails.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/static/javadoc/be/kdg/programming5/security/CustomUserDetails.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/static/javadoc/be/kdg/programming5/security/CustomUserDetailsService.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/static/javadoc/be/kdg/programming5/security/CustomUserDetailsService.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/static/javadoc/be/kdg/programming5/security/PasswordConfig.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/static/javadoc/be/kdg/programming5/security/PasswordConfig.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/static/javadoc/serialized-form.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/static/javadoc/serialized-form.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/UsersController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/UsersController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/mvc/UserController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/mvc/UserController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/util/notification/NotificationHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/util/notification/NotificationHandler.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/util/notification/repository/CourseRequestRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/util/notification/repository/CourseRequestRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/util/notification/service/CourseRequestService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/util/notification/service/CourseRequestService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/util/notification/service/CourseRequestServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/util/notification/service/CourseRequestServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/js/courseDisenrollmentRequest.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/js/courseDisenrollmentRequest.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/resources/templates/fragments/includes.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/templates/fragments/includes.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/resources/templates/student_profile.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/templates/student_profile.html" afterDir="false" />
     </list>
@@ -105,9 +74,9 @@
         <option value="CSS File" />
         <option value="Sass File" />
         <option value="SCSS File" />
-        <option value="Interface" />
-        <option value="HTML File" />
         <option value="JavaScript File" />
+        <option value="HTML File" />
+        <option value="Interface" />
         <option value="Class" />
       </list>
     </option>
@@ -126,48 +95,48 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
-    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
-    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
-    &quot;RequestMappingsPanelOrder2&quot;: &quot;2&quot;,
-    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
-    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
-    &quot;RequestMappingsPanelWidth2&quot;: &quot;75&quot;,
-    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
-    &quot;com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary&quot;: &quot;JUnit5&quot;,
-    &quot;com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.JUnit5&quot;: &quot;&quot;,
-    &quot;database.data.extractors.current.export.id&quot;: &quot;CSV-Groovy.csv.groovy&quot;,
-    &quot;database.data.extractors.current.id&quot;: &quot;CSV-Groovy.csv.groovy&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;javascript.nodejs.core.library.configured.version&quot;: &quot;18.16.0&quot;,
-    &quot;javascript.nodejs.core.library.typings.version&quot;: &quot;18.16.0&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/Users/nanaoseijnr/Be/kdg/programming5/student_project/src/main/java/be/kdg/programming5/security/roles&quot;,
-    &quot;list.type.of.created.stylesheet&quot;: &quot;SCSS&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.standard&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.standard&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Libraries&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.19218242&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;sshConsole&quot;,
-    &quot;spring.configuration.checksum&quot;: &quot;f888b361aeaa4815aa1c07a1c8624ed4&quot;,
-    &quot;ts.external.directory.path&quot;: &quot;/Users/nanaoseijnr/Library/Application Support/JetBrains/Toolbox/apps/IDEA-U/ch-0/231.9011.34/IntelliJ IDEA.app/Contents/plugins/javascript-impl/jsLanguageServicesImpl/external&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelOrder2": "2",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RequestMappingsPanelWidth2": "75",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "WebServerToolWindowFactoryState": "false",
+    "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary": "JUnit5",
+    "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.JUnit5": "",
+    "database.data.extractors.current.export.id": "CSV-Groovy.csv.groovy",
+    "database.data.extractors.current.id": "CSV-Groovy.csv.groovy",
+    "git-widget-placeholder": "master",
+    "javascript.nodejs.core.library.configured.version": "18.16.0",
+    "javascript.nodejs.core.library.typings.version": "18.16.0",
+    "last_opened_file_path": "/Users/nanaoseijnr/Be/kdg/programming5/student_project/src/main/java/be/kdg/programming5/security/roles",
+    "list.type.of.created.stylesheet": "SCSS",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.standard": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.standard": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Libraries",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.19218242",
+    "settings.editor.selected.configurable": "editor.preferences.fonts.default",
+    "spring.configuration.checksum": "f888b361aeaa4815aa1c07a1c8624ed4",
+    "ts.external.directory.path": "/Users/nanaoseijnr/Library/Application Support/JetBrains/Toolbox/apps/IDEA-U/ch-0/231.9011.34/IntelliJ IDEA.app/Contents/plugins/javascript-impl/jsLanguageServicesImpl/external",
+    "vue.rearranger.settings.migration": "true"
   },
-  &quot;keyToStringList&quot;: {
-    &quot;DatabaseDriversLRU&quot;: [
-      &quot;postgresql&quot;
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "postgresql"
     ]
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CreateClassDialog.RecentsKey">
       <recent name="be.kdg.programming5.service" />
@@ -335,7 +304,8 @@
       <workItem from="1687370507436" duration="171000" />
       <workItem from="1687370715315" duration="494000" />
       <workItem from="1687371409758" duration="70774000" />
-      <workItem from="1687764700220" duration="41219000" />
+      <workItem from="1687764700220" duration="41440000" />
+      <workItem from="1687892473740" duration="20369000" />
     </task>
     <servers />
   </component>

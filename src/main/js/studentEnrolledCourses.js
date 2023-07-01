@@ -67,7 +67,6 @@ function retrieveStudentCourses() {
     })
         .then(response => response.json())
         .then(data => {
-            console.log(data)
             handleStudentCourses(data)
         })
         .catch(error => console.error('Error retrieving student courses:', error));

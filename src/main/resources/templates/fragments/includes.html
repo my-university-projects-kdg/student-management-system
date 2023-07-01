@@ -44,9 +44,9 @@
                        th:href="@{/students/profile}">Dashboard</a>
                 </li>
                 <li class="nav-item ms-2">
-                    <a class="dropdown-item"
-                       href="">
-                        <i class="bi bi-bell"></i>Notifications</a>
+                    <a class="dropdown-item" sec:authorize="hasRole('ROLE_ADMIN')"
+                       th:href="@{/students/course-requests}">
+                        <i class="bi bi-bell"></i>Requests</a>
                 </li>
             </ul>
 

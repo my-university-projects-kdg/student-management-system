@@ -1,4 +1,4 @@
-package be.kdg.programming5.util.notification;
+package be.kdg.programming5.domain;
 
 import lombok.Getter;
 import lombok.NoArgsConstructor;
@@ -6,7 +6,7 @@ import lombok.Setter;
 
 import javax.persistence.*;
 
-@Entity(name = "notifications")
+@Entity(name = "CourseRequest")
 @NoArgsConstructor
 @Getter
 @Setter

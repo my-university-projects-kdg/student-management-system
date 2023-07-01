@@ -2,7 +2,6 @@ package be.kdg.programming5.controllers.mvc;
 
 import be.kdg.programming5.controllers.api.dtos.StudentDto;
 import be.kdg.programming5.controllers.mvc.viewmodels.RegistrationViewModel;
-import be.kdg.programming5.controllers.mvc.viewmodels.StudentViewModel;
 import be.kdg.programming5.domain.Gender;
 import be.kdg.programming5.service.StudentService;
 import be.kdg.programming5.service.UserService;
@@ -34,6 +33,13 @@ public class UserController {
     public ModelAndView showLogin() {
         var mav = new ModelAndView();
         mav.setViewName("login");
+        return mav;
+    }
+
+    @GetMapping("/notifications")
+    public ModelAndView showNotification() {
+        var mav = new ModelAndView();
+        mav.setViewName("course_requests");
         return mav;
     }
 

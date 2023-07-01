@@ -84,7 +84,7 @@ public class StudentCourseServiceImpl implements StudentCourseService {
     }
 
     @Override
-    public Boolean existsStudentAndCourse(Long studentId, Long courseId) {
+    public boolean existsStudentAndCourse(Long studentId, Long courseId) {
         return existStudent(studentId) && existCourse(courseId);
     }
 }

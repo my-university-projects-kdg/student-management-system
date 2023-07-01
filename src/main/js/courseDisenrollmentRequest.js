@@ -1,34 +1,34 @@
 import {csrfToken} from "./modules/csrf.js";
 
 const courseContainer = document.getElementById('course-container');
-const socket = new WebSocket(getWebSocketEndpoint());
-socket.onerror = error => {
-    console.error('WebSocket error:', error);
-};
 
-socket.onclose = () => {
-    console.log('WebSocket connection closed');
-};
-
-function getWebSocketEndpoint() {
-    return 'ws://localhost:8081/ws';
-}
-
-function sendNotification(notification) {
-    if (socket.readyState === WebSocket.OPEN) {
-        socket.send(JSON.stringify(notification));
-    } else {
-        console.error('WebSocket connection is not open');
+function handleDisenrollClick(event) {
+    const btn = event.target;
+    const card = btn.closest('.card');
+    const courseId = card.querySelector('.course-id').textContent;
+    const studentId = document.querySelector('.student_ID').innerHTML;
+    if (btn.textContent === 'disenroll') {
+        sendDisenrollmentRequest(studentId, courseId, card);
+    } else if (btn.textContent === 'cancel') {
+        const footer = card.querySelector('.card-footer');
+        footer.remove();
+        btn.textContent = 'disenroll';
     }
 }
 
+function displayNotification(card) {
+    const footer = document.createElement('div');
+    footer.classList.add('card-footer');
+    footer.textContent = 'Disenrollment requested';
+    card.appendChild(footer);
+    const btn = card.querySelector('.dis-enrollBtn');
+    btn.textContent = 'cancel';
+}
 
-function sendDisenrollmentRequest(studentId, courseId) {
-    const notification = {
-        message: 'Disenrollment request',
+function sendDisenrollmentRequest(studentId, courseId, card) {
+    const data = {
         studentId: studentId,
         courseId: courseId,
-        adminId: 21
     };
 
     fetch(`/api/students/${studentId}/dis-enrollment/request/${courseId}`, {
@@ -37,12 +37,11 @@ function sendDisenrollmentRequest(studentId, courseId) {
             'Content-Type': 'application/json',
             ...csrfToken()
         },
-        body: JSON.stringify(notification)
+        body: JSON.stringify(data)
     })
         .then(response => {
             if (response.ok) {
-                console.log('Disenrollment request sent');
-                sendNotification(notification);
+                displayNotification(card);
             } else {
                 console.error('Failed to send disenrollment request');
             }
@@ -52,20 +51,8 @@ function sendDisenrollmentRequest(studentId, courseId) {
         });
 }
 
-function handleDisenrollClick(event) {
-    const btn = event.target;
-    const card = btn.closest('.card');
-    const courseId = card.querySelector('.course-id').textContent;
-    const studentId = document.querySelector('.student_ID').innerHTML;
-
-    sendDisenrollmentRequest(studentId, courseId);
-}
-
 courseContainer.addEventListener('click', function (event) {
     if (event.target.classList.contains('dis-enrollBtn')) {
         handleDisenrollClick(event);
     }
 });
-
-
-

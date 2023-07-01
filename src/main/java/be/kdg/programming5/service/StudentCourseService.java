@@ -10,5 +10,5 @@ public interface StudentCourseService {
 
     void addStudentToCourse(Long courseId, Long studentId);
 
-    Boolean existsStudentAndCourse(Long studentId, Long courseId);
+    boolean existsStudentAndCourse(Long studentId, Long courseId);
 }
