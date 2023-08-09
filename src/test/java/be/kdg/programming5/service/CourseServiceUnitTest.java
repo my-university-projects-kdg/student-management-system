@@ -53,7 +53,7 @@ class CourseServiceUnitTest {
 
         // Assert - then
         verify(courseRepository, times(1)).findCourseByName(courseName);
-        assertNotNull(returnedCourse);
+        Assertions.assertNotNull(returnedCourse);
         assertEquals(returnedCourse.getId(), 123412L);
         assertEquals(returnedCourse.getName(), "Programming 5");
         assertEquals(returnedCourse.getRegistrationDate(), LocalDate.now());

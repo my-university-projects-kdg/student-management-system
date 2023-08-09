@@ -10,16 +10,20 @@
     <list default="true" id="63504500-8183-4f9c-875c-2ab43582f574" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/logs/spring-boot-logger.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/spring-boot-logger.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/StudentProjectApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/StudentProjectApplication.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/StudentsController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/StudentsController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/UsersController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/UsersController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/mvc/UserController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/mvc/UserController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/util/notification/NotificationHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/util/notification/NotificationHandler.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/util/notification/repository/CourseRequestRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/util/notification/repository/CourseRequestRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/util/notification/service/CourseRequestService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/util/notification/service/CourseRequestService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/util/notification/service/CourseRequestServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/util/notification/service/CourseRequestServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/repository/CourseRequestRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/repository/CourseRequestRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/repository/StudentRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/repository/StudentRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/service/CourseRequestService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/service/CourseRequestService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/service/CourseRequestServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/service/CourseRequestServiceImpl.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/js/courseDisenrollmentRequest.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/js/courseDisenrollmentRequest.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/js/modules/lib.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/js/modules/lib.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/js/showAllCourseRequest.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/js/showAllCourseRequest.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/js/studentEnrolledCourses.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/js/studentEnrolledCourses.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/application.properties" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/resources/templates/fragments/includes.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/templates/fragments/includes.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/student_profile.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/templates/student_profile.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/controllers/mvc/CourseControllerTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/controllers/mvc/CourseControllerTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/service/CourseServiceUnitTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/service/CourseServiceUnitTest.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -74,10 +78,10 @@
         <option value="CSS File" />
         <option value="Sass File" />
         <option value="SCSS File" />
-        <option value="JavaScript File" />
         <option value="HTML File" />
         <option value="Interface" />
         <option value="Class" />
+        <option value="JavaScript File" />
       </list>
     </option>
   </component>
@@ -87,6 +91,9 @@
   <component name="MarkdownSettingsMigration">
     <option name="stateVersion" value="1" />
   </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
   <component name="ProjectId" id="2NSs9h2zEOznai3fnh5AyN1J5dB" />
   <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="1" id="Add" />
@@ -95,48 +102,48 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "DefaultHtmlFileTemplate": "HTML File",
-    "RequestMappingsPanelOrder0": "0",
-    "RequestMappingsPanelOrder1": "1",
-    "RequestMappingsPanelOrder2": "2",
-    "RequestMappingsPanelWidth0": "75",
-    "RequestMappingsPanelWidth1": "75",
-    "RequestMappingsPanelWidth2": "75",
-    "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "WebServerToolWindowFactoryState": "false",
-    "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary": "JUnit5",
-    "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.JUnit5": "",
-    "database.data.extractors.current.export.id": "CSV-Groovy.csv.groovy",
-    "database.data.extractors.current.id": "CSV-Groovy.csv.groovy",
-    "git-widget-placeholder": "master",
-    "javascript.nodejs.core.library.configured.version": "18.16.0",
-    "javascript.nodejs.core.library.typings.version": "18.16.0",
-    "last_opened_file_path": "/Users/nanaoseijnr/Be/kdg/programming5/student_project/src/main/java/be/kdg/programming5/security/roles",
-    "list.type.of.created.stylesheet": "SCSS",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.standard": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.standard": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Libraries",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.19218242",
-    "settings.editor.selected.configurable": "editor.preferences.fonts.default",
-    "spring.configuration.checksum": "f888b361aeaa4815aa1c07a1c8624ed4",
-    "ts.external.directory.path": "/Users/nanaoseijnr/Library/Application Support/JetBrains/Toolbox/apps/IDEA-U/ch-0/231.9011.34/IntelliJ IDEA.app/Contents/plugins/javascript-impl/jsLanguageServicesImpl/external",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelOrder2&quot;: &quot;2&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth2&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary&quot;: &quot;JUnit5&quot;,
+    &quot;com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.JUnit5&quot;: &quot;&quot;,
+    &quot;database.data.extractors.current.export.id&quot;: &quot;CSV-Groovy.csv.groovy&quot;,
+    &quot;database.data.extractors.current.id&quot;: &quot;CSV-Groovy.csv.groovy&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;javascript.nodejs.core.library.configured.version&quot;: &quot;18.16.0&quot;,
+    &quot;javascript.nodejs.core.library.typings.version&quot;: &quot;18.16.0&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/nanaoseijnr/Be/kdg/programming5/student_project/src/main/java/be/kdg/programming5/security/roles&quot;,
+    &quot;list.type.of.created.stylesheet&quot;: &quot;SCSS&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.standard&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.standard&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Libraries&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.19218242&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.editor&quot;,
+    &quot;spring.configuration.checksum&quot;: &quot;f888b361aeaa4815aa1c07a1c8624ed4&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;/Users/nanaoseijnr/Library/Application Support/JetBrains/Toolbox/apps/IDEA-U/ch-0/231.9011.34/IntelliJ IDEA.app/Contents/plugins/javascript-impl/jsLanguageServicesImpl/external&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   },
-  "keyToStringList": {
-    "DatabaseDriversLRU": [
-      "postgresql"
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;postgresql&quot;
     ]
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CreateClassDialog.RecentsKey">
       <recent name="be.kdg.programming5.service" />
@@ -177,7 +184,79 @@
       </set>
     </option>
   </component>
-  <component name="RunManager" selected="Spring Boot.StudentProjectApplication">
+  <component name="RunManager" selected="Gradle.CourseControllerTest">
+    <configuration name="CourseControllerTest" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":test" />
+            <option value="--tests" />
+            <option value="&quot;be.kdg.programming5.controllers.mvc.CourseControllerTest&quot;" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>true</RunAsTest>
+      <method v="2" />
+    </configuration>
+    <configuration name="CourseControllerTest.showCoursesPage" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":test" />
+            <option value="--tests" />
+            <option value="&quot;be.kdg.programming5.controllers.mvc.CourseControllerTest.showCoursesPage&quot;" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>true</RunAsTest>
+      <method v="2" />
+    </configuration>
+    <configuration name="CoursesControllerTest" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":test" />
+            <option value="--tests" />
+            <option value="&quot;be.kdg.programming5.controllers.api.CoursesControllerTest&quot;" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>true</RunAsTest>
+      <method v="2" />
+    </configuration>
     <configuration name="student_project [bootRun]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
       <ExternalSystemSettings>
         <option name="executionName" />
@@ -197,10 +276,7 @@
       <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
       <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
       <DebugAllEnabled>false</DebugAllEnabled>
-      <ForceTestExec>false</ForceTestExec>
-      <method v="2" />
-    </configuration>
-    <configuration name="generated-requests | #2" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$APPLICATION_CONFIG_DIR$/scratches/generated-requests.http" index="2" requestIdentifier="#2" runType="Run single request">
+      <RunAsTest>false</RunAsTest>
       <method v="2" />
     </configuration>
     <configuration name="StudentProjectApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
@@ -225,14 +301,6 @@
       </settings>
       <method v="2" />
     </configuration>
-    <configuration name="Dockerfile" type="docker-deploy" factoryName="dockerfile" temporary="true" server-name="Docker">
-      <deployment type="dockerfile">
-        <settings>
-          <option name="sourceFilePath" value="Dockerfile" />
-        </settings>
-      </deployment>
-      <method v="2" />
-    </configuration>
     <configuration default="true" type="docker-deploy" factoryName="dockerfile" temporary="true">
       <deployment type="dockerfile">
         <settings />
@@ -240,18 +308,19 @@
       <method v="2" />
     </configuration>
     <list>
-      <item itemvalue="Diffblue Cover.Write tests for class CourseServiceImpl" />
-      <item itemvalue="Docker.Dockerfile" />
+      <item itemvalue="Gradle.CourseControllerTest" />
+      <item itemvalue="Gradle.CourseControllerTest.showCoursesPage" />
+      <item itemvalue="Gradle.CoursesControllerTest" />
       <item itemvalue="Gradle.student_project [bootRun]" />
-      <item itemvalue="HTTP Request.generated-requests | #2" />
       <item itemvalue="Spring Boot.StudentProjectApplication" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Gradle.CourseControllerTest" />
+        <item itemvalue="Gradle.CourseControllerTest.showCoursesPage" />
+        <item itemvalue="Gradle.CoursesControllerTest" />
         <item itemvalue="Spring Boot.StudentProjectApplication" />
         <item itemvalue="Gradle.student_project [bootRun]" />
-        <item itemvalue="HTTP Request.generated-requests | #2" />
-        <item itemvalue="Docker.Dockerfile" />
       </list>
     </recent_temporary>
   </component>
@@ -306,6 +375,18 @@
       <workItem from="1687371409758" duration="70774000" />
       <workItem from="1687764700220" duration="41440000" />
       <workItem from="1687892473740" duration="20369000" />
+      <workItem from="1688189149859" duration="30363000" />
+      <workItem from="1688576999381" duration="372000" />
+      <workItem from="1688663088034" duration="323000" />
+      <workItem from="1688697338922" duration="9128000" />
+      <workItem from="1690019959939" duration="5651000" />
+      <workItem from="1690299415902" duration="609000" />
+      <workItem from="1690310508177" duration="119000" />
+      <workItem from="1691081371954" duration="623000" />
+      <workItem from="1691086502281" duration="43000" />
+      <workItem from="1691494853842" duration="1748000" />
+      <workItem from="1691497535628" duration="186000" />
+      <workItem from="1691577230173" duration="1105000" />
     </task>
     <servers />
   </component>
@@ -333,6 +414,11 @@
           <properties class="java.lang.ClassCastException" package="java.lang" />
           <option name="timeStamp" value="7" />
         </breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/be/kdg/programming5/controllers/mvc/CourseControllerTest.java</url>
+          <line>22</line>
+          <option name="timeStamp" value="8" />
+        </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
   </component>
@@ -341,9 +427,9 @@
     <select />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/student_project$Tests_in__student_project_test_.ic" NAME="Tests in 'student_project.test' Coverage Results" MODIFIED="1683453454417" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" />
-    <SUITE FILE_PATH="coverage/student_project$StudentProjectApplicationTests.ic" NAME="StudentProjectApplicationTests Coverage Results" MODIFIED="1683452926410" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" />
-    <SUITE FILE_PATH="coverage/student_project$CoursesControllerUnitTest.ic" NAME="CoursesControllerUnitTest Coverage Results" MODIFIED="1683453015361" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" />
     <SUITE FILE_PATH="coverage/student_project$student_project__bootRun_.ic" NAME="student_project [bootRun] Coverage Results" MODIFIED="1683575091678" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" />
+    <SUITE FILE_PATH="coverage/student_project$StudentProjectApplicationTests.ic" NAME="StudentProjectApplicationTests Coverage Results" MODIFIED="1683452926410" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" />
+    <SUITE FILE_PATH="coverage/student_project$Tests_in__student_project_test_.ic" NAME="Tests in 'student_project.test' Coverage Results" MODIFIED="1683453454417" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" />
+    <SUITE FILE_PATH="coverage/student_project$CoursesControllerUnitTest.ic" NAME="CoursesControllerUnitTest Coverage Results" MODIFIED="1683453015361" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" />
   </component>
 </project>

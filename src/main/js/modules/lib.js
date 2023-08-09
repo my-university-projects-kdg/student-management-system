@@ -34,3 +34,11 @@ export let responseStatus = (response, form, errorLabel) => {
         countdown(errorLabel)
     }
 }
+export function appendNotificationToCard(card) {
+    const footer = document.createElement('div');
+    footer.classList.add('card-footer');
+    footer.textContent = 'Disenrollment requested';
+    card.appendChild(footer)
+    const btn = card.querySelector('.dis-enrollBtn');
+    btn.textContent = 'cancel';
+}

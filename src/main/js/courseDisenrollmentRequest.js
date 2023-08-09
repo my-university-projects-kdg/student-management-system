@@ -1,4 +1,5 @@
 import {csrfToken} from "./modules/csrf.js";
+import {appendNotificationToCard} from "./modules/lib.js";
 
 const courseContainer = document.getElementById('course-container');
 
@@ -10,20 +11,39 @@ function handleDisenrollClick(event) {
     if (btn.textContent === 'disenroll') {
         sendDisenrollmentRequest(studentId, courseId, card);
     } else if (btn.textContent === 'cancel') {
+        cancelDisenrollmentRequest(studentId, courseId, card);
         const footer = card.querySelector('.card-footer');
         footer.remove();
         btn.textContent = 'disenroll';
     }
 }
 
-function displayNotification(card) {
-    const footer = document.createElement('div');
-    footer.classList.add('card-footer');
-    footer.textContent = 'Disenrollment requested';
-    card.appendChild(footer);
-    const btn = card.querySelector('.dis-enrollBtn');
-    btn.textContent = 'cancel';
+function cancelDisenrollmentRequest(studentId, courseId, card) {
+    const data = {
+        studentId: studentId,
+        courseId: courseId,
+    };
+
+    fetch(`/api/students/remove/${studentId}-${courseId}/course-requests`, {
+        method: 'DELETE',
+        headers: {
+            'Content-Type': 'application/json',
+            ...csrfToken()
+        },
+        body: JSON.stringify(data)
+    })
+        .then(response => {
+            if (response.ok) {
+                console.log('Disenrollment request canceled');
+            } else {
+                console.error('Failed to cancel disenrollment request');
+            }
+        })
+        .catch(error => {
+            console.error('Error canceling disenrollment request:', error);
+        });
 }
+
 
 function sendDisenrollmentRequest(studentId, courseId, card) {
     const data = {
@@ -41,7 +61,7 @@ function sendDisenrollmentRequest(studentId, courseId, card) {
     })
         .then(response => {
             if (response.ok) {
-                displayNotification(card);
+                appendNotificationToCard(card);
             } else {
                 console.error('Failed to send disenrollment request');
             }

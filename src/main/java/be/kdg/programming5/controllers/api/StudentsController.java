@@ -147,19 +147,20 @@ public class StudentsController {
     public ResponseEntity<Void> acceptCourseDisEnrollmentRequest(@PathVariable Long studentId, @PathVariable Long courseId) {
         if (studentCourseService.existsStudentAndCourse(studentId, courseId)) {
             studentCourseService.removeStudentFromCourse(courseId, studentId);
-            courseRequestService.updateStatus(studentId,courseId ,true);
+            courseRequestService.updateStatus(studentId, courseId, true);
 
             return new ResponseEntity<>(HttpStatus.OK);
         } else {
             return new ResponseEntity<>(HttpStatus.BAD_REQUEST);
         }
     }
+
     @PostMapping("{studentId}/enrollment/accept/{courseId}")
     @AdminOnly
     public ResponseEntity<Void> acceptCourseEnrollmentRequest(@PathVariable Long studentId, @PathVariable Long courseId) {
         if (studentCourseService.existsStudentAndCourse(studentId, courseId)) {
             studentCourseService.addStudentToCourse(courseId, studentId);
-            courseRequestService.updateStatus(studentId,courseId ,true);
+            courseRequestService.updateStatus(studentId, courseId, true);
 
             return new ResponseEntity<>(HttpStatus.OK);
         } else {
@@ -173,4 +174,23 @@ public class StudentsController {
         var requests = courseRequestService.getAllUnApprovedRequests();
         return new ResponseEntity<>(requests, HttpStatus.OK);
     }
+
+    @GetMapping("{studentId}/course-requests")
+    @StudentOnly
+    public ResponseEntity<List<CourseRequest>> retrieveCourseRequestsByStudentId(@PathVariable Long studentId) {
+        var requests = courseRequestService.getUnApprovedRequestsByStudentId(studentId);
+        return new ResponseEntity<>(requests, HttpStatus.OK);
+    }
+
+    @DeleteMapping("remove/{studentId}-{courseId}/course-requests")
+    @StudentOnly
+    public ResponseEntity<List<Void>> cancelCourseRequests(@PathVariable Long studentId, @PathVariable Long courseId) {
+        if (studentCourseService.existsStudentAndCourse(studentId, courseId)) {
+            courseRequestService.cancelRequestsByStudentIdAndCourseId(studentId, courseId);
+            return new ResponseEntity<>(HttpStatus.NO_CONTENT);
+        } else {
+            return new ResponseEntity<>(HttpStatus.NOT_FOUND);
+        }
+    }
+
 }

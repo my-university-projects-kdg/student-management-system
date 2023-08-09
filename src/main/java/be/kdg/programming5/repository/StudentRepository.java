@@ -20,7 +20,7 @@ public interface StudentRepository extends JpaRepository<Student, Long> {
 
     Student findStudentByEmailIgnoreCase(String email);
 
-    @Query("SELECT s FROM Student s LEFT JOIN FETCH s.group LEFT JOIN FETCH s.courses WHERE s.id = :studentId")
+    @Query("SELECT s FROM Student s LEFT JOIN FETCH s.group LEFT JOIN FETCH  s.courses WHERE s.id = :studentId")
     Student findStudentByIdAndGroupAndCourses(Long studentId);
 
     List<Student> findStudentsByFirstNameContainsIgnoreCaseOrLastNameContainsIgnoreCase(String firstName, String lastName);

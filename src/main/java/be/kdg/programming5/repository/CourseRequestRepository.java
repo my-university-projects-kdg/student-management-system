@@ -16,4 +16,11 @@ public interface CourseRequestRepository extends JpaRepository<CourseRequest, Lo
     @Modifying
     @Query(value = "UPDATE CourseRequest r SET r.isApproved =:approved WHERE r.studentId =:studentId AND r.courseId=:courseId")
     void updateStatus(Long studentId, Long courseId, boolean approved);
+
+    @Query(value = "SELECT r FROM CourseRequest r  WHERE r.isApproved =:approved AND r.studentId =:studentId")
+    List<CourseRequest> findCourseRequestsByStudentIdAndApproved(Long studentId, boolean approved);
+
+    @Modifying
+    @Query(value = "DELETE FROM CourseRequest r WHERE r.studentId=:studentId AND r.courseId=:courseId AND r.isApproved =false ")
+    void deleteRequestByStudentIdAndCourseId(Long studentId, Long courseId);
 }

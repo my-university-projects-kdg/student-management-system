@@ -24,9 +24,12 @@ function fetchRequests() {
                 requestsContainer.appendChild(text);
             } else {
                 populateTable(data)
+                const count_requests = document.getElementById('count-requests')
+                count_requests.textContent = `Requests(${data.length})`
             }
         })
 }
+
 function populateTable(requests) {
     const table = document.createElement('table');
     table.className = 'table';

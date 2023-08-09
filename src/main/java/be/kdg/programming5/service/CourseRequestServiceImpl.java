@@ -2,7 +2,6 @@ package be.kdg.programming5.service;
 
 import be.kdg.programming5.domain.CourseRequest;
 import be.kdg.programming5.repository.CourseRequestRepository;
-import org.springframework.data.jpa.repository.Modifying;
 import org.springframework.stereotype.Service;
 
 import javax.transaction.Transactional;
@@ -32,6 +31,17 @@ public class CourseRequestServiceImpl implements CourseRequestService {
     @Transactional
     public void updateStatus(Long studentId, Long courseId, boolean approved) {
         courseRequestRepository.updateStatus(studentId, courseId, approved);
+    }
+
+    @Override
+    public List<CourseRequest> getUnApprovedRequestsByStudentId(Long studentId) {
+        return courseRequestRepository.findCourseRequestsByStudentIdAndApproved(studentId, false);
+    }
+
+    @Override
+    @Transactional
+    public void cancelRequestsByStudentIdAndCourseId(Long studentId, Long courseId) {
+        courseRequestRepository.deleteRequestByStudentIdAndCourseId(studentId,courseId);
     }
 
 }
