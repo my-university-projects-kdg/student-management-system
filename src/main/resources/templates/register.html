@@ -26,117 +26,84 @@
 
     <div class="container-fluid align-items-lg-end">
         <div sec:authorize="isAuthenticated()">
-            <h4>Username:<span sec:authentication="name"></span> </h4>
+            <h4>Username:<span sec:authentication="name"></span></h4>
         </div>
     </div>
 </nav>
-<section>
-    <div class="row d-flex justify-content-center align-items-center">
-        <div class="col-lg-8 col-xl-6">
-            <div class="card-body p-4 p-md-5">
-                <form class="px-md-2" th:action="@{register} " method="post" th:object="${students} ">
-                    <div class=" justify-content-center align-items-center">
-                        <div class="row">
-                            <div class="col">
-                                <div class="card-body p-md-1 text-black">
-                                    <h3 class="mb-5 text-uppercase">Student registration form</h3>
-                                </div>
-
-                                <div class="row">
-                                    <div class="col-md-6 mb-2">
-                                        <div class="form-outline">
-                                            <input th:field="*{firstName} " placeholder="First Name" type="text"
-                                                   id="firstname"
-                                                   class="form-control"/>
-                                            <label class="form-label" for="firstname">Firstname</label>
-                                            <ul>
-                                                <li th:each="firstName : ${#fields.errors('firstName')}"
-                                                    th:utext="${firstName}"
-                                                    class="error"></li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                    <div class="col-md-6 mb-2">
-                                        <div class="form-outline">
-                                            <input th:field="*{lastName} " placeholder="Last Name" type="text"
-                                                   id="lastName"
-                                                   class="form-control"/>
-                                            <label class="form-label" for="lastName">Lastname</label>
-                                            <ul>
-                                                <li th:each="lastName : ${#fields.errors('lastName')}"
-                                                    th:text="${lastName}"
-                                                    class="error"/>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="form-outline mb-2">
-                                    <input th:field="*{email} " placeholder="Email" type="text" id="email"
-                                           class="form-control"/>
-                                    <label class="form-label" for="email">Email</label>
-                                    <ul>
-                                        <li th:each="email : ${#fields.errors('email')}"
-                                            th:text="${email}"
-                                            class="error"/>
-                                    </ul>
-                                </div>
-                                <div class="d-md-flex justify-content-start align-items-center mb-4 py-2">
-                                    <div class="col-md-6 mb-2">
-                                        <div class="form-group">
-                                            <select class="form-control" id="gender" required>
-                                                <option value="">Choose...</option>
-                                                <option value="MALE">Male</option>
-                                                <option value="FEMALE">Female</option>
-                                            </select>
-                                            <label for="gender">Gender</label>
-
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="form-outline mb-2">
-                                    <input type="date" id="dob" th:field="*{dob}" class="form-control form-control-lg"/>
-                                    <label class="form-label" for="dob">Birthdate</label>
-                                    <ul>
-                                        <li th:each="dob : ${#fields.errors('dob')}"
-                                            th:text="${dob}"
-                                            class="error"/>
-                                    </ul>
-                                </div>
-                                <div class="form-outline mb-2">
-                                    <input th:field="*{username} " placeholder="Username" type="text" id="username"
-                                           class="form-control"/>
-                                    <label class="form-label" for="username">Username</label>
-                                    <ul>
-                                        <li th:each="username : ${#fields.errors('username')}"
-                                            th:text="${username}"
-                                            class="error"/>
-                                    </ul>
-                                </div>
-                                <div class="form-outline mb-2">
-                                    <input name="password" type="password" id="password"
-                                           class="form-control form-control-lg"/>
-                                    <label class="form-label" for="password">Password</label>
-                                </div>
-                                <div class="form-outline mb-2">
-                                    <input name="password" type="password" id="confirm_password"
-                                           class="form-control form-control-lg"/>
-                                    <label class="form-label" for="confirm_password">Confirm Password</label>
-                                </div>
-
-
+<section class="m-5">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6 col-xl-4">
+                <form th:action="@{register}" method="post" th:object="${students}">
+                    <div class="card">
+                        <div class="card-body">
+                            <h3 class="mb-4 text-uppercase text-center">Student registration form</h3>
+                            <div class="mb-3">
+                                <label for="firstName" class="form-label">First Name</label>
+                                <input th:field="*{firstName}" type="text" class="form-control" id="firstName"
+                                       placeholder="First Name"/>
+                                <ul>
+                                    <li th:each="firstName : ${#fields.errors('firstName')}" th:utext="${firstName}"
+                                        class="error"></li>
+                                </ul>
+                            </div>
+                            <div class="mb-3">
+                                <label for="lastName" class="form-label">Last Name</label>
+                                <input th:field="*{lastName}" type="text" class="form-control" id="lastName"
+                                       placeholder="Last Name"/>
+                                <ul>
+                                    <li th:each="lastName : ${#fields.errors('lastName')}" th:text="${lastName}"
+                                        class="error"></li>
+                                </ul>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email</label>
+                                <input th:field="*{email}" type="text" class="form-control" id="email"
+                                       placeholder="Email"/>
+                                <ul>
+                                    <li th:each="email : ${#fields.errors('email')}" th:text="${email}"
+                                        class="error"></li>
+                                </ul>
+                            </div>
+                            <div class="mb-3">
+                                <label for="gender" class="form-label">Gender</label>
+                                <select class="form-control" id="gender" name="gender" required>
+                                    <option value="">Choose...</option>
+                                    <option value="MALE">Male</option>
+                                    <option value="FEMALE">Female</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label for="dob" class="form-label">Birthdate</label>
+                                <input th:field="*{dob}" type="date" class="form-control" id="dob"/>
+                                <ul>
+                                    <li th:each="dob : ${#fields.errors('dob')}" th:text="${dob}" class="error"></li>
+                                </ul>
+                            </div>
+                            <div class="mb-3">
+                                <label for="username" class="form-label">Username</label>
+                                <input th:field="*{username}" type="text" class="form-control" id="username"
+                                       placeholder="Username"/>
+                                <ul>
+                                    <li th:each="username : ${#fields.errors('username')}" th:text="${username}"
+                                        class="error"></li>
+                                </ul>
+                            </div>
+                            <div class="mb-3">
+                                <label for="password" class="form-label">Password</label>
+                                <input name="password" type="password" class="form-control" id="password"/>
+                            </div>
+                            <div class="mb-3">
+                                <label for="confirm_password" class="form-label">Confirm Password</label>
+                                <input name="password" type="password" class="form-control" id="confirm_password"/>
+                            </div>
+                            <div class="d-flex justify-content-end">
+                                <button type="reset" class="btn btn-light me-2">Reset all</button>
+                                <button type="submit" class="btn btn-info">Submit form</button>
                             </div>
                         </div>
                     </div>
-                    <div class="d-flex justify-content-end pt-3">
-                        <button id="reset-button" type="reset" class="btn btn-light btn-lg">Reset all
-                        </button>
-                        <button id="submit-button" type="submit" class="btn btn-info btn-lg ms-2">Submit
-                            form
-                        </button>
-                    </div>
                 </form>
-                <!--                    END OF REGISTRATION PAGE HTML -->
-
             </div>
         </div>
     </div>
@@ -145,3 +112,7 @@
 <footer class="blockquote-footer" th:insert="~{fragments/includes::footer} "></footer>
 </body>
 </html>
+
+
+
+

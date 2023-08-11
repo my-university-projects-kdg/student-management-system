@@ -65,8 +65,10 @@ public class UserController {
             return "register";
         } else if (!(userService.existsUser(registrationViewModel.getUsername()))) {
             var newUser = userService.createNewUser(registrationViewModel.getUsername(), registrationViewModel.getPassword());
-            var newStudent = new StudentDto(registrationViewModel.getFirstName(), registrationViewModel.getLastName(), registrationViewModel.getGender(),
-                    registrationViewModel.getDob(), registrationViewModel.getEmail());
+            var newStudent = new StudentDto(registrationViewModel.getFirstName(), registrationViewModel.getLastName(),
+                    registrationViewModel.getGender(),
+                    registrationViewModel.getDob(),
+                    registrationViewModel.getEmail());
 
             studentService.register(newUser.getId(), newStudent.getFirstName(), newStudent.getLastName(), newStudent.getGender(),
                     newStudent.getBirthdate(), newStudent.getEmail());

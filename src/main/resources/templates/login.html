@@ -15,7 +15,8 @@
     <div class="container-fluid h-custom ">
         <div class="row d-flex justify-content-center align-items-center  ">
             <div class="col-md-8 col-lg-6 col-xl-4 offset-xl-1">
-                <form th:action="@{/login}" th:method="POST" sec:authorize="!isAuthenticated()" id="loginForms">
+                <form th:action="@{/login}" th:method="POST"
+                      sec:authorize="!isAuthenticated()" id="loginForms">
                     <div class="errorElement"></div>
                     <div class="form-floating mb-3">
                         <input name="username" class="form-control form-control-lg" id="username"

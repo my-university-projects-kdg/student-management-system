@@ -10,20 +10,10 @@
     <list default="true" id="63504500-8183-4f9c-875c-2ab43582f574" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/logs/spring-boot-logger.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/spring-boot-logger.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/StudentProjectApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/StudentProjectApplication.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/StudentsController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/api/StudentsController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/repository/CourseRequestRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/repository/CourseRequestRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/repository/StudentRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/repository/StudentRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/service/CourseRequestService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/service/CourseRequestService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/service/CourseRequestServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/service/CourseRequestServiceImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/js/courseDisenrollmentRequest.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/js/courseDisenrollmentRequest.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/js/modules/lib.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/js/modules/lib.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/js/showAllCourseRequest.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/js/showAllCourseRequest.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/js/studentEnrolledCourses.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/js/studentEnrolledCourses.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/application.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/fragments/includes.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/templates/fragments/includes.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/controllers/mvc/CourseControllerTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/controllers/mvc/CourseControllerTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/service/CourseServiceUnitTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/be/kdg/programming5/service/CourseServiceUnitTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/mvc/UserController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/be/kdg/programming5/controllers/mvc/UserController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/home.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/templates/home.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/login.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/templates/login.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/register.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/templates/register.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -80,8 +70,8 @@
         <option value="SCSS File" />
         <option value="HTML File" />
         <option value="Interface" />
-        <option value="Class" />
         <option value="JavaScript File" />
+        <option value="Class" />
       </list>
     </option>
   </component>
@@ -184,7 +174,7 @@
       </set>
     </option>
   </component>
-  <component name="RunManager" selected="Gradle.CourseControllerTest">
+  <component name="RunManager" selected="Gradle.student_project [bootRun]">
     <configuration name="CourseControllerTest" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
       <ExternalSystemSettings>
         <option name="executionName" />
@@ -316,11 +306,11 @@
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Gradle.student_project [bootRun]" />
         <item itemvalue="Gradle.CourseControllerTest" />
         <item itemvalue="Gradle.CourseControllerTest.showCoursesPage" />
         <item itemvalue="Gradle.CoursesControllerTest" />
         <item itemvalue="Spring Boot.StudentProjectApplication" />
-        <item itemvalue="Gradle.student_project [bootRun]" />
       </list>
     </recent_temporary>
   </component>
@@ -386,7 +376,7 @@
       <workItem from="1691086502281" duration="43000" />
       <workItem from="1691494853842" duration="1748000" />
       <workItem from="1691497535628" duration="186000" />
-      <workItem from="1691577230173" duration="1105000" />
+      <workItem from="1691577230173" duration="13529000" />
     </task>
     <servers />
   </component>
@@ -414,11 +404,6 @@
           <properties class="java.lang.ClassCastException" package="java.lang" />
           <option name="timeStamp" value="7" />
         </breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/src/test/java/be/kdg/programming5/controllers/mvc/CourseControllerTest.java</url>
-          <line>22</line>
-          <option name="timeStamp" value="8" />
-        </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
   </component>
