@@ -28,4 +28,9 @@ public class CourseDto {
         this.registrationDate = registrationDate;
         this.students = students;
     }
+
+    public CourseDto(Long id, String name) {
+        this.id = id;
+        this.name = name;
+    }
 }

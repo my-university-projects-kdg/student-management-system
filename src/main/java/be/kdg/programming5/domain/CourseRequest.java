@@ -25,5 +25,12 @@ public class CourseRequest {
         this.studentId = studentId;
         this.courseId = courseId;
         this.isApproved = false;
+
+    }
+
+    public CourseRequest(Long studentId, Long courseId) {
+        this.studentId = studentId;
+        this.courseId = courseId;
+        this.isApproved = false;
     }
 }

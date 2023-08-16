@@ -139,4 +139,9 @@ public class CourseServiceImpl implements CourseService {
         return courseRepository.findAll(pageable);
     }
 
+    @Override
+    public List<Course> searchCourseByNameOrPartOfCourseName(String searchValue) {
+        return courseRepository.findCourseByNameIgnoreCaseOrNameStartingWithIgnoreCase(searchValue ,searchValue);
+    }
+
 }

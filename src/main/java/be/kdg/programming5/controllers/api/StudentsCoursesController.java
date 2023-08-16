@@ -1,10 +1,14 @@
 package be.kdg.programming5.controllers.api;
 
 import be.kdg.programming5.config.security.permission.AdminOnly;
+import be.kdg.programming5.config.security.permission.StudentOnly;
+import be.kdg.programming5.domain.CourseRequest;
 import be.kdg.programming5.service.StudentCourseService;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
+
+import java.util.List;
 
 @RestController
 @RequestMapping("/api")
@@ -51,6 +55,5 @@ public class StudentsCoursesController {
             return new ResponseEntity<>(HttpStatus.NOT_FOUND);
         }
     }
-
 
 }

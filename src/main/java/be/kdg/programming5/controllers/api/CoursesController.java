@@ -1,14 +1,13 @@
 package be.kdg.programming5.controllers.api;
 
-import be.kdg.programming5.controllers.api.dtos.CourseDto;
-import be.kdg.programming5.controllers.api.dtos.CourseStudentDto;
-import be.kdg.programming5.controllers.api.dtos.NewCourseDto;
+import be.kdg.programming5.config.security.permission.StudentOnly;
+import be.kdg.programming5.controllers.api.dtos.*;
 import be.kdg.programming5.exception.CourseNameAlreadyExistsException;
 import be.kdg.programming5.config.security.permission.AdminOnly;
+import be.kdg.programming5.service.CourseRequestService;
 import be.kdg.programming5.service.CourseService;
 import lombok.extern.slf4j.Slf4j;
 import org.modelmapper.ModelMapper;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -38,11 +37,12 @@ public class CoursesController {
      * The model mapper for mapping objects to DTOs.
      */
     private final ModelMapper modelMapper;
+    private final CourseRequestService courseRequestService;
 
-    @Autowired
-    public CoursesController(CourseService courseService, ModelMapper modelMapper) {
+    public CoursesController(CourseService courseService, ModelMapper modelMapper, CourseRequestService courseRequestService) {
         this.courseService = courseService;
         this.modelMapper = modelMapper;
+        this.courseRequestService = courseRequestService;
     }
 
     /**
@@ -64,6 +64,18 @@ public class CoursesController {
                                             modelMapper.map(student, CourseStudentDto.class))
                                     .collect(Collectors.toSet())))
                     .collect(Collectors.toSet()).stream().toList(),
+                    HttpStatus.OK);
+        }
+    }
+
+    @GetMapping("course-request/search")
+    public ResponseEntity<List<CourseRequestSearchDto>> studentCourseRequestSearch(@RequestParam String searchValue) {
+        var courses = courseService.searchCourseByNameOrPartOfCourseName(searchValue);
+        if (courses.isEmpty()) {
+            return new ResponseEntity<>(HttpStatus.NO_CONTENT);
+        } else {
+            return new ResponseEntity<>(courses.stream().map(course -> new CourseRequestSearchDto(course.getId(),
+                    course.getName())).toList(),
                     HttpStatus.OK);
         }
     }
@@ -148,6 +160,12 @@ public class CoursesController {
             }
         }
     }
-}
 
+    @PostMapping("course-requests")
+    @StudentOnly
+    public ResponseEntity<?> newCourseRequest(@RequestBody @Valid NewCourseRequest newCourseRequest) {
+        var requests = courseRequestService.saveRequest("enroll", newCourseRequest.studentId(), newCourseRequest.courseId());
+        return new ResponseEntity<>(requests, HttpStatus.OK);
+    }
+}
 

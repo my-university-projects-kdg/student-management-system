@@ -32,4 +32,5 @@ public interface CourseService {
 
     Page<Course> getCoursesPage(int pageNo);
 
+    List<Course> searchCourseByNameOrPartOfCourseName(String searchValue);
 }

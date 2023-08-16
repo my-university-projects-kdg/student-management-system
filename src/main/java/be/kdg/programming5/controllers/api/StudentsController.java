@@ -178,7 +178,7 @@ public class StudentsController {
     @GetMapping("{studentId}/course-requests")
     @StudentOnly
     public ResponseEntity<List<CourseRequest>> retrieveCourseRequestsByStudentId(@PathVariable Long studentId) {
-        var requests = courseRequestService.getUnApprovedRequestsByStudentId(studentId);
+        var requests = courseRequestService.getUnApprovedDisEnrollmentRequestsByStudentId(studentId);
         return new ResponseEntity<>(requests, HttpStatus.OK);
     }
 
@@ -186,11 +186,10 @@ public class StudentsController {
     @StudentOnly
     public ResponseEntity<List<Void>> cancelCourseRequests(@PathVariable Long studentId, @PathVariable Long courseId) {
         if (studentCourseService.existsStudentAndCourse(studentId, courseId)) {
-            courseRequestService.cancelRequestsByStudentIdAndCourseId(studentId, courseId);
+            courseRequestService.cancelDisEnrolmentRequestsByStudentIdAndCourseId(studentId, courseId);
             return new ResponseEntity<>(HttpStatus.NO_CONTENT);
         } else {
             return new ResponseEntity<>(HttpStatus.NOT_FOUND);
         }
     }
-
 }

@@ -1,5 +1,6 @@
 package be.kdg.programming5.service;
 
+import be.kdg.programming5.domain.Course;
 import be.kdg.programming5.domain.CourseRequest;
 import be.kdg.programming5.repository.CourseRequestRepository;
 import org.springframework.stereotype.Service;
@@ -34,14 +35,14 @@ public class CourseRequestServiceImpl implements CourseRequestService {
     }
 
     @Override
-    public List<CourseRequest> getUnApprovedRequestsByStudentId(Long studentId) {
+    public List<CourseRequest> getUnApprovedDisEnrollmentRequestsByStudentId(Long studentId) {
         return courseRequestRepository.findCourseRequestsByStudentIdAndApproved(studentId, false);
     }
 
     @Override
     @Transactional
-    public void cancelRequestsByStudentIdAndCourseId(Long studentId, Long courseId) {
-        courseRequestRepository.deleteRequestByStudentIdAndCourseId(studentId,courseId);
+    public void cancelDisEnrolmentRequestsByStudentIdAndCourseId(Long studentId, Long courseId) {
+        courseRequestRepository.deleteRequestByStudentIdAndCourseId(studentId, courseId);
     }
 
 }

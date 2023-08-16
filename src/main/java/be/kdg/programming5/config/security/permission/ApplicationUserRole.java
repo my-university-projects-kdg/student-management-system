@@ -2,25 +2,25 @@ package be.kdg.programming5.config.security.permission;
 
 
 import com.google.common.collect.Sets;
+import lombok.Getter;
 import org.springframework.security.core.authority.SimpleGrantedAuthority;
 
 import java.util.Set;
 import java.util.stream.Collectors;
 
+@Getter
 public enum ApplicationUserRole {
     STUDENT(Sets.newHashSet()),
     ADMIN_TRAINEE(Sets.newHashSet(ApplicationUserPermission.COURSE_READ, ApplicationUserPermission.STUDENT_READ)),
-    ADMIN(Sets.newHashSet(ApplicationUserPermission.COURSE_READ, ApplicationUserPermission.COURSE_WRITE, ApplicationUserPermission.STUDENT_READ, ApplicationUserPermission.STUDENT_WRITE));
+
+    ADMIN(Sets.newHashSet(ApplicationUserPermission.COURSE_READ, ApplicationUserPermission.COURSE_WRITE,
+            ApplicationUserPermission.STUDENT_READ, ApplicationUserPermission.STUDENT_WRITE));
 
     private final Set<ApplicationUserPermission> permissions;
 
 
     ApplicationUserRole(Set<ApplicationUserPermission> permissions) {
         this.permissions = permissions;
-    }
-
-    public Set<ApplicationUserPermission> getPermissions() {
-        return permissions;
     }
 
     public Set<SimpleGrantedAuthority> getGrantedAuthorities() {

@@ -4,10 +4,11 @@
     <meta charset="ISO-8859-1">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Profile</title>
-    <thymeleaf th:replace="~{fragments/includes :: meta_script_link}"></thymeleaf>
+    <th:block th:replace="~{fragments/includes :: meta_script_link}"></th:block>
     <script type="module" src="/js/bundle-studentProfile.js" defer></script>
     <script type="module" src="/js/bundle-studentEnrolledCourses.js" defer></script>
     <script type="module" src="/js/bundle-courseDisenrollmentRequest.js" defer></script>
+    <script type="module" src="/js/bundle-studentCourseRequest.js" defer></script>
 
 <body>
 <div th:replace="~{fragments/includes::my-nav}"></div>
@@ -89,7 +90,6 @@
                                    required/>
                         </div>
                     </div>
-
                     <button type="button" class="btn btn-primary student-profile-save-btn">Save</button>
                     <button type="button" class="btn btn-secondary student-profile-cancel-btn">Cancel</button>
                     <span class="ms-5 messageLabel"></span>
@@ -103,11 +103,13 @@
                 </div>
             </div>
         </div>
-
         <div class="col">
             <div class="gallery-container justify-content-center">
-                <p class="gallery-p ">Enrolled Courses</p>
+                <p class="gallery-p ">Enrolled Courses </p>
             </div>
+            <button type="button" id="requestNewCourse" class=" m-2 btn btn-dark btn-sm">
+                Request New Course
+            </button>
             <div class="d-flex justify-content-evenly flex-wrap" id="course-container">
             </div>
         </div>

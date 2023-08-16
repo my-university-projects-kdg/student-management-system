@@ -79,7 +79,4 @@ public class GroupsController {
                     HttpStatus.OK);
         }
     }
-
-
-
 }

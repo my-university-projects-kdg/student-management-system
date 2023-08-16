@@ -1,5 +1,8 @@
 package be.kdg.programming5.config.security.permission;
 
+import lombok.Getter;
+
+@Getter
 public enum ApplicationUserPermission {
     STUDENT_READ("student:read"),
     STUDENT_WRITE("student:write"),
@@ -12,7 +15,4 @@ public enum ApplicationUserPermission {
         this.permission = permission;
     }
 
-    public String getPermission() {
-        return permission;
-    }
 }
