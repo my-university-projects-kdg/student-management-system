@@ -69,13 +69,14 @@ public class Student implements Serializable {
     /**
      * The email address of the student.
      */
-    @Column(name = "email")
+    @Column(name = "email", unique = true)
     private String email;
     /**
      * The set of courses the student is enrolled in.
      */
     @ManyToMany(fetch = FetchType.LAZY, cascade = {CascadeType.DETACH, CascadeType.MERGE, CascadeType.REFRESH})
-    @JoinTable(name = "students_courses", joinColumns = {@JoinColumn(name = "student_id")}, inverseJoinColumns = {@JoinColumn(name = "course_id")})
+    @JoinTable(name = "students_courses", joinColumns = {@JoinColumn(name = "student_id")}, inverseJoinColumns = {@JoinColumn(name = "course_id")},
+            uniqueConstraints = @UniqueConstraint(columnNames = {"student_id", "course_id"}, name = "unique_student_course_pair"))
     private Set<Course> courses = new HashSet<>();
 
     /**
