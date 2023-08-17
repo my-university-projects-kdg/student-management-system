@@ -2,11 +2,11 @@ INSERT INTO groups(name, seats)
 VALUES ('Team 1', 3),
        ('Team 2', 5),
        ('Team 3', 4),
-       ('Team 4', 6);
+       ('Team 4', 6)
+ON CONFLICT (name ) DO NOTHING;
 
 INSERT INTO users (username, password, role)
-VALUES
-    ('john_doe', '$2a$10$..7NCrdDDSuf.LWNFKeF.OFp/zTkoysz1eQ5CXlYQfAp53x0ozwtq', 'STUDENT'),
+VALUES ('john_doe', '$2a$10$..7NCrdDDSuf.LWNFKeF.OFp/zTkoysz1eQ5CXlYQfAp53x0ozwtq', 'STUDENT'),
        ('jane_doe', '$2a$10$TKY5y89wW/e9FHpg94q9puSbo5AiHjuojAHYLeNRNZYBnjFoe2n3S', 'STUDENT'),
        ('bob_smith', '$2a$10$ppkZ.7sOMaRekOniDKUvre6DxdvA3gsPE9NY12w/sP8zRkQ/5N38.', 'STUDENT'),
        ('alice_johnson', '$2a$10$wri3v77kBYzqPmLfXlogHu0JH1QwmgyEp.ZBAOdoD3Jo4pVOS6a.O', 'STUDENT'),
@@ -25,30 +25,8 @@ VALUES
        ('jason_perez', '$2a$10$FC5HOYSYmK/91b7spNaj/.7Ure4t7i8kZ4pTQo2xL.eA3CpuUSVKK', 'STUDENT'),
        ('isabella_gonzalez', '$2a$10$kb/nA0BpK4Nh3jWzkNlJZu6kRk8uwqHsTJMSXfKqEXMfTfrXu5E4i', 'STUDENT'),
        ('ethan_rodriguez', '$2a$10$RI9RFJ6UeZ1W6Gx9dOgto.GAWrl6SS/oYXCg3yrjeJwvm8oez9FOq', 'STUDENT'),
-       ('avery_torres', '$2a$10$SQy66.vHNhr5DcEZPsFtK.qHLw6pRV8bI3d5/agfjtf9vOSpPPgXO', 'STUDENT');
-
-
--- INSERT INTO students (firstname, lastname, gender, birthdate, email, group_id)
--- VALUES ('John', 'Doe', 'MALE', '2000-01-01', 'john.doe@example.com', 1),
---        ('Jane', 'Doe', 'FEMALE', '2001-02-02', 'jane.doe@example.com', 1),
---        ('Bob', 'Smith', 'MALE', '2002-03-03', 'bob.smith@example.com', 1),
---        ('Alice', 'Johnson', 'FEMALE', '2003-04-04', 'alice.johnson@example.com', 1),
---        ('Mike', 'Brown', 'MALE', '2004-05-05', 'mike.brown@example.com', 1),
---        ('Karen', 'Davis', 'FEMALE', '2005-06-06', 'karen.davis@example.com', 2),
---        ('Tom', 'Wilson', 'MALE', '2006-07-07', 'tom.wilson@example.com', 2),
---        ('Lisa', 'Clark', 'FEMALE', '2007-08-08', 'lisa.clark@example.com', 2),
---        ('James', 'Taylor', 'MALE', '2008-09-09', 'james.taylor@example.com', 2),
---        ('Emily', 'Jones', 'FEMALE', '2009-10-10', 'emily.jones@example.com', 2),
---        ('Peter', 'Lee', 'MALE', '2010-11-11', 'peter.lee@example.com', 3),
---        ('Samantha', 'Chen', 'FEMALE', '2011-12-12', 'samantha.chen@example.com', 3),
---        ('David', 'Wang', 'MALE', '2012-01-13', 'david.wang@example.com', 3),
---        ('Megan', 'Nguyen', 'FEMALE', '2013-02-14', 'megan.nguyen@example.com', 3),
---        ('Alex', 'Garcia', 'MALE', '2014-03-15', 'alex.garcia@example.com', 3),
---        ('Sophia', 'Lopez', 'FEMALE', '2015-04-16', 'sophia.lopez@example.com', 4),
---        ('Jason', 'Perez', 'MALE', '2016-05-17', 'jason.perez@example.com', 4),
---        ('Isabella', 'Gonzalez', 'FEMALE', '2017-06-18', 'isabella.gonzalez@example.com', 4),
---        ('Ethan', 'Rodriguez', 'MALE', '2018-07-19', 'ethan.rodriguez@example.com', 4),
---        ('Avery', 'Torres', 'FEMALE', '2019-08-20', 'avery.torres@example.com', 4);
+       ('avery_torres', '$2a$10$SQy66.vHNhr5DcEZPsFtK.qHLw6pRV8bI3d5/agfjtf9vOSpPPgXO', 'STUDENT')
+ON CONFLICT (username) DO NOTHING;
 
 INSERT INTO students (firstname, lastname, gender, birthdate, email, group_id, user_id)
 VALUES ('John', 'Doe', 'MALE', '2000-01-01', 'john.doe@example.com', null, 1),
@@ -70,7 +48,8 @@ VALUES ('John', 'Doe', 'MALE', '2000-01-01', 'john.doe@example.com', null, 1),
        ('Jason', 'Perez', 'MALE', '2016-05-17', 'jason.perez@example.com', 4, 17),
        ('Isabella', 'Gonzalez', 'FEMALE', '2017-06-18', 'isabella.gonzalez@example.com', 4, 18),
        ('Ethan', 'Rodriguez', 'MALE', '2018-07-19', 'ethan.rodriguez@example.com', 4, 19),
-       ('Avery', 'Torres', 'FEMALE', '2019-08-20', 'avery.torres@example.com', 4, 20);
+       ('Avery', 'Torres', 'FEMALE', '2019-08-20', 'avery.torres@example.com', 4, 20)
+ON CONFLICT (email) DO NOTHING;
 
 INSERT INTO courses(name, description)
 VALUES ('Web Development', 'Introduction to HTML/CSS/JavaScript/PHP'),
@@ -104,37 +83,23 @@ VALUES ('Web Development', 'Introduction to HTML/CSS/JavaScript/PHP'),
        ('Database Design and SQL', 'Design efficient databases and write SQL queries'),
        ('JavaScript for Beginners', 'Get started with JavaScript programming'),
        ('Artificial Intelligence Fundamentals', 'Learn the basics of AI and its applications'),
-       ('Mobile App Development with Flutter', 'Build cross-platform mobile apps with Flutter');
+       ('Mobile App Development with Flutter', 'Build cross-platform mobile apps with Flutter')
+ON CONFLICT (name ) DO NOTHING;
 
-
 INSERT INTO students_courses (STUDENT_ID, COURSE_ID)
-VALUES (1, 2);
-INSERT INTO students_courses (STUDENT_ID, COURSE_ID)
-VALUES (1, 3);
-INSERT INTO students_courses (STUDENT_ID, COURSE_ID)
-VALUES (2, 1);
-INSERT INTO students_courses (STUDENT_ID, COURSE_ID)
-VALUES (2, 2);
-INSERT INTO students_courses (STUDENT_ID, COURSE_ID)
-VALUES (3, 1);
-INSERT INTO students_courses (STUDENT_ID, COURSE_ID)
-VALUES (3, 2);
-INSERT INTO students_courses (STUDENT_ID, COURSE_ID)
-VALUES (4, 1);
-INSERT INTO students_courses (STUDENT_ID, COURSE_ID)
-VALUES (4, 2);
-INSERT INTO students_courses (STUDENT_ID, COURSE_ID)
-VALUES (5, 1);
-INSERT INTO students_courses (STUDENT_ID, COURSE_ID)
-VALUES (5, 3);
-INSERT INTO students_courses (STUDENT_ID, COURSE_ID)
-VALUES (6, 2);
-INSERT INTO students_courses (STUDENT_ID, COURSE_ID)
-VALUES (6, 3);
-INSERT INTO students_courses (STUDENT_ID, COURSE_ID)
-VALUES (7, 1);
-INSERT INTO students_courses (STUDENT_ID, COURSE_ID)
-VALUES (7, 2);
-INSERT INTO students_courses (STUDENT_ID, COURSE_ID)
-VALUES (7, 4);
-
+VALUES (1, 2),
+       (1, 3),
+       (2, 1),
+       (2, 2),
+       (3, 1),
+       (3, 2),
+       (4, 1),
+       (4, 2),
+       (5, 1),
+       (5, 3),
+       (6, 2),
+       (6, 3),
+       (7, 1),
+       (7, 2),
+       (7, 4)
+ON CONFLICT (STUDENT_ID,COURSE_ID) DO NOTHING;
