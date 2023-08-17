@@ -15,7 +15,7 @@ public interface CourseRequestService {
     void updateStatus(Long studentId, Long courseId, boolean approved);
 
 
-    List<CourseRequest> getUnApprovedDisEnrollmentRequestsByStudentId(Long studentId);
+    List<CourseRequest> getUnApprovedDisEnrollmentRequests(Long studentId);
 
-    void cancelDisEnrolmentRequestsByStudentIdAndCourseId(Long studentId, Long courseId);
+    void cancelDisEnrolmentRequest(Long studentId, Long courseId);
 }
