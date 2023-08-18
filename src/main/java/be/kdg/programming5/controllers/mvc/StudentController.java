@@ -6,6 +6,7 @@ import be.kdg.programming5.config.security.permission.StudentOnly;
 import be.kdg.programming5.service.CourseService;
 import be.kdg.programming5.service.GroupService;
 import be.kdg.programming5.service.StudentService;
+import be.kdg.programming5.service.UserService;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.access.prepost.PreAuthorize;
@@ -33,12 +34,14 @@ public class StudentController {
     private final StudentService studentService;
     private final GroupService groupService;
     private final CourseService courseService;
+    private final UserService userService;
 
     @Autowired
-    public StudentController(StudentService studentService, GroupService groupService, CourseService courseService) {
+    public StudentController(StudentService studentService, GroupService groupService, CourseService courseService, UserService userService) {
         this.studentService = studentService;
         this.groupService = groupService;
         this.courseService = courseService;
+        this.userService = userService;
     }
 
 
@@ -64,10 +67,14 @@ public class StudentController {
     @GetMapping(value = "profile")
     @StudentOnly
     public ModelAndView showStudentProfile(Principal principal) {
-        System.out.println(principal);
         var mav = new ModelAndView();
         mav.setViewName("student_profile");
-        mav.addObject("student", studentService.getStudentByUsername(principal.getName()));
+        var currentUser = userService.getUserByUsername(principal.getName());
+        if (currentUser.isPresent()) {
+            mav.addObject("userId", currentUser.get().getId());
+            mav.addObject("student", studentService.getStudentByUsername(currentUser.get().getUsername()));
+        }
+
         return mav;
     }
 

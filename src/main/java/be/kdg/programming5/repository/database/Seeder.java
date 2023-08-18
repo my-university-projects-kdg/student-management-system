@@ -2,6 +2,7 @@ package be.kdg.programming5.repository.database;
 
 import be.kdg.programming5.domain.User;
 import be.kdg.programming5.repository.UserRepository;
+import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.security.crypto.password.PasswordEncoder;
@@ -14,6 +15,7 @@ import static be.kdg.programming5.config.security.permission.ApplicationUserRole
 import static be.kdg.programming5.config.security.permission.ApplicationUserRole.ADMIN_TRAINEE;
 
 @Component
+@Slf4j
 public class Seeder implements CommandLineRunner {
     private final PasswordEncoder encoder;
     private final UserRepository userRepository;
@@ -31,9 +33,16 @@ public class Seeder implements CommandLineRunner {
                 new User("admin", "admin", ADMIN),
                 new User("nojar", "nojar", ADMIN_TRAINEE)
         ));
-        admins.forEach(admin -> {
-            admin.setPassword(encoder.encode(admin.getPassword()));
-            userRepository.save(admin);
-        });
+        admins.forEach(admin -> userRepository.findByUsername(admin.getUsername())
+                .ifPresentOrElse(
+                        user -> {
+                            log.debug("Username {} already exists", admin.getUsername());
+                        }, () -> {
+                            admin.setPassword(encoder.encode(admin.getPassword()));
+                            userRepository.save(admin);
+                        }
+                )
+        );
+
     }
 }

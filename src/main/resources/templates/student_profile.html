@@ -8,7 +8,8 @@
     <script type="module" src="/js/bundle-studentProfile.js" defer></script>
     <script type="module" src="/js/bundle-studentEnrolledCourses.js" defer></script>
     <script type="module" src="/js/bundle-courseDisenrollmentRequest.js" defer></script>
-    <script type="module" src="/js/bundle-studentCourseRequest.js" defer></script>
+    <script type="module" src="/js/bundle-studentCourseEnrollmentRequest.js" defer></script>
+    <script type="module" src="/js/bundle-notifications.js" defer></script>
 
 <body>
 <div th:replace="~{fragments/includes::my-nav}"></div>
@@ -31,6 +32,7 @@
                 <div class="p-4 text-black" style="background-color: #f8f9fa;">
                     <div class="d-flex justify-content-end text-center py-1">
                         <div class="px-3">
+                            <p class="mb-1 h5 userId" th:text="${userId}" style="display: none">1026</p>
                             <p class="mb-1 h5 student_ID" th:text="${student.getId()}">1026</p>
                             <h5> Student ID</h5>
                         </div>
@@ -98,8 +100,7 @@
             <div class="col-lg-4 d-flex flex-column" id="notificationsContainer">
                 <h4 class="card-header">Notifications</h4>
                 <div class="row  d-flex justify-content-center  mt-3 align-content-center ">
-                    <ul class="text-wrap" id="notificationsUl">
-                    </ul>
+                    <ul id="notifications"></ul>
                 </div>
             </div>
         </div>

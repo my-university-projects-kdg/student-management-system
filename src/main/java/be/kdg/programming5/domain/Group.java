@@ -20,8 +20,8 @@ import java.util.*;
 @NoArgsConstructor
 @AllArgsConstructor
 @Entity(name = "Group")
-@Table(name = "groups")
-
+@Table(name = "groups",
+        uniqueConstraints = @UniqueConstraint(columnNames = {"name"}, name = "uk_name"))
 public class Group {
     /**
      * The unique identifier of the group.

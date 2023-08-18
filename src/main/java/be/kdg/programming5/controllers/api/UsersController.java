@@ -4,10 +4,8 @@ import be.kdg.programming5.config.security.permission.ApplicationUserRole;
 import be.kdg.programming5.controllers.api.dtos.RegisterDto;
 import be.kdg.programming5.domain.User;
 import be.kdg.programming5.service.UserService;
-import net.datafaker.Faker;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
-import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 

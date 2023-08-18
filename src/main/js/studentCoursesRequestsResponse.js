@@ -76,30 +76,69 @@ function populateTable(requests) {
     requestsContainer.appendChild(table);
 }
 
-function handleApproveClick(studentId, courseId, message) {
+// async function handleApproveClick(studentId, courseId, message) {
+//     if (message === 'disenroll') {
+//         const response = await fetch(`/api/students/${studentId}/dis-enrollment/accept/${courseId}`, {
+//             method: 'POST',
+//             headers: {
+//                 'Accept': 'application/json',
+//                 ...csrfToken()
+//             }
+//         }).then(response => {
+//
+//             if (response.status === 200)
+//                 removeRow(studentId, courseId)
+//         })
+//     }
+//     if (message === 'enroll') {
+//         fetch(`/api/students/${studentId}/enrollment/accept/${courseId}`, {
+//             method: 'POST',
+//             headers: {
+//                 'Accept': 'application/json',
+//                 ...csrfToken()
+//             }
+//         }).then(response => {
+//             if (response.status === 200)
+//                 removeRow(studentId, courseId)
+//         })
+//     }
+// }
+
+async function handleApproveClick(studentId, courseId, message) {
     if (message === 'disenroll') {
-        fetch(`/api/students/${studentId}/dis-enrollment/accept/${courseId}`, {
-            method: 'POST',
-            headers: {
-                'Accept': 'application/json',
-                ...csrfToken()
+        try {
+            const response = await fetch(`/api/students/${studentId}/dis-enrollment/accept/${courseId}`, {
+                method: 'POST',
+                headers: {
+                    'Accept': 'application/json',
+                    ...csrfToken()
+                }
+            });
+
+            if (response.status === 200) {
+                removeRow(studentId, courseId);
             }
-        }).then(response => {
-            if (response.status === 200)
-                removeRow(studentId, courseId)
-        })
+        } catch (error) {
+            console.error('Error:', error);
+        }
     }
+
     if (message === 'enroll') {
-        fetch(`/api/students/${studentId}/enrollment/accept/${courseId}`, {
-            method: 'POST',
-            headers: {
-                'Accept': 'application/json',
-                ...csrfToken()
+        try {
+            const response = await fetch(`/api/students/${studentId}/enrollment/accept/${courseId}`, {
+                method: 'POST',
+                headers: {
+                    'Accept': 'application/json',
+                    ...csrfToken()
+                }
+            });
+
+            if (response.status === 200) {
+                removeRow(studentId, courseId);
             }
-        }).then(response => {
-            if (response.status === 200)
-                removeRow(studentId, courseId)
-        })
+        } catch (error) {
+            console.error('Error:', error);
+        }
     }
 }
 

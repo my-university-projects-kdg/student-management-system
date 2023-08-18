@@ -30,7 +30,9 @@ dependencies {
     implementation 'org.springframework.boot:spring-boot-starter-web'
     implementation "com.fasterxml.jackson.dataformat:jackson-dataformat-xml:2.14.2"
     implementation "org.modelmapper:modelmapper:3.1.1"
+    // https://mavenlibs.com/maven/dependency/org.java-websocket/Java-WebSocket
     implementation 'org.springframework.boot:spring-boot-starter-websocket'
+    implementation group: 'org.java-websocket', name: 'Java-WebSocket', version: '1.5.4'
     implementation 'org.webjars:webjars-locator:0.45'
     developmentOnly 'org.springframework.boot:spring-boot-devtools'
     implementation 'net.datafaker:datafaker:1.9.0'

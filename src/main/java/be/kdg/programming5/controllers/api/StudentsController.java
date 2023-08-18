@@ -8,6 +8,7 @@ import be.kdg.programming5.service.StudentService;
 import be.kdg.programming5.service.UserService;
 import be.kdg.programming5.domain.CourseRequest;
 import be.kdg.programming5.service.CourseRequestService;
+import be.kdg.programming5.service.notification.NotificationService;
 import lombok.extern.slf4j.Slf4j;
 import org.modelmapper.ModelMapper;
 import org.springframework.http.HttpStatus;
@@ -15,6 +16,7 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 import javax.validation.Valid;
+import java.security.Principal;
 import java.util.List;
 import java.util.stream.Collectors;
 
@@ -25,16 +27,19 @@ public class StudentsController {
     private final StudentService studentService;
     private final StudentCourseService studentCourseService;
     private final CourseRequestService courseRequestService;
+    private final NotificationService notificationService;
     private final UserService userService;
     private final ModelMapper modelMapper;
 
-    public StudentsController(StudentService studentService, StudentCourseService studentCourseService, CourseRequestService courseRequestService, UserService userService, ModelMapper modelMapper) {
+    public StudentsController(StudentService studentService, StudentCourseService studentCourseService, CourseRequestService courseRequestService, NotificationService notificationService, UserService userService, ModelMapper modelMapper) {
         this.studentService = studentService;
         this.studentCourseService = studentCourseService;
         this.courseRequestService = courseRequestService;
+        this.notificationService = notificationService;
         this.userService = userService;
         this.modelMapper = modelMapper;
     }
+
 
     @GetMapping("{studentId}")
     @AdminOnly
@@ -155,14 +160,23 @@ public class StudentsController {
         }
     }
 
-    @PostMapping("{studentId}/enrollment/accept/{courseId}")
     @AdminOnly
-    public ResponseEntity<Void> acceptCourseEnrollmentRequest(@PathVariable Long studentId, @PathVariable Long courseId) {
+    @PostMapping("{studentId}/enrollment/accept/{courseId}")
+    public ResponseEntity<Long> acceptCourseEnrollmentRequest(@PathVariable Long studentId, @PathVariable Long courseId, Principal principal) {
         if (studentCourseService.existsStudentAndCourse(studentId, courseId)) {
             studentCourseService.addStudentToCourse(courseId, studentId);
             courseRequestService.updateStatus(studentId, courseId, true);
 
-            return new ResponseEntity<>(HttpStatus.OK);
+            String message = String.format("Your request for course %d enrollment has been approved", courseId);
+            var notification = new NotificationDto(studentId, message);
+            var sender = userService.getUserByUsername(principal.getName());
+            if (sender.isPresent()) {
+                var senderId = sender.get().getId();
+                notificationService.sendNotification(notification, senderId);
+                return new ResponseEntity<>(senderId, HttpStatus.OK);
+            } else {
+                return new ResponseEntity<>(HttpStatus.UNAUTHORIZED);
+            }
         } else {
             return new ResponseEntity<>(HttpStatus.BAD_REQUEST);
         }

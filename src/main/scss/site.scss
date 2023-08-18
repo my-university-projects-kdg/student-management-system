@@ -128,3 +128,24 @@ nav {
 .modal-confirm-button:hover {
   background-color: $dark;
 }
+
+#notificationsContainer {
+  width: 400px;
+}
+
+
+#notifications {
+  padding-top: 10px;
+  border-radius: 0 0 5px 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+.notification {
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.close-btn {
+  //margin-left: 5px;
+  cursor: pointer;
+}
