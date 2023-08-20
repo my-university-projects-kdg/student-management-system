@@ -19,4 +19,6 @@ public interface UserRepository extends JpaRepository<User, Long> {
     User findUserByStudentId(Long student_id);
 
     List<User> getUserByRoleEquals(ApplicationUserRole role);
+
+    User findUserById(Long id);
 }

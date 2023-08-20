@@ -13,6 +13,13 @@ const addHoverEvents = (element, color, isBg) => {
             element.style.color = '';
     });
 };
+const displayNoMessages = () => {
+    const notificationsContainer = document.getElementById('notifications');
+    const anyNotificationsDisplayed = notificationsContainer.querySelector('.notification');
+    if (!anyNotificationsDisplayed) {
+        notificationsContainer.textContent = 'No new notifications';
+    }
+};
 
 const createCloseButton = (notificationDiv) => {
     const closeBtn = document.createElement('span');
@@ -20,7 +27,8 @@ const createCloseButton = (notificationDiv) => {
     closeBtn.textContent = 'x';
     addHoverEvents(closeBtn, 'red', false);
     closeBtn.addEventListener('click', () => {
-        notificationDiv.remove();
+        notificationDiv.remove()
+        displayNoMessages()
     });
     return closeBtn;
 };
@@ -48,16 +56,7 @@ const displayNotification = (notification) => {
     notificationDiv.appendChild(messageSpan);
     notificationDiv.appendChild(closeBtn);
     notificationsContainer.appendChild(notificationDiv);
-
     return notificationDiv;
-};
-
-const displayNoMessages = () => {
-    const notificationsContainer = document.getElementById("notifications");
-    const noMessagesDiv = document.createElement('div');
-    noMessagesDiv.classList.add('no-messages');
-    noMessagesDiv.textContent = 'No new notifications';
-    notificationsContainer.appendChild(noMessagesDiv);
 };
 
 

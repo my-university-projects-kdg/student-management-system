@@ -53,4 +53,9 @@ public class UserServiceImpl implements UserService {
         return userRepository.getUserByRoleEquals(role);
     }
 
+    @Override
+    public User getUserById(Long userId) {
+        return userRepository.findUserById(userId);
+    }
+
 }

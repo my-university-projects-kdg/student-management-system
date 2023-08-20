@@ -11,8 +11,7 @@ empowering them with role-specific functionalities to manage courses, students a
 - **Name**: Ransford Addai
 - **Email**: ransford.addai@student.kdg.be
 - **Course**: Programming 5
-- **Git Repository
-  **: [Project Repository](https://gitlab.com/kdg-ti/programming-5/projects-22-23/ransford.addai/programming-5)
+- **Git Repository**: [Project Repository](https://gitlab.com/kdg-ti/programming-5/projects-22-23/ransford.addai/programming-5)
 - **Landing Page**: [Access the Application](http://localhost:8081)
 - **[javadoc](src/main/resources/static/javadoc/index.html)** documentation
 
@@ -82,19 +81,18 @@ empowering them with role-specific functionalities to manage courses, students a
 ### Domain Explanation
 
 In the Student Management System, the core domain is defined by three main entities:
+- *Student*
+- *Course* 
+- *Group*
 
-1. **Student**
-2. **Course**
-3. **Group**
-
-### Many-to-Many Relationship: Student and Course
+#### Many-to-Many Relationship: Student and Course
 
 Students and courses share a dynamic relationship that supports flexible enrollment:
 
 - Students have the ability to enroll in multiple courses, adapting their academic journey to their interests and goals.
 - Courses, on the other hand, can accommodate a variable number of students, offering a rich and diverse learning environment.
 
-### One-to-Many Relationship: Student and Group
+#### One-to-Many Relationship: Student and Group
 
 The application also introduces a one-to-many relationship between students and groups:
 

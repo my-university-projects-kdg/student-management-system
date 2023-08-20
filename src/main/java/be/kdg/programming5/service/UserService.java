@@ -19,4 +19,5 @@ public interface UserService {
     User getUserByStudentId(Long studentId);
 
     List<User> getUserByRole(ApplicationUserRole role);
+    User getUserById(Long userId);
 }
