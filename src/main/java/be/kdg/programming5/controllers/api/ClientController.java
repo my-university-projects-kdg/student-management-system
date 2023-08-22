@@ -25,6 +25,4 @@ public class ClientController {
         courseService.addCourse(newCourse.getName(), newCourse.getDescription());
         return new ResponseEntity<>(modelMapper.map(newCourse, NewCourseDto.class), HttpStatus.CREATED);
     }
-
-
 }
