@@ -40,7 +40,7 @@ public class NotificationServiceImpl implements NotificationService {
     @Override
     public void sendNotification(NotificationDto notification, Long senderId) {
         if (!(senderId == null)) {
-            var user = userRegistry.getUser(userService.getUserById(notification.to()).getUsername());
+            var user = userRegistry.getUser(userService.getUserByStudentId(notification.to()).getUsername());
             if (user != null) {
                 messagingTemplate.convertAndSendToUser(notification.to().toString(), "/notification", notification);
             } else {

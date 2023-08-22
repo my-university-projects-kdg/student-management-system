@@ -200,3 +200,179 @@ Follow these steps to use the application:
 
 ## License
 This project is licensed under the MIT License and reflects the knowledge and skills imparted by Lars Willemsons of Karel De Grote Hogeschool.
+
+
+
+### Retrieving a course record
+
+GET http://localhost:8080/api/courses/1
+Accept: application/json
+
+#### Response: 200 OK
+
+    HTTP/1.1 200
+    Content-Type: application/json
+    Transfer-Encoding: chunked
+    Date: Sat, 25 Feb 2023 13:41:14 GMT
+    Keep-Alive: timeout=60
+    Connection: keep-alive
+    
+    {
+    "id": 1,
+    "name": "C Programming",
+    "description": "Working with Arduino",
+    "registrationDate": "2023-02-25",
+    "students": [
+    {
+    "id": 3,
+    "firstName": "Joe",
+    "lastName": "Martens",
+    "gender": "MALE",
+    "birthdate": "2000-06-04",
+    "email": "mart@gmail.com"
+    }
+    ]}
+
+#### Response: 404 OK
+
+    HTTP/1.1 404
+    Content-Length: 0
+    Date: Sat, 25 Feb 2023 13:44:17 GMT
+    Keep-Alive: timeout=60
+    Connection: keep-alive
+    
+    <Response body is empty>
+
+#### Search Courses -Response:  OK 200
+
+> GET http://localhost:8080/api/courses/search?searchValue=java <br>
+> headers: {
+> Accept: "application/json"
+> }
+
+    [
+        {
+            "id":1,
+                "name":"Java Fundamentals",
+                "description":"A beginner's guide to Java programming",
+                "registrationDate":"2023-23-01",
+                "students": 
+                    [
+            {
+                "id":1,
+                    "firstName":"John",
+                    "lastName":"Doe",
+                    "email":"johndoe@example.com"
+            },
+            {
+                "id":2,
+                    "firstName":"Jane",
+                    "lastName":"Doe",
+                    "email":"janedoe@example.com"
+            }
+                     ]
+        },
+    
+        {
+            "id":2,
+                "name":"Advanced Java",
+                "description":"An in-depth study of Java programming",
+                "registrationDate":"2023-23-01",
+                "students": [
+            {
+                "id":1,
+                    "firstName":"John",
+                    "lastName":"Doe",
+                    "email":"johndoe@example.com"
+            },
+            {
+                "id":3,
+                    "firstName":"Bob",
+                    "lastName":"Smith",
+                    "email":"bobsmith@example.com"
+            }
+            ]
+        }
+    ]
+
+#### Search Courses -Response:  NO_CONTENT 204
+
+     HTTP/1.1 204
+    <Response body is empty>    
+
+
+
+Add new course
+<p>Request</p>
+
+    POST http://localhost:8080/api/courses
+    Accept: application/json
+    Content-Type: application/json
+    {
+    "name": "programming 5",
+    "description": "advanced programming"
+    
+    }
+
+Response - 200 OK
+
+
+
+GET request that accepts only JSON<br>
+GET http://localhost:8080/courses?format=json <br>
+Accept: application/json
+
+GET request that accepts only XML <br>
+GET http://localhost:8080/courses?format=xml <br>
+Accept: application/xml
+
+#### Add new course
+
+<p>Request</p>
+
+    POST http://localhost:8080/api/courses
+    Accept: application/json
+    Content-Type: application/json
+    Cookie: JSESSIONID=D5D189BF1FD435424605263EBC21A677
+    X-CSRF-TOKEN: 382e9159-8f6a-4f34-a401-fc01728bb451
+    
+    {
+    "name": "programming 5",
+    "description": "advanced programming"
+    
+    }
+
+```java
+HTTP/1.1 403
+        X-Content-Type-Options:nosniff
+        X-XSS-Protection:1;mode=block
+        Cache-Control:no-cache,no-store,max-age=0,must-revalidate
+        Pragma:no-cache
+        Expires:0
+        X-Frame-Options:DENY
+        Content-Type:application/json
+        Transfer-Encoding:chunked
+        Date:Fri,24Mar 2023 23:33:43GMT
+        Keep-Alive:timeout=60
+        Connection:keep-alive
+
+        {
+        "timestamp":"2023-03-24T23:33:43.280+00:00",
+        "status":403,
+        "error":"Forbidden",
+        "path":"/api/courses"
+        }
+```
+
+### code coverage.
+
+<img src="src/main/resources/static/images/Screenshot 2023-05-07 at 12.01.44.png" alt="uml domain model" width="671"/>
+
+### Mocking tests && 'verify' tests
+
+- CoursesControllerUnitTest
+- CourseServiceUnitTest
+
+### Role verification tests
+
+- CoursesControllerUnitTest

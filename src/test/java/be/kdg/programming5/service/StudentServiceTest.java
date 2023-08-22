@@ -25,7 +25,7 @@ class StudentServiceTest {
     void setup() {
         var student1 = new Student("Bob", "Smith", null, "bsmith@gmail.com");
         var student2 = new Student("Ashely", "Martens", null, "martens@gmail.com");
-        var student3 = new Student("Ashely", "Brandon", null, "martens@gmail.com");
+        var student3 = new Student("Ashely", "Brandon", null, "ashley@gmail.com");
         var students = new ArrayList<>(List.of(student1, student2, student3));
 
         studentRepository.saveAll(students);

@@ -57,7 +57,7 @@ public class StudentRepositoryTest {
     @Test
     void findStudentByIdAndGroupAndCoursesShouldReturnStudentsWithTheirGroupAndCoursesIfStudentExists() {
         // Arrange - given
-        var student = new Student("Celestina", "Ama", Gender.MALE, LocalDate.of(2021, 4, 1), "celestina@yahoo.com");
+        var student = new Student("Celestina", "Ama", Gender.MALE, LocalDate.of(2021, 4, 1), "celestina@yahoo.be");
         var group = new Group("Test Group");
         var course = new Course("Test Course", "This is for testing only");
 
