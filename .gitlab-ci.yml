@@ -1,29 +1,30 @@
 stages:
   - build
+  - deploy
+
 variables:
   DOCKER_HUB_REPO: "adrans/intern"
-  DOCKER_IMAGE_TAG: "latest"
-  COMPOSE_FILE: docker-compose.yml
-
-  #build:
-  #  stage: build
-  #  image: docker:latest
-
-#  script:
-#    - docker build -t $DOCKER_HUB_REPO:springboot -f Dockerfile.springboot .
-#    - docker build -t $DOCKER_HUB_REPO:postgresql -f Dockerfile.postgresql .
-#    - echo "$DOCKER_HUB_PASSWORD" | docker login -u adrans --password-stdin
-#    - docker push $DOCKER_HUB_REPO:springboot
-#    - docker push $DOCKER_HUB_REPO:postgresql
 
 build:
   stage: build
+  image: docker:latest
   services:
     - docker:dind
   script:
-    - docker-compose build
-    - docker login -u adrans -p $DOCKER_HUB_PASSWORD
+    - docker build -t $DOCKER_HUB_REPO:springboot -f Dockerfile.springboot .
+    - docker build -t $DOCKER_HUB_REPO:postgresql -f Dockerfile.postgresql .
+
+push:
+  stage: deploy
+  image: docker:latest
+  services:
+    - docker:dind
+  script:
+    - docker login -u adrans -p dckr_pat_57EwPZwbg2T7afvzPu_fuglSDTs
     - docker-compose push
+    - docker push $DOCKER_HUB_REPO:springboot
+    - docker push $DOCKER_HUB_REPO:postgresql
+
 
 #stages:
 #  - compile
