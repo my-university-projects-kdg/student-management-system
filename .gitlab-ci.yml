@@ -1,0 +1,100 @@
+stages:
+  - build
+variables:
+  DOCKER_HUB_REPO: "adrans/intern"
+
+build:
+  stage: build
+  image: docker:latest
+  services:
+    - docker:dind
+  script:
+    - docker build -t $DOCKER_HUB_REPO:springboot -f Dockerfile.springboot .
+    - docker build -t $DOCKER_HUB_REPO:postgresql -f Dockerfile.postgresql .
+    - echo "$DOCKER_HUB_PASSWORD" | docker login -u adrans --password-stdin s8tP?@%*V9AhC%?
+    - docker push $DOCKER_HUB_REPO:springboot
+    - docker push $DOCKER_HUB_REPO:postgresql
+
+
+
+#stages:
+#  - compile
+#  - test
+#  - build
+#  - deploy
+#
+#variables:
+#  GCP_PROJECT_ID: "test-project-i5"
+#  DOCKER_DRIVER: overlay2
+#  DOCKER_HOST: "tcp://docker:2375"
+#  DOCKER_TLS_CERTDIR: ""
+#
+#image: docker:latest
+#services:
+#  - docker:dind
+#
+## security testing: https://docs.gitlab.com/ee/user/application_security/
+## According to gitlab doc, this is the way to go.. so let's do this!
+#include:
+#  - template: Security/Dependency-Scanning.gitlab-ci.yml
+#  - template: Security/Secret-Detection.gitlab-ci.yml
+#
+#cache:
+#  key: "$CI_COMMIT_REF_NAME"
+#  policy: push
+#  paths:
+#    - build
+#    - .gradle
+#
+#compile:
+#  image: gradle:8.4.0-jdk21
+#  stage: compile
+#  script:
+#    - ./gradlew clean && ./gradlew build
+#
+#test:
+#  image: gradle:8.4.0-jdk21
+#  stage: test
+#  script:
+#    - ./gradlew check
+#  artifacts:
+#    when: always
+#    reports:
+#      junit: ./build/test-results/test/**/TEST-*.xml
+#
+#
+#
+#build:
+#  image: gradle:8.4.0-jdk21
+#  stage: build
+#  script:
+#    - gradle clean bootBuildImage
+#
+#
+## after the image build is finished use it for the containerapps and automatically deploy it
+## container apps quickstart: https://docs.microsoft.com/de-de/azure/container-apps/get-started?tabs=bash
+##deploy:
+##  image: mcr.microsoft.com/azure-cli
+##  stage: deploy
+##  before_script:
+##    - az login --service-principal -u $AZURE_APP_ID -p $AZURE_PASSWORD --tenant $AZURE_TENANT
+##    - az extension add --name containerapp --upgrade
+##  script:
+##    - tag=$CI_COMMIT_REF_NAME
+##    # az containerapp up documentation: https://docs.microsoft.com/en-us/cli/azure/containerapp?view=azure-cli-latest#az-containerapp-up
+##    - az containerapp up --name hello-app-container --resource-group AudlauRsGroup --location westeurope --environment test
+##      --target-port 8082 --ingress external
+##      --image "audlau.azurecr.io/integration5hello:latest"
+##
+##    - az containerapp secret set --name hello-app-container --resource-group AudlauRsGroup
+##      --secrets
+##      secret-key=someSecret
+##    - az containerapp update --name hello-app-container --resource-group AudlauRsGroup
+##      --cpu 1 --memory 2Gi
+##      --min-replicas 1 --max-replicas 1
+##      --set-env-vars
+##      SECRET_KEY=secretref:secret-key
+##      ENV_VAR=someEnVar
+##  only:
+##    - tags
+#

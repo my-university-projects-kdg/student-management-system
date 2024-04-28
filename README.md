@@ -126,7 +126,7 @@ Next, create a container. Here, I'm mapping the container's port 5432 to the hos
 the name `student_project_container`:
 
 ```shell
-docker create --name student_project_container -p 5456:5432 student_project_image:Dockerfile
+docker create --name student_project_container -p 5456:5432 student_project_image:Dockerfile.postgresql
 ```
 
 start the container :

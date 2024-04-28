@@ -41,7 +41,7 @@ public class StudentCourseServiceImpl implements StudentCourseService {
      */
 
     @Override
-    public Boolean existCourse(Long courseId) {
+    public Boolean   existCourse(Long courseId) {
         return courseRepository.existsCourseById(courseId);
     }
 

@@ -1,26 +1,25 @@
-import {csrfToken} from "./modules/csrf.js";
-
-const joke_setup = document.querySelector('.joke_setup')
+const joke_setup = document.getElementById('joke_quote')
 const joke_punchline = document.querySelector('.joke_punchline')
 const joke_btn = document.querySelector('.joke_btn')
 
-const url = `/api/jokes/random`
+// const url = `/api/jokes/random`
+const url = `https://icanhazdadjoke.com/`
 
 
-function generateRandomJoke(URL) {
-    fetch(URL, {
-        method: 'GET', headers: {
+const generateRandomJoke = async (URL) => {
+    const response = await fetch(URL, {
+        method: 'GET',
+        headers: {
             Accept: "application/json",
-            ...csrfToken()
-
         }
-    }).then(response =>console.log(response.json()));
-
+    })
+    const data = await response.json()
+    handleJokesResponse(data)
 }
 
-function handleJokesResponse(data) {
-    joke_setup.textContent = data;
-
+const handleJokesResponse = (data) => {
+    const {joke} = data
+    joke_setup.textContent = joke;
 }
 
 joke_btn.addEventListener('click', () => generateRandomJoke(url));

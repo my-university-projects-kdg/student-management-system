@@ -33,7 +33,7 @@ public class WebSecurityConfig {
                 .authorizeHttpRequests(
                         auths ->
                                 auths
-                                        .antMatchers("/register", "/css/**", "/images/**", "/js/**", "/webjars/**", "#").permitAll()
+                                        .antMatchers("/register", "/css/**", "/images/**", "/js/**", "/webjars/**", "#","https://icanhazdadjoke.com/").permitAll()
 //                                        .regexMatchers("/courses_csv").hasRole(ApplicationUserRole.ADMIN.name())
                                         .antMatchers("/", "/courses", "/groups", "/register").permitAll()
                                         .antMatchers("/api/courses/add", "/api/courses/search").permitAll()//this is being permitted to test the client

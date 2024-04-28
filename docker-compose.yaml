@@ -1,0 +1,20 @@
+version: '3'
+
+services:
+  postgresql:
+    build:
+      context: .
+      dockerfile: Dockerfile.postgresql
+    environment:
+      POSTGRES_PASSWORD: admin
+    ports:
+      - "5432:5432"
+
+  springboot:
+    build:
+      context: .
+      dockerfile: Dockerfile.springboot
+    ports:
+      - "8081:8081"
+    depends_on:
+      - postgresql

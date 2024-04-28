@@ -36,6 +36,11 @@ public class UserController {
         return mav;
     }
 
+    @GetMapping("/getPassage")
+    public ModelAndView getPassage() {
+        return new ModelAndView("bible_quotes");
+    }
+
     @GetMapping("/notifications")
     public ModelAndView showNotification() {
         var mav = new ModelAndView();

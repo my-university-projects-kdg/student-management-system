@@ -1,0 +1,12 @@
+FROM arm64v8/openjdk
+
+# Set the working directory inside the container
+WORKDIR /usr/src/app
+
+# Copy the JAR file into the container
+COPY build/libs/student_project-0.0.1-SNAPSHOT.jar student_project.jar
+
+# Command to run the application
+CMD ["java", "-jar", "student_project.jar"]
+
+EXPOSE 8081

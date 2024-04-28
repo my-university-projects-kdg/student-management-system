@@ -1,7 +1,7 @@
 package be.kdg.programming5.service;
 
 
-public interface StudentCourseService {
+public interface      StudentCourseService {
     Boolean existCourse(Long courseId);
 
     Boolean existStudent(Long studentId);
